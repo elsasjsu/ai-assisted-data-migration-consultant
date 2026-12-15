@@ -72,6 +72,8 @@ expired cost centers) to test the selection rules.
 
 ## Data profiling (`reports/profiling/`)
 
+![Profiling report](docs/images/profiling_report.png)
+
 `make profile` reads all 13 extracts and writes
 [`profiling_report.html`](reports/profiling/profiling_report.html) (download and open in a
 browser), plus CSV and JSON outputs.
