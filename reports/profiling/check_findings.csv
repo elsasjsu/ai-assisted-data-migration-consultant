@@ -1,0 +1,137 @@
+RULE_ID,CHECK,SEVERITY,RECORD_KEY,DETAIL
+CC-001,Duplicate cost center keys,Critical,30001240,2 rows
+CC-001,Duplicate cost center keys,Critical,20001130,2 rows
+CC-002,Cost center without profit center,High,10001170,PRCTR is blank
+CC-002,Cost center without profit center,High,10002230,PRCTR is blank
+CC-002,Cost center without profit center,High,30002190,PRCTR is blank
+CC-003,Cost center in an out-of-scope company code,Critical,10002140,Company code 9000
+CC-003,Cost center in an out-of-scope company code,Critical,20002240,Company code 9000
+CC-004,Expired cost center still referenced,High,10001110,Expired 2024-12-31
+CC-004,Expired cost center still referenced,High,10002160,Expired 2024-12-31
+CC-005,Cost center without person responsible,Low,10001190,VERAK is blank
+CC-005,Cost center without person responsible,Low,10002260,VERAK is blank
+CC-005,Cost center without person responsible,Low,20001110,VERAK is blank
+CC-005,Cost center without person responsible,Low,30001230,VERAK is blank
+GL-001,Balance on an account missing from the GL master,Critical,2000/620500,Balance 17449.52
+GL-002,Partner reconciliation account of the wrong type,Critical,0000100242/3000,AKONT 100000
+GL-002,Partner reconciliation account of the wrong type,Critical,0000100409/3000,AKONT 100000
+GL-002,Partner reconciliation account of the wrong type,Critical,0000100589/3000,AKONT 100000
+GL-002,Partner reconciliation account of the wrong type,Critical,0000200147/3000,AKONT 140000
+GL-002,Partner reconciliation account of the wrong type,Critical,0000200264/1000,AKONT 140000
+GL-003,GL account without description,Low,1000/620000,TXT50 is blank
+GL-003,GL account without description,Low,2000/100000,TXT50 is blank
+GL-004,Primary cost element without GL account,Critical,630000,Training and education
+TB-001,Trial balance does not net to zero,Critical,3000,Net balance -114613874.97
+TB-002,Reconciliation account differs from open-item subledger,Critical,2000/140000,GL 2001065.74 vs open items 1999815.74
+BP-001,Duplicate customer/vendor keys in the extract,Critical,0000100255,2 rows
+BP-001,Duplicate customer/vendor keys in the extract,Critical,0000100315,2 rows
+BP-001,Duplicate customer/vendor keys in the extract,Critical,0000100569,2 rows
+BP-001,Duplicate customer/vendor keys in the extract,Critical,0000200330,2 rows
+BP-001,Duplicate customer/vendor keys in the extract,Critical,0000200112,2 rows
+BP-002,Likely duplicate partners (normalized name + country + postal code),High,0000100603,Possible duplicate of 0000100551
+BP-002,Likely duplicate partners (normalized name + country + postal code),High,0000100601,Possible duplicate of 0000100550
+BP-002,Likely duplicate partners (normalized name + country + postal code),High,0000100604,Possible duplicate of 0000100387
+BP-002,Likely duplicate partners (normalized name + country + postal code),High,0000100602,Possible duplicate of 0000100544
+BP-002,Likely duplicate partners (normalized name + country + postal code),High,0000200403,Possible duplicate of 0000200374
+BP-002,Likely duplicate partners (normalized name + country + postal code),High,0000200402,Possible duplicate of 0000200003
+BP-002,Likely duplicate partners (normalized name + country + postal code),High,0000200404,Possible duplicate of 0000200190
+BP-002,Likely duplicate partners (normalized name + country + postal code),High,0000200401,Possible duplicate of 0000200397
+BP-003,Postal code does not match the country format,High,0000100036,US 8683
+BP-003,Postal code does not match the country format,High,0000100239,IN 99394
+BP-003,Postal code does not match the country format,High,0000100436,US 7339
+BP-003,Postal code does not match the country format,High,0000100118,CA 91323
+BP-003,Postal code does not match the country format,High,0000100325,US 4202
+BP-003,Postal code does not match the country format,High,0000100513,DE 2042
+BP-003,Postal code does not match the country format,High,0000200315,IN 87925
+BP-003,Postal code does not match the country format,High,0000200177,IN 36314
+BP-003,Postal code does not match the country format,High,0000200176,IN 74591
+BP-003,Postal code does not match the country format,High,0000200035,US 5322
+BP-004,E-mail address not well formed,Low,0000100446,Invalid e-mail
+BP-004,E-mail address not well formed,Low,0000100198,Invalid e-mail
+BP-004,E-mail address not well formed,Low,0000100221,Invalid e-mail
+BP-004,E-mail address not well formed,Low,0000100398,Invalid e-mail
+BP-004,E-mail address not well formed,Low,0000200254,Invalid e-mail
+BP-004,E-mail address not well formed,Low,0000200253,Invalid e-mail
+BP-004,E-mail address not well formed,Low,0000200392,Invalid e-mail
+BP-005,Payment terms missing in company code data,High,0000100040/3000,ZTERM is blank
+BP-005,Payment terms missing in company code data,High,0000100076/1000,ZTERM is blank
+BP-005,Payment terms missing in company code data,High,0000100498/3000,ZTERM is blank
+BP-005,Payment terms missing in company code data,High,0000100592/1000,ZTERM is blank
+BP-005,Payment terms missing in company code data,High,0000200073/1000,ZTERM is blank
+BP-005,Payment terms missing in company code data,High,0000200150/2000,ZTERM is blank
+BP-005,Payment terms missing in company code data,High,0000200368/2000,ZTERM is blank
+BP-006,Payment terms not in the value map,Critical,0000100403/1000,ZTERM X99
+BP-006,Payment terms not in the value map,Critical,0000100556/3000,ZTERM X99
+BP-006,Payment terms not in the value map,Critical,0000200017/2000,ZTERM X99
+BP-006,Payment terms not in the value map,Critical,0000200222/1000,ZTERM X99
+BP-007,Flagged for deletion but has open items,High,0000100589,LOEVM = X
+BP-007,Flagged for deletion but has open items,High,0000100404,LOEVM = X
+BP-007,Flagged for deletion but has open items,High,0000200251,LOEVM = X
+BP-007,Flagged for deletion but has open items,High,0000200153,LOEVM = X
+BP-008,Account group not in the value map,Critical,0000100271,KTOKD Z999
+BP-009,Name has extra spaces,Low,0000100529,Extra spaces
+BP-009,Name has extra spaces,Low,0000100405,Extra spaces
+BP-009,Name has extra spaces,Low,0000100482,Extra spaces
+BP-009,Name has extra spaces,Low,0000100601,Extra spaces
+BP-009,Name has extra spaces,Low,0000100125,Extra spaces
+BP-009,Name has extra spaces,Low,0000200234,Extra spaces
+BP-009,Name has extra spaces,Low,0000200404,Extra spaces
+BP-009,Name has extra spaces,Low,0000200056,Extra spaces
+BP-009,Name has extra spaces,Low,0000200402,Extra spaces
+BP-009,Name has extra spaces,Low,0000200230,Extra spaces
+BP-010,German/Indian vendor without tax number,High,0000200332,IN vendor
+BP-010,German/Indian vendor without tax number,High,0000200126,IN vendor
+BP-010,German/Indian vendor without tax number,High,0000200019,IN vendor
+BP-010,German/Indian vendor without tax number,High,0000200164,IN vendor
+PS-001,WBS element without an existing project,Critical,P-1000-005.1.4.2,Project P-1000-900
+PS-001,WBS element without an existing project,Critical,P-2000-003.1.1.3,Project P-2000-901
+PS-002,WBS parent missing,Critical,P-1000-002.1.2.1,Parent P-1000-002.1.29 not found
+PS-002,WBS parent missing,Critical,P-1000-005.1.3.2,Parent P-1000-005.1.39 not found
+PS-002,WBS hierarchy loop,Critical,P-1000-009.1.4,WBS element is part of a hierarchy loop
+PS-002,WBS hierarchy loop,Critical,P-1000-009.1.4.2,WBS element is part of a hierarchy loop
+PS-003,WBS company code differs from project,High,P-1000-001.1,2000 vs project 1000
+PS-003,WBS company code differs from project,High,P-1000-002.1.4.1,3000 vs project 1000
+PS-003,WBS company code differs from project,High,P-2000-001.1.1.3,1000 vs project 2000
+PS-004,Responsible cost center missing or expired,High,P-1000-001.1.3.1,FKSTL 10001110
+PS-004,Responsible cost center missing or expired,High,P-1000-009.1.1,FKSTL 10009990
+PS-004,Responsible cost center missing or expired,High,P-1000-010.1.3,FKSTL 10001110
+PS-004,Responsible cost center missing or expired,High,P-3000-004.1.1.3,FKSTL 30009990
+PS-005,Settlement receiver missing or expired,Critical,P-1000-002.1.1/001,KOSTL 10009991
+PS-005,Settlement receiver missing or expired,Critical,P-1000-003.1.2.1/001,KOSTL 10009991
+PS-005,Settlement receiver missing or expired,Critical,P-1000-005.1.2/001,KOSTL 10002160
+PS-006,Settlement percentages do not total 100%,Critical,P-3000-001.1.1,Total 90.0%
+PS-006,Settlement percentages do not total 100%,Critical,P-2000-005.1.2.1,Total 90.0%
+PS-006,Settlement percentages do not total 100%,Critical,P-2000-003.1.2,Total 90.0%
+PS-007,Account-assignment WBS element without settlement rule,High,P-1000-007.1.1,No settlement rule
+PS-007,Account-assignment WBS element without settlement rule,High,P-2000-004.1.2.2,No settlement rule
+PS-007,Account-assignment WBS element without settlement rule,High,P-3000-004.1.1.2,No settlement rule
+PS-008,Project profile not in the value map,Critical,P-2000-005,PROFL ZPS0099
+OI-001,Open item for a customer/vendor not in master data,Critical,1000/1800000032/2026/001,Customer 0000199901
+OI-001,Open item for a customer/vendor not in master data,Critical,2000/1800000147/2026/001,Customer 0000199902
+OI-001,Open item for a customer/vendor not in master data,Critical,2000/1800000214/2026/001,Customer 0000199900
+OI-001,Open item for a customer/vendor not in master data,Critical,1000/1800000415/2026/001,Customer 0000199903
+OI-001,Open item for a customer/vendor not in master data,Critical,2000/5100000028/2026/001,Vendor 0000299902
+OI-001,Open item for a customer/vendor not in master data,Critical,2000/5100000174/2026/001,Vendor 0000299901
+OI-001,Open item for a customer/vendor not in master data,Critical,1000/5100000274/2026/001,Vendor 0000299900
+OI-002,Posting date after cutover,High,3000/1800000149/2026/001,BUDAT 2027-01-16
+OI-002,Posting date after cutover,High,1000/1800000291/2026/001,BUDAT 2027-01-02
+OI-002,Posting date after cutover,High,2000/1800000359/2026/001,BUDAT 2027-01-17
+OI-002,Posting date after cutover,High,2000/5100000079/2026/001,BUDAT 2027-01-13
+OI-002,Posting date after cutover,High,1000/5100000181/2026/001,BUDAT 2027-01-10
+OI-002,Posting date after cutover,High,3000/5100000197/2026/001,BUDAT 2027-01-17
+OI-003,Document currency missing,Critical,1000/1800000012/2026/001,WAERS is blank
+OI-003,Document currency missing,Critical,1000/1800000332/2026/001,WAERS is blank
+OI-003,Document currency missing,Critical,1000/5100000018/2026/001,WAERS is blank
+OI-003,Document currency missing,Critical,3000/5100000254/2026/001,WAERS is blank
+OI-004,Baseline date missing,High,3000/1800000102/2026/001,ZFBDT is blank
+OI-004,Baseline date missing,High,3000/1800000112/2026/001,ZFBDT is blank
+OI-004,Baseline date missing,High,3000/1800000289/2026/001,ZFBDT is blank
+OI-004,Baseline date missing,High,3000/5100000082/2026/001,ZFBDT is blank
+OI-004,Baseline date missing,High,1000/5100000309/2026/001,ZFBDT is blank
+OI-004,Baseline date missing,High,2000/5100000235/2026/001,ZFBDT is blank
+OI-005,Item reconciliation account differs from master,High,1000/1800000191/2026/001,HKONT 100000 vs master 140000
+OI-005,Item reconciliation account differs from master,High,1000/1800000480/2026/001,HKONT 100000 vs master 140000
+OI-005,Item reconciliation account differs from master,High,1000/5100000004/2026/001,HKONT 100000 vs master 160000
+OI-005,Item reconciliation account differs from master,High,1000/5100000222/2026/001,HKONT 100000 vs master 160000
+OI-006,Duplicate open-item document keys,Critical,1000/1800000198/2026/001,2 rows
+OI-006,Duplicate open-item document keys,Critical,1000/1800000196/2026/001,2 rows

@@ -1,0 +1,1430 @@
+{
+  "tables": {
+    "CSKS_cost_centers": {
+      "rows": 92,
+      "columns": {
+        "KOKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "A999 (92)",
+          "personal_data": false,
+          "top_values": "A000 (92)",
+          "min": "",
+          "max": ""
+        },
+        "KOSTL": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 90,
+          "patterns": "99999999 (92)",
+          "personal_data": false,
+          "top_values": "30001240 (2); 20001130 (2); 10001110 (1); 20002250 (1); 30001160 (1)",
+          "min": "",
+          "max": ""
+        },
+        "DATAB": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "9999-99-99 (92)",
+          "personal_data": false,
+          "top_values": "2015-01-01 (92)",
+          "min": "2015-01-01",
+          "max": "2015-01-01"
+        },
+        "DATBI": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "9999-99-99 (92)",
+          "personal_data": false,
+          "top_values": "9999-12-31 (83); 2024-12-31 (9)",
+          "min": "2024-12-31",
+          "max": "9999-12-31"
+        },
+        "BUKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 4,
+          "patterns": "9999 (92)",
+          "personal_data": false,
+          "top_values": "3000 (31); 2000 (30); 1000 (29); 9000 (2)",
+          "min": "",
+          "max": ""
+        },
+        "PRCTR": {
+          "type": "text",
+          "fill_rate": 0.9674,
+          "distinct": 12,
+          "patterns": "9999AA99 (89)",
+          "personal_data": false,
+          "top_values": "3000PC01 (11); 3000PC04 (11); 1000PC03 (10); 1000PC02 (9); 2000PC02 (9)",
+          "min": "",
+          "max": ""
+        },
+        "KOSAR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 6,
+          "patterns": "A (92)",
+          "personal_data": false,
+          "top_values": "H (32); V (18); F (18); W (12); E (6)",
+          "min": "",
+          "max": ""
+        },
+        "VERAK": {
+          "type": "text",
+          "fill_rate": 0.9565,
+          "distinct": 73,
+          "patterns": "",
+          "personal_data": true
+        },
+        "KTEXT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 30,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "IT Services - Plant 1 (4); Warehouse - Plant 1 (4); Finance - Plant 1 (3); Human Resources - Plant 2 (3); Logistics - Plant 2 (3)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "CSKB_cost_elements": {
+      "rows": 9,
+      "columns": {
+        "KOKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "A999 (9)",
+          "personal_data": false,
+          "top_values": "A000 (9)",
+          "min": "",
+          "max": ""
+        },
+        "KSTAR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 9,
+          "patterns": "999999 (9)",
+          "personal_data": false,
+          "top_values": "400000 (1); 500000 (1); 600000 (1); 610000 (1); 620000 (1)",
+          "min": "",
+          "max": ""
+        },
+        "DATAB": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "9999-99-99 (9)",
+          "personal_data": false,
+          "top_values": "2015-01-01 (8); 2020-01-01 (1)",
+          "min": "2015-01-01",
+          "max": "2020-01-01"
+        },
+        "DATBI": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "9999-99-99 (9)",
+          "personal_data": false,
+          "top_values": "9999-12-31 (9)",
+          "min": "9999-12-31",
+          "max": "9999-12-31"
+        },
+        "KATYP": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 4,
+          "patterns": "9 (6); 99 (3)",
+          "personal_data": false,
+          "top_values": "1 (6); 11 (1); 42 (1); 21 (1)",
+          "min": "",
+          "max": ""
+        },
+        "KTEXT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 9,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "Sales revenue - products (1); Cost of materials (1); Salaries and wages (1); Rent and facilities (1); Travel expenses (1)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "SKB1_gl_accounts": {
+      "rows": 33,
+      "columns": {
+        "KTOPL": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "AAAA (33)",
+          "personal_data": false,
+          "top_values": "CAIN (33)",
+          "min": "",
+          "max": ""
+        },
+        "SAKNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 11,
+          "patterns": "999999 (33)",
+          "personal_data": false,
+          "top_values": "100000 (3); 140000 (3); 160000 (3); 199999 (3); 300000 (3)",
+          "min": "",
+          "max": ""
+        },
+        "BUKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "9999 (33)",
+          "personal_data": false,
+          "top_values": "1000 (11); 2000 (11); 3000 (11)",
+          "min": "",
+          "max": ""
+        },
+        "TXT50": {
+          "type": "text",
+          "fill_rate": 0.9394,
+          "distinct": 11,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "Trade receivables - domestic (3); Trade payables - domestic (3); Data migration clearing account (3); Retained earnings (3); Sales revenue - products (3)",
+          "min": "",
+          "max": ""
+        },
+        "KTOKS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "AA (33)",
+          "personal_data": false,
+          "top_values": "PL (18); BS (15)",
+          "min": "",
+          "max": ""
+        },
+        "XBILK": {
+          "type": "text",
+          "fill_rate": 0.4545,
+          "distinct": 1,
+          "patterns": "A (15)",
+          "personal_data": false,
+          "top_values": "X (15)",
+          "min": "",
+          "max": ""
+        },
+        "MITKZ": {
+          "type": "text",
+          "fill_rate": 0.1818,
+          "distinct": 2,
+          "patterns": "A (6)",
+          "personal_data": false,
+          "top_values": "D (3); K (3)",
+          "min": "",
+          "max": ""
+        },
+        "XOPVW": {
+          "type": "text",
+          "fill_rate": 0.0909,
+          "distinct": 1,
+          "patterns": "A (3)",
+          "personal_data": false,
+          "top_values": "X (3)",
+          "min": "",
+          "max": ""
+        },
+        "WAERS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "AAA (33)",
+          "personal_data": false,
+          "top_values": "USD (11); EUR (11); INR (11)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "KNA1_customers": {
+      "rows": 607,
+      "columns": {
+        "KUNNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 604,
+          "patterns": "9999999999 (607)",
+          "personal_data": false,
+          "top_values": "0000100255 (2); 0000100315 (2); 0000100569 (2); 0000100400 (1); 0000100401 (1)",
+          "min": "",
+          "max": ""
+        },
+        "NAME1": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 604,
+          "patterns": "",
+          "personal_data": true
+        },
+        "LAND1": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 4,
+          "patterns": "AA (607)",
+          "personal_data": false,
+          "top_values": "US (224); DE (200); IN (145); CA (38)",
+          "min": "",
+          "max": ""
+        },
+        "PSTLZ": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 600,
+          "patterns": "99999 (422); 999999 (144); A9A 9A9 (37); 9999 (4)",
+          "personal_data": true
+        },
+        "ORT01": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 23,
+          "patterns": "",
+          "personal_data": true
+        },
+        "SMTP_ADDR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 603,
+          "patterns": "",
+          "personal_data": true
+        },
+        "KTOKD": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 4,
+          "patterns": "A999 (583); AAA (24)",
+          "personal_data": false,
+          "top_values": "Z001 (545); Z002 (37); CPD (24); Z999 (1)",
+          "min": "",
+          "max": ""
+        },
+        "ERDAT": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 562,
+          "patterns": "9999-99-99 (607)",
+          "personal_data": false,
+          "top_values": "2013-12-22 (3); 2015-10-31 (3); 2019-01-28 (3); 2020-11-04 (3); 2020-08-01 (2)",
+          "min": "2012-01-02",
+          "max": "2026-08-10"
+        },
+        "LOEVM": {
+          "type": "text",
+          "fill_rate": 0.0428,
+          "distinct": 1,
+          "patterns": "A (26)",
+          "personal_data": false,
+          "top_values": "X (26)",
+          "min": "",
+          "max": ""
+        },
+        "SPERR": {
+          "type": "text",
+          "fill_rate": 0.0165,
+          "distinct": 1,
+          "patterns": "A (10)",
+          "personal_data": false,
+          "top_values": "X (10)",
+          "min": "",
+          "max": ""
+        },
+        "ZZ_LAST_POSTING": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 397,
+          "patterns": "9999-99-99 (607)",
+          "personal_data": false,
+          "top_values": "2026-12-24 (6); 2026-12-03 (6); 2026-12-28 (6); 2026-12-08 (6); 2026-11-25 (6)",
+          "min": "2016-02-29",
+          "max": "2026-12-31"
+        }
+      }
+    },
+    "KNB1_customer_company_codes": {
+      "rows": 662,
+      "columns": {
+        "KUNNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 604,
+          "patterns": "9999999999 (662)",
+          "personal_data": false,
+          "top_values": "0000100247 (2); 0000100252 (2); 0000100236 (2); 0000100239 (2); 0000100515 (2)",
+          "min": "",
+          "max": ""
+        },
+        "BUKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "9999 (662)",
+          "personal_data": false,
+          "top_values": "1000 (276); 2000 (220); 3000 (166)",
+          "min": "",
+          "max": ""
+        },
+        "AKONT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "999999 (662)",
+          "personal_data": false,
+          "top_values": "140000 (659); 100000 (3)",
+          "min": "",
+          "max": ""
+        },
+        "ZTERM": {
+          "type": "text",
+          "fill_rate": 0.994,
+          "distinct": 7,
+          "patterns": "AA99 (436); A999 (161); 9999 (59); A99 (2)",
+          "personal_data": false,
+          "top_values": "NT30 (229); NT60 (109); Z030 (106); NT45 (98); 0001 (59)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "LFA1_vendors": {
+      "rows": 406,
+      "columns": {
+        "LIFNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 404,
+          "patterns": "9999999999 (406)",
+          "personal_data": false,
+          "top_values": "0000200112 (2); 0000200330 (2); 0000200001 (1); 0000200268 (1); 0000200277 (1)",
+          "min": "",
+          "max": ""
+        },
+        "NAME1": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 404,
+          "patterns": "",
+          "personal_data": true
+        },
+        "LAND1": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "AA (406)",
+          "personal_data": false,
+          "top_values": "US (150); DE (133); IN (123)",
+          "min": "",
+          "max": ""
+        },
+        "PSTLZ": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 399,
+          "patterns": "99999 (285); 999999 (120); 9999 (1)",
+          "personal_data": true
+        },
+        "ORT01": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 19,
+          "patterns": "",
+          "personal_data": true
+        },
+        "SMTP_ADDR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 403,
+          "patterns": "",
+          "personal_data": true
+        },
+        "STCD1": {
+          "type": "text",
+          "fill_rate": 0.9901,
+          "distinct": 396,
+          "patterns": "99-9999999 (150); AA999999999 (133); 99AAAAA9999A9AA (87); 99AAAAA9999A9A9 (32)",
+          "personal_data": true
+        },
+        "KTOKK": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "A999 (385); AAA (21)",
+          "personal_data": false,
+          "top_values": "Z100 (385); CPD (21)",
+          "min": "",
+          "max": ""
+        },
+        "ERDAT": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 381,
+          "patterns": "9999-99-99 (406)",
+          "personal_data": false,
+          "top_values": "2024-04-04 (2); 2014-09-21 (2); 2013-09-06 (2); 2012-11-30 (2); 2019-06-27 (2)",
+          "min": "2012-01-03",
+          "max": "2026-04-25"
+        },
+        "LOEVM": {
+          "type": "text",
+          "fill_rate": 0.0468,
+          "distinct": 1,
+          "patterns": "A (19)",
+          "personal_data": false,
+          "top_values": "X (19)",
+          "min": "",
+          "max": ""
+        },
+        "SPERR": {
+          "type": "text",
+          "fill_rate": 0.0271,
+          "distinct": 1,
+          "patterns": "A (11)",
+          "personal_data": false,
+          "top_values": "X (11)",
+          "min": "",
+          "max": ""
+        },
+        "ZZ_LAST_POSTING": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 284,
+          "patterns": "9999-99-99 (406)",
+          "personal_data": false,
+          "top_values": "2026-12-30 (6); 2026-12-12 (5); 2026-12-05 (5); 2026-10-29 (4); 2026-11-18 (4)",
+          "min": "2016-03-11",
+          "max": "2026-12-31"
+        }
+      }
+    },
+    "LFB1_vendor_company_codes": {
+      "rows": 441,
+      "columns": {
+        "LIFNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 404,
+          "patterns": "9999999999 (441)",
+          "personal_data": false,
+          "top_values": "0000200001 (2); 0000200377 (2); 0000200035 (2); 0000200242 (2); 0000200243 (2)",
+          "min": "",
+          "max": ""
+        },
+        "BUKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "9999 (441)",
+          "personal_data": false,
+          "top_values": "1000 (165); 2000 (140); 3000 (136)",
+          "min": "",
+          "max": ""
+        },
+        "AKONT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "999999 (441)",
+          "personal_data": false,
+          "top_values": "160000 (439); 140000 (2)",
+          "min": "",
+          "max": ""
+        },
+        "ZTERM": {
+          "type": "text",
+          "fill_rate": 0.9932,
+          "distinct": 7,
+          "patterns": "AA99 (281); A999 (117); 9999 (38); A99 (2)",
+          "personal_data": false,
+          "top_values": "NT30 (138); NT60 (82); Z030 (69); NT45 (61); Z010 (48)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "PROJ_projects": {
+      "rows": 25,
+      "columns": {
+        "PSPID": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 25,
+          "patterns": "A-9999-999 (25)",
+          "personal_data": false,
+          "top_values": "P-1000-001 (1); P-2000-004 (1); P-3000-006 (1); P-3000-005 (1); P-3000-004 (1)",
+          "min": "",
+          "max": ""
+        },
+        "POST1": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 21,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "Plant upgrade 001 (2); Customer order 003 (2); Customer order 007 (2); Plant upgrade 006 (2); Plant upgrade 002 (1)",
+          "min": "",
+          "max": ""
+        },
+        "VBUKR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "9999 (25)",
+          "personal_data": false,
+          "top_values": "1000 (10); 2000 (8); 3000 (7)",
+          "min": "",
+          "max": ""
+        },
+        "PROFL": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 4,
+          "patterns": "AAA9999 (25)",
+          "personal_data": false,
+          "top_values": "ZPS0002 (11); ZPS0001 (7); ZPS0003 (6); ZPS0099 (1)",
+          "min": "",
+          "max": ""
+        },
+        "VERNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 23,
+          "patterns": "",
+          "personal_data": true
+        },
+        "PLFAZ": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 25,
+          "patterns": "9999-99-99 (25)",
+          "personal_data": false,
+          "top_values": "2025-07-31 (1); 2024-05-05 (1); 2024-07-24 (1); 2025-09-01 (1); 2025-02-23 (1)",
+          "min": "2024-03-24",
+          "max": "2026-09-01"
+        },
+        "PLSEZ": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 25,
+          "patterns": "9999-99-99 (25)",
+          "personal_data": false,
+          "top_values": "2026-11-10 (1); 2025-06-21 (1); 2026-06-05 (1); 2027-02-17 (1); 2026-09-29 (1)",
+          "min": "2024-12-13",
+          "max": "2028-11-20"
+        }
+      }
+    },
+    "PRPS_wbs_elements": {
+      "rows": 204,
+      "columns": {
+        "POSID": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 204,
+          "patterns": "A-9999-999.9.9.9 (102); A-9999-999.9.9 (77); A-9999-999.9 (25)",
+          "personal_data": false,
+          "top_values": "P-1000-001.1 (1); P-2000-006.1.2 (1); P-2000-005.1.2.2 (1); P-2000-005.1.2.3 (1); P-2000-005.1.3 (1)",
+          "min": "",
+          "max": ""
+        },
+        "PSPHI": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 27,
+          "patterns": "A-9999-999 (204)",
+          "personal_data": false,
+          "top_values": "P-2000-005 (15); P-1000-002 (14); P-1000-001 (12); P-2000-001 (12); P-1000-009 (11)",
+          "min": "",
+          "max": ""
+        },
+        "POST1": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 17,
+          "patterns": "Aaaa aaaaaaa 9.9 (102); Aaaaa 9 (77); Aaaaaaa aaaaaaa (25)",
+          "personal_data": false,
+          "top_values": "Overall project (25); Phase 2 (25); Phase 1 (25); Phase 3 (18); Work package 1.1 (14)",
+          "min": "",
+          "max": ""
+        },
+        "STUFE": {
+          "type": "number",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "3 (102); 2 (77); 1 (25)",
+          "min": "1.0",
+          "max": "3.0"
+        },
+        "PARENT": {
+          "type": "text",
+          "fill_rate": 0.8775,
+          "distinct": 68,
+          "patterns": "A-9999-999.9.9 (100); A-9999-999.9 (76); A-9999-999.9.99 (2); A-9999-999.9.9.9 (1)",
+          "personal_data": false,
+          "top_values": "P-1000-001.1 (4); P-1000-002.1 (4); P-1000-008.1 (4); P-2000-005.1 (4); P-3000-002.1 (4)",
+          "min": "",
+          "max": ""
+        },
+        "PBUKR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "9999 (204)",
+          "personal_data": false,
+          "top_values": "1000 (90); 2000 (68); 3000 (46)",
+          "min": "",
+          "max": ""
+        },
+        "PRCTR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 12,
+          "patterns": "9999AA99 (204)",
+          "personal_data": false,
+          "top_values": "1000PC03 (33); 1000PC02 (30); 2000PC04 (19); 3000PC01 (19); 2000PC03 (18)",
+          "min": "",
+          "max": ""
+        },
+        "FKSTL": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 76,
+          "patterns": "99999999 (204)",
+          "personal_data": false,
+          "top_values": "10001220 (7); 10001150 (6); 10002150 (6); 20001210 (5); 10002140 (5)",
+          "min": "",
+          "max": ""
+        },
+        "PLAKZ": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "A (204)",
+          "personal_data": false,
+          "top_values": "X (204)",
+          "min": "",
+          "max": ""
+        },
+        "BELKZ": {
+          "type": "text",
+          "fill_rate": 0.6814,
+          "distinct": 1,
+          "patterns": "A (139)",
+          "personal_data": false,
+          "top_values": "X (139)",
+          "min": "",
+          "max": ""
+        },
+        "FAKKZ": {
+          "type": "text",
+          "fill_rate": 0.0539,
+          "distinct": 1,
+          "patterns": "A (11)",
+          "personal_data": false,
+          "top_values": "X (11)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "COBRB_settlement_rules": {
+      "rows": 183,
+      "columns": {
+        "POSID": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 136,
+          "patterns": "A-9999-999.9.9.9 (132); A-9999-999.9.9 (51)",
+          "personal_data": false,
+          "top_values": "P-3000-007.1.2 (2); P-3000-002.1.3 (2); P-1000-005.1.4.2 (2); P-1000-006.1.1 (2); P-1000-006.1.3 (2)",
+          "min": "",
+          "max": ""
+        },
+        "LFDNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "999 (183)",
+          "personal_data": false,
+          "top_values": "001 (136); 002 (47)",
+          "min": "",
+          "max": ""
+        },
+        "KONTY": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "AA (183)",
+          "personal_data": false,
+          "top_values": "KS (183)",
+          "min": "",
+          "max": ""
+        },
+        "KOSTL": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 72,
+          "patterns": "99999999 (183)",
+          "personal_data": false,
+          "top_values": "10002150 (7); 10002120 (6); 10002240 (6); 10001180 (6); 20001260 (5)",
+          "min": "",
+          "max": ""
+        },
+        "PROZS": {
+          "type": "number",
+          "fill_rate": 1.0,
+          "distinct": 7,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "100.0 (88); 50.0 (36); 70.0 (15); 30.0 (15); 40.0 (15)",
+          "min": "30.0",
+          "max": "100.0"
+        },
+        "PERBZ": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "AAA (183)",
+          "personal_data": false,
+          "top_values": "PER (183)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "BSID_ar_open_items": {
+      "rows": 1227,
+      "columns": {
+        "BUKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "9999 (1227)",
+          "personal_data": false,
+          "top_values": "1000 (528); 2000 (381); 3000 (318)",
+          "min": "",
+          "max": ""
+        },
+        "KUNNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 280,
+          "patterns": "9999999999 (1227)",
+          "personal_data": false,
+          "top_values": "0000100189 (8); 0000100055 (8); 0000100265 (8); 0000100285 (8); 0000100227 (8)",
+          "min": "",
+          "max": ""
+        },
+        "BELNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 528,
+          "patterns": "9999999999 (1227)",
+          "personal_data": false,
+          "top_values": "1800000198 (4); 1800000196 (4); 1800000001 (3); 1800000211 (3); 1800000218 (3)",
+          "min": "",
+          "max": ""
+        },
+        "GJAHR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "9999 (1227)",
+          "personal_data": false,
+          "top_values": "2026 (1224); 2025 (3)",
+          "min": "",
+          "max": ""
+        },
+        "BUZEI": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "999 (1227)",
+          "personal_data": false,
+          "top_values": "001 (1227)",
+          "min": "",
+          "max": ""
+        },
+        "BLDAT": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 353,
+          "patterns": "9999-99-99 (1227)",
+          "personal_data": false,
+          "top_values": "2026-05-15 (12); 2026-08-10 (9); 2026-04-12 (9); 2026-08-05 (9); 2026-11-19 (8)",
+          "min": "2025-12-28",
+          "max": "2026-12-29"
+        },
+        "BUDAT": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 360,
+          "patterns": "9999-99-99 (1227)",
+          "personal_data": false,
+          "top_values": "2026-05-06 (10); 2026-05-05 (10); 2026-09-02 (9); 2026-09-27 (9); 2026-08-14 (9)",
+          "min": "2025-12-31",
+          "max": "2027-01-17"
+        },
+        "ZFBDT": {
+          "type": "date",
+          "fill_rate": 0.9976,
+          "distinct": 353,
+          "patterns": "9999-99-99 (1224)",
+          "personal_data": false,
+          "top_values": "2026-05-15 (12); 2026-08-10 (9); 2026-04-12 (9); 2026-08-05 (9); 2026-11-19 (8)",
+          "min": "2025-12-28",
+          "max": "2026-12-29"
+        },
+        "ZTERM": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 6,
+          "patterns": "AA99 (743); A999 (354); 9999 (130)",
+          "personal_data": false,
+          "top_values": "NT30 (399); Z030 (246); NT60 (196); NT45 (148); 0001 (130)",
+          "min": "",
+          "max": ""
+        },
+        "WAERS": {
+          "type": "text",
+          "fill_rate": 0.9984,
+          "distinct": 4,
+          "patterns": "AAA (1225)",
+          "personal_data": false,
+          "top_values": "USD (534); EUR (335); INR (281); CAD (75)",
+          "min": "",
+          "max": ""
+        },
+        "WRBTR": {
+          "type": "number",
+          "fill_rate": 1.0,
+          "distinct": 1227,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "1342.88 (1); 4204.39 (1); 19063.96 (1); 11040.26 (1); 4097.24 (1)",
+          "min": "78.52",
+          "max": "4218419.56"
+        },
+        "DMBTR": {
+          "type": "number",
+          "fill_rate": 1.0,
+          "distinct": 1226,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "1856.76 (2); 1342.88 (1); 6282.65 (1); 19063.96 (1); 11040.26 (1)",
+          "min": "72.24",
+          "max": "4218419.56"
+        },
+        "SHKZG": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "A (1227)",
+          "personal_data": false,
+          "top_values": "S (1109); H (118)",
+          "min": "",
+          "max": ""
+        },
+        "HKONT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "999999 (1227)",
+          "personal_data": false,
+          "top_values": "140000 (1225); 100000 (2)",
+          "min": "",
+          "max": ""
+        },
+        "SGTXT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "Aaaaaaa (1109); Aaaaaa aaaa (118)",
+          "personal_data": false,
+          "top_values": "Invoice (1109); Credit memo (118)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "BSIK_ap_open_items": {
+      "rows": 885,
+      "columns": {
+        "BUKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "9999 (885)",
+          "personal_data": false,
+          "top_values": "1000 (333); 3000 (307); 2000 (245)",
+          "min": "",
+          "max": ""
+        },
+        "LIFNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 198,
+          "patterns": "9999999999 (885)",
+          "personal_data": false,
+          "top_values": "0000200157 (8); 0000200344 (8); 0000200365 (8); 0000200088 (8); 0000200111 (8)",
+          "min": "",
+          "max": ""
+        },
+        "BELNR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 333,
+          "patterns": "9999999999 (885)",
+          "personal_data": false,
+          "top_values": "5100000001 (3); 5100000155 (3); 5100000157 (3); 5100000158 (3); 5100000159 (3)",
+          "min": "",
+          "max": ""
+        },
+        "GJAHR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "9999 (885)",
+          "personal_data": false,
+          "top_values": "2026 (882); 2025 (3)",
+          "min": "",
+          "max": ""
+        },
+        "BUZEI": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "999 (885)",
+          "personal_data": false,
+          "top_values": "001 (885)",
+          "min": "",
+          "max": ""
+        },
+        "BLDAT": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 330,
+          "patterns": "9999-99-99 (885)",
+          "personal_data": false,
+          "top_values": "2026-08-21 (9); 2026-05-30 (8); 2026-01-04 (8); 2026-02-10 (8); 2026-12-25 (8)",
+          "min": "2025-12-27",
+          "max": "2026-12-30"
+        },
+        "BUDAT": {
+          "type": "date",
+          "fill_rate": 1.0,
+          "distinct": 338,
+          "patterns": "9999-99-99 (885)",
+          "personal_data": false,
+          "top_values": "2026-07-27 (9); 2026-07-22 (9); 2026-03-17 (8); 2026-04-06 (7); 2026-02-14 (7)",
+          "min": "2025-12-31",
+          "max": "2027-01-17"
+        },
+        "ZFBDT": {
+          "type": "date",
+          "fill_rate": 0.9966,
+          "distinct": 330,
+          "patterns": "9999-99-99 (882)",
+          "personal_data": false,
+          "top_values": "2026-08-21 (9); 2026-01-04 (8); 2026-02-10 (8); 2026-12-25 (8); 2026-02-14 (7)",
+          "min": "2025-12-27",
+          "max": "2026-12-30"
+        },
+        "ZTERM": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 6,
+          "patterns": "AA99 (546); A999 (255); 9999 (84)",
+          "personal_data": false,
+          "top_values": "NT30 (252); NT60 (172); Z030 (154); NT45 (122); Z010 (101)",
+          "min": "",
+          "max": ""
+        },
+        "WAERS": {
+          "type": "text",
+          "fill_rate": 0.9977,
+          "distinct": 3,
+          "patterns": "AAA (883)",
+          "personal_data": false,
+          "top_values": "USD (390); INR (274); EUR (219)",
+          "min": "",
+          "max": ""
+        },
+        "WRBTR": {
+          "type": "number",
+          "fill_rate": 1.0,
+          "distinct": 885,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "172532.42 (1); 1456.07 (1); 872.45 (1); 12899.79 (1); 2142.81 (1)",
+          "min": "209.77",
+          "max": "5273829.78"
+        },
+        "DMBTR": {
+          "type": "number",
+          "fill_rate": 1.0,
+          "distinct": 885,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "172532.42 (1); 1456.07 (1); 872.45 (1); 12899.79 (1); 2142.81 (1)",
+          "min": "209.77",
+          "max": "5273829.78"
+        },
+        "SHKZG": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "A (885)",
+          "personal_data": false,
+          "top_values": "H (789); S (96)",
+          "min": "",
+          "max": ""
+        },
+        "HKONT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "999999 (885)",
+          "personal_data": false,
+          "top_values": "160000 (883); 100000 (2)",
+          "min": "",
+          "max": ""
+        },
+        "SGTXT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 2,
+          "patterns": "Aaaaaa aaaaaaa (789); Aaaaa aaaa (96)",
+          "personal_data": false,
+          "top_values": "Vendor invoice (789); Debit memo (96)",
+          "min": "",
+          "max": ""
+        }
+      }
+    },
+    "GL_BALANCES_cutover": {
+      "rows": 33,
+      "columns": {
+        "RBUKRS": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "9999 (33)",
+          "personal_data": false,
+          "top_values": "2000 (12); 1000 (11); 3000 (10)",
+          "min": "",
+          "max": ""
+        },
+        "RACCT": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 12,
+          "patterns": "999999 (33)",
+          "personal_data": false,
+          "top_values": "100000 (3); 140000 (3); 160000 (3); 199999 (3); 400000 (3)",
+          "min": "",
+          "max": ""
+        },
+        "RYEAR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 1,
+          "patterns": "9999 (33)",
+          "personal_data": false,
+          "top_values": "2026 (33)",
+          "min": "",
+          "max": ""
+        },
+        "RTCUR": {
+          "type": "text",
+          "fill_rate": 1.0,
+          "distinct": 3,
+          "patterns": "AAA (33)",
+          "personal_data": false,
+          "top_values": "EUR (12); USD (11); INR (10)",
+          "min": "",
+          "max": ""
+        },
+        "HSLVT": {
+          "type": "number",
+          "fill_rate": 1.0,
+          "distinct": 31,
+          "patterns": "",
+          "personal_data": false,
+          "top_values": "0.0 (3); 2388995.22 (1); 6818255.2 (1); 147259345.72 (1); 38721383.13 (1)",
+          "min": "-1704423628.1",
+          "max": "927884025.23"
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "RULE_ID": "CC-001",
+      "CHECK": "Duplicate cost center keys",
+      "SEVERITY": "Critical",
+      "CHECKED": 92,
+      "FINDINGS": 2
+    },
+    {
+      "RULE_ID": "CC-002",
+      "CHECK": "Cost center without profit center",
+      "SEVERITY": "High",
+      "CHECKED": 92,
+      "FINDINGS": 3
+    },
+    {
+      "RULE_ID": "CC-003",
+      "CHECK": "Cost center in an out-of-scope company code",
+      "SEVERITY": "Critical",
+      "CHECKED": 92,
+      "FINDINGS": 2
+    },
+    {
+      "RULE_ID": "CC-004",
+      "CHECK": "Expired cost center still referenced",
+      "SEVERITY": "High",
+      "CHECKED": 92,
+      "FINDINGS": 2
+    },
+    {
+      "RULE_ID": "CC-005",
+      "CHECK": "Cost center without person responsible",
+      "SEVERITY": "Low",
+      "CHECKED": 92,
+      "FINDINGS": 4
+    },
+    {
+      "RULE_ID": "GL-001",
+      "CHECK": "Balance on an account missing from the GL master",
+      "SEVERITY": "Critical",
+      "CHECKED": 33,
+      "FINDINGS": 1
+    },
+    {
+      "RULE_ID": "GL-002",
+      "CHECK": "Partner reconciliation account of the wrong type",
+      "SEVERITY": "Critical",
+      "CHECKED": 1103,
+      "FINDINGS": 5
+    },
+    {
+      "RULE_ID": "GL-003",
+      "CHECK": "GL account without description",
+      "SEVERITY": "Low",
+      "CHECKED": 33,
+      "FINDINGS": 2
+    },
+    {
+      "RULE_ID": "GL-004",
+      "CHECK": "Primary cost element without GL account",
+      "SEVERITY": "Critical",
+      "CHECKED": 7,
+      "FINDINGS": 1
+    },
+    {
+      "RULE_ID": "TB-001",
+      "CHECK": "Trial balance does not net to zero",
+      "SEVERITY": "Critical",
+      "CHECKED": 3,
+      "FINDINGS": 1
+    },
+    {
+      "RULE_ID": "TB-002",
+      "CHECK": "Reconciliation account differs from open-item subledger",
+      "SEVERITY": "Critical",
+      "CHECKED": 6,
+      "FINDINGS": 1
+    },
+    {
+      "RULE_ID": "BP-001",
+      "CHECK": "Duplicate customer/vendor keys in the extract",
+      "SEVERITY": "Critical",
+      "CHECKED": 1013,
+      "FINDINGS": 5
+    },
+    {
+      "RULE_ID": "BP-002",
+      "CHECK": "Likely duplicate partners (normalized name + country + postal code)",
+      "SEVERITY": "High",
+      "CHECKED": 1008,
+      "FINDINGS": 8
+    },
+    {
+      "RULE_ID": "BP-003",
+      "CHECK": "Postal code does not match the country format",
+      "SEVERITY": "High",
+      "CHECKED": 1013,
+      "FINDINGS": 10
+    },
+    {
+      "RULE_ID": "BP-004",
+      "CHECK": "E-mail address not well formed",
+      "SEVERITY": "Low",
+      "CHECKED": 1013,
+      "FINDINGS": 7
+    },
+    {
+      "RULE_ID": "BP-005",
+      "CHECK": "Payment terms missing in company code data",
+      "SEVERITY": "High",
+      "CHECKED": 1103,
+      "FINDINGS": 7
+    },
+    {
+      "RULE_ID": "BP-006",
+      "CHECK": "Payment terms not in the value map",
+      "SEVERITY": "Critical",
+      "CHECKED": 1103,
+      "FINDINGS": 4
+    },
+    {
+      "RULE_ID": "BP-007",
+      "CHECK": "Flagged for deletion but has open items",
+      "SEVERITY": "High",
+      "CHECKED": 1013,
+      "FINDINGS": 4
+    },
+    {
+      "RULE_ID": "BP-008",
+      "CHECK": "Account group not in the value map",
+      "SEVERITY": "Critical",
+      "CHECKED": 1013,
+      "FINDINGS": 1
+    },
+    {
+      "RULE_ID": "BP-009",
+      "CHECK": "Name has extra spaces",
+      "SEVERITY": "Low",
+      "CHECKED": 1013,
+      "FINDINGS": 10
+    },
+    {
+      "RULE_ID": "BP-010",
+      "CHECK": "German/Indian vendor without tax number",
+      "SEVERITY": "High",
+      "CHECKED": 256,
+      "FINDINGS": 4
+    },
+    {
+      "RULE_ID": "PS-001",
+      "CHECK": "WBS element without an existing project",
+      "SEVERITY": "Critical",
+      "CHECKED": 204,
+      "FINDINGS": 2
+    },
+    {
+      "RULE_ID": "PS-002",
+      "CHECK": "WBS parent missing",
+      "SEVERITY": "Critical",
+      "CHECKED": 204,
+      "FINDINGS": 2
+    },
+    {
+      "RULE_ID": "PS-002",
+      "CHECK": "WBS hierarchy loop",
+      "SEVERITY": "Critical",
+      "CHECKED": 204,
+      "FINDINGS": 2
+    },
+    {
+      "RULE_ID": "PS-003",
+      "CHECK": "WBS company code differs from project",
+      "SEVERITY": "High",
+      "CHECKED": 204,
+      "FINDINGS": 3
+    },
+    {
+      "RULE_ID": "PS-004",
+      "CHECK": "Responsible cost center missing or expired",
+      "SEVERITY": "High",
+      "CHECKED": 204,
+      "FINDINGS": 4
+    },
+    {
+      "RULE_ID": "PS-005",
+      "CHECK": "Settlement receiver missing or expired",
+      "SEVERITY": "Critical",
+      "CHECKED": 183,
+      "FINDINGS": 3
+    },
+    {
+      "RULE_ID": "PS-006",
+      "CHECK": "Settlement percentages do not total 100%",
+      "SEVERITY": "Critical",
+      "CHECKED": 136,
+      "FINDINGS": 3
+    },
+    {
+      "RULE_ID": "PS-007",
+      "CHECK": "Account-assignment WBS element without settlement rule",
+      "SEVERITY": "High",
+      "CHECKED": 139,
+      "FINDINGS": 3
+    },
+    {
+      "RULE_ID": "PS-008",
+      "CHECK": "Project profile not in the value map",
+      "SEVERITY": "Critical",
+      "CHECKED": 25,
+      "FINDINGS": 1
+    },
+    {
+      "RULE_ID": "OI-001",
+      "CHECK": "Open item for a customer/vendor not in master data",
+      "SEVERITY": "Critical",
+      "CHECKED": 2112,
+      "FINDINGS": 7
+    },
+    {
+      "RULE_ID": "OI-002",
+      "CHECK": "Posting date after cutover",
+      "SEVERITY": "High",
+      "CHECKED": 2112,
+      "FINDINGS": 6
+    },
+    {
+      "RULE_ID": "OI-003",
+      "CHECK": "Document currency missing",
+      "SEVERITY": "Critical",
+      "CHECKED": 2112,
+      "FINDINGS": 4
+    },
+    {
+      "RULE_ID": "OI-004",
+      "CHECK": "Baseline date missing",
+      "SEVERITY": "High",
+      "CHECKED": 2112,
+      "FINDINGS": 6
+    },
+    {
+      "RULE_ID": "OI-005",
+      "CHECK": "Item reconciliation account differs from master",
+      "SEVERITY": "High",
+      "CHECKED": 2112,
+      "FINDINGS": 4
+    },
+    {
+      "RULE_ID": "OI-006",
+      "CHECK": "Duplicate open-item document keys",
+      "SEVERITY": "Critical",
+      "CHECKED": 2112,
+      "FINDINGS": 2
+    }
+  ]
+}

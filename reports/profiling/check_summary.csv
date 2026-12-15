@@ -1,0 +1,37 @@
+RULE_ID,CHECK,OBJECT,SEVERITY,CHECKED,FINDINGS,SAMPLE_KEYS
+CC-001,Duplicate cost center keys,Cost Center,Critical,92,2,"30001240, 20001130"
+CC-002,Cost center without profit center,Cost Center,High,92,3,"10001170, 10002230, 30002190"
+CC-003,Cost center in an out-of-scope company code,Cost Center,Critical,92,2,"10002140, 20002240"
+CC-004,Expired cost center still referenced,Cost Center,High,92,2,"10001110, 10002160"
+CC-005,Cost center without person responsible,Cost Center,Low,92,4,"10001190, 10002260, 20001110"
+GL-001,Balance on an account missing from the GL master,GL Balance,Critical,33,1,2000/620500
+GL-002,Partner reconciliation account of the wrong type,Customer / Vendor,Critical,1103,5,"0000100242/3000, 0000100409/3000, 0000100589/3000"
+GL-003,GL account without description,GL Account,Low,33,2,"1000/620000, 2000/100000"
+GL-004,Primary cost element without GL account,Cost Element,Critical,7,1,630000
+TB-001,Trial balance does not net to zero,GL Balance,Critical,3,1,3000
+TB-002,Reconciliation account differs from open-item subledger,GL Balance,Critical,6,1,2000/140000
+BP-001,Duplicate customer/vendor keys in the extract,Customer / Vendor,Critical,1013,5,"0000100255, 0000100315, 0000100569"
+BP-002,Likely duplicate partners (normalized name + country + postal code),Customer / Vendor,High,1008,8,"0000100603, 0000100601, 0000100604"
+BP-003,Postal code does not match the country format,Customer / Vendor,High,1013,10,"0000100036, 0000100239, 0000100436"
+BP-004,E-mail address not well formed,Customer / Vendor,Low,1013,7,"0000100446, 0000100198, 0000100221"
+BP-005,Payment terms missing in company code data,Customer / Vendor,High,1103,7,"0000100040/3000, 0000100076/1000, 0000100498/3000"
+BP-006,Payment terms not in the value map,Customer / Vendor,Critical,1103,4,"0000100403/1000, 0000100556/3000, 0000200017/2000"
+BP-007,Flagged for deletion but has open items,Customer / Vendor,High,1013,4,"0000100589, 0000100404, 0000200251"
+BP-008,Account group not in the value map,Customer / Vendor,Critical,1013,1,0000100271
+BP-009,Name has extra spaces,Customer / Vendor,Low,1013,10,"0000100529, 0000100405, 0000100482"
+BP-010,German/Indian vendor without tax number,Vendor,High,256,4,"0000200332, 0000200126, 0000200019"
+PS-001,WBS element without an existing project,WBS Element,Critical,204,2,"P-1000-005.1.4.2, P-2000-003.1.1.3"
+PS-002,WBS parent missing,WBS Element,Critical,204,2,"P-1000-002.1.2.1, P-1000-005.1.3.2"
+PS-002,WBS hierarchy loop,WBS Element,Critical,204,2,"P-1000-009.1.4, P-1000-009.1.4.2"
+PS-003,WBS company code differs from project,WBS Element,High,204,3,"P-1000-001.1, P-1000-002.1.4.1, P-2000-001.1.1.3"
+PS-004,Responsible cost center missing or expired,WBS Element,High,204,4,"P-1000-001.1.3.1, P-1000-009.1.1, P-1000-010.1.3"
+PS-005,Settlement receiver missing or expired,Settlement Rule,Critical,183,3,"P-1000-002.1.1/001, P-1000-003.1.2.1/001, P-1000-005.1.2/001"
+PS-006,Settlement percentages do not total 100%,Settlement Rule,Critical,136,3,"P-3000-001.1.1, P-2000-005.1.2.1, P-2000-003.1.2"
+PS-007,Account-assignment WBS element without settlement rule,WBS Element,High,139,3,"P-1000-007.1.1, P-2000-004.1.2.2, P-3000-004.1.1.2"
+PS-008,Project profile not in the value map,Project,Critical,25,1,P-2000-005
+OI-001,Open item for a customer/vendor not in master data,Open Item,Critical,2112,7,"1000/1800000032/2026/001, 2000/1800000147/2026/001, 2000/1800000214/2026/001"
+OI-002,Posting date after cutover,Open Item,High,2112,6,"3000/1800000149/2026/001, 1000/1800000291/2026/001, 2000/1800000359/2026/001"
+OI-003,Document currency missing,Open Item,Critical,2112,4,"1000/1800000012/2026/001, 1000/1800000332/2026/001, 1000/5100000018/2026/001"
+OI-004,Baseline date missing,Open Item,High,2112,6,"3000/1800000102/2026/001, 3000/1800000112/2026/001, 3000/1800000289/2026/001"
+OI-005,Item reconciliation account differs from master,Open Item,High,2112,4,"1000/1800000191/2026/001, 1000/1800000480/2026/001, 1000/5100000004/2026/001"
+OI-006,Duplicate open-item document keys,Open Item,Critical,2112,2,"1000/1800000198/2026/001, 1000/1800000196/2026/001"

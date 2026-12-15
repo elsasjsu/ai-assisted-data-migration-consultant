@@ -1,4 +1,4 @@
-# 02 – AI-Assisted SAP Data Migration (FI / CO / PS / Business Partner)
+# AI-Assisted SAP Data Migration (FI / CO / PS / Business Partner)
 
 A simulated ECC → S/4HANA data migration for a fictional manufacturer, built the way
 a real migration project is delivered: requirements → functional spec → synthetic
@@ -23,10 +23,10 @@ and GL balances for reconciliation.
 ## Quick start
 
 ```bash
-cd 02-ai-assisted-migration
 pip install -r requirements.txt
-make data     # or: python -m src.data_generation.generate_sap_data
-make test     # or: python -m pytest -q
+make data      # generate the legacy extracts   (python -m src.data_generation.generate_sap_data)
+make profile   # profile them, write the report (python -m src.profiling.run_profiling)
+make test      # run all tests                  (python -m pytest -q)
 ```
 
 Options: `--seed 7` for a different but reproducible dataset, `--scale 2` for double
@@ -70,6 +70,25 @@ claiming it.
 Plus 194 expected **exclusions** (one-time accounts, deletion flags, inactive accounts,
 expired cost centers) to test the selection rules.
 
+## Data profiling (`reports/profiling/`)
+
+`make profile` reads all 13 extracts and writes
+[`profiling_report.html`](reports/profiling/profiling_report.html) (download and open in a
+browser), plus CSV and JSON outputs.
+
+| Part | What it does |
+|---|---|
+| Extract completeness | Compares record counts with the extraction manifest (REQ-002) |
+| Field profiles | Fill rate, distinct values, min/max, top values and character patterns per column (e.g. postal codes `99999` vs `A9A 9A9`) |
+| 36 SQL checks (DuckDB) | Duplicate keys, links between objects (WBS → project → cost center, settlement → cost center, open item → partner, cost element → GL account), value-map coverage, formats – each tied to a functional-spec rule ID |
+| Financial checks | Trial balance per company code; AR/AP reconciliation accounts vs open-item totals |
+| Selection preview | Records the selection rules will exclude, for business sign-off |
+| Answer-key comparison | Detects **132 of 132** injected defects and **194 of 194** expected exclusions |
+
+**Privacy:** names, e-mails, tax numbers, cities and postal codes are masked in the
+report – only counts, lengths and patterns are shown. `profile_summary.json` holds
+metadata only; it is the input the AI assistant will receive later (REQ-070).
+
 ## Documents
 
 | Document | Purpose |
@@ -87,7 +106,9 @@ expired cost centers) to test the selection rules.
 │   ├── raw/                  # synthetic ECC extracts + manifest
 │   └── ground_truth/         # injected_issues.csv (answer key)
 ├── docs/                     # requirements, functional spec
+├── reports/profiling/        # profiling report (HTML) + CSV/JSON outputs
 ├── src/data_generation/      # generate_sap_data.py
+├── src/profiling/            # loader, field profiling, SQL checks, report
 ├── tests/                    # pytest tests
 ├── Makefile
 └── requirements.txt
@@ -98,7 +119,7 @@ expired cost centers) to test the selection rules.
 - [x] Requirements document
 - [x] Functional spec with numbered rules (CR-001: scope extended to CO and PS)
 - [x] SAP-style synthetic extracts with answer key and tests
-- [ ] Data profiling report
+- [x] Data profiling report – 36 SQL checks, financial checks, HTML report
 - [ ] Cleansing (auto-fix rules) with before/after metrics
 - [ ] Validation engine and remediation reports
 - [ ] Load files in dependency order
