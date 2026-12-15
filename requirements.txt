@@ -1,11 +1,3 @@
-pandas
-numpy
-pydantic
-python-dotenv
-duckdb
-fastapi
-uvicorn
-streamlit
-requests
-pytest
-httpx
+pandas>=1.5
+numpy>=1.23
+pytest>=7.0

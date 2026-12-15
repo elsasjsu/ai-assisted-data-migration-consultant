@@ -1,0 +1,6 @@
+SOURCE_OBJECT,LEGACY_GROUP,ACTION,BP_GROUPING,BP_ROLES,DESCRIPTION
+Customer,Z001,MIGRATE,BP01,FLCU00;FLCU01,Domestic customer
+Customer,Z002,MIGRATE,BP02,FLCU00;FLCU01,Foreign customer
+Customer,CPD,EXCLUDE,,,One-time customer - not created as Business Partner (SEL-001)
+Vendor,Z100,MIGRATE,BP03,FLVN00;FLVN01,Supplier
+Vendor,CPD,EXCLUDE,,,One-time supplier - not created as Business Partner (SEL-001)

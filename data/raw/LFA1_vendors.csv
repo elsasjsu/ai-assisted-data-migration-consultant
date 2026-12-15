@@ -1,0 +1,407 @@
+LIFNR,NAME1,LAND1,PSTLZ,ORT01,SMTP_ADDR,STCD1,KTOKK,ERDAT,LOEVM,SPERR,ZZ_LAST_POSTING
+0000200001,Apex Supply AG,DE,06553,Stuttgart,accounts.payable@apexsupply.example.com,DE326632925,Z100,2025-01-23,,,2026-02-28
+0000200002,Vertex United Controls Inc.,US,59603,Atlanta,accounts.payable@vertexunitedcontrols.example.com,17-6973179,Z100,2020-12-08,,,2026-12-12
+0000200003,Summit Precision Logistics Ltd.,IN,583871,Hyderabad,accounts.payable@summitprecisionlogistics.example.com,24RWNRA6278A1Z2,Z100,2020-04-06,,,2026-12-03
+0000200004,Horizon Tooling LLC,US,48518,Atlanta,accounts.payable@horizontooling.example.com,34-3401850,Z100,2020-08-18,,,2025-05-12
+0000200005,Harbor Allied Castings Ltd.,IN,231298,Ahmedabad,accounts.payable@harboralliedcastings.example.com,28RGFTR2465D1Z1,CPD,2022-01-03,,,2025-07-21
+0000200006,Keystone Advanced Fasteners Ltd.,IN,807803,Chennai,accounts.payable@keystoneadvancedfasteners.example.com,05XQMUI4666S1ZL,Z100,2014-10-05,,,2026-12-17
+0000200007,Keystone Industrial Hydraulics AG,DE,98136,Dortmund,accounts.payable@keystoneindustrialhydraulics.example.com,DE302031360,Z100,2012-08-16,X,,2016-12-25
+0000200008,Golden Gate Industrial Industries AG,DE,56602,Hamburg,accounts.payable@goldengateindustrialindustries.example.com,DE928156566,Z100,2014-02-16,,,2022-01-02
+0000200009,Northern Global Packaging Pvt. Ltd.,IN,261730,Bengaluru,accounts.payable@northernglobalpackaging.example.com,21VMLPD1562T1ZJ,Z100,2019-02-01,,,2026-12-30
+0000200010,Highland Global Castings Ltd.,IN,330844,Coimbatore,accounts.payable@highlandglobalcastings.example.com,26YFTYU8987X1ZJ,Z100,2013-09-17,,,2019-09-26
+0000200011,Vertex Industrial Tooling Ltd.,IN,185313,Hyderabad,accounts.payable@vertexindustrialtooling.example.com,21SHXSO2594E1Z3,Z100,2020-10-08,,,2026-10-19
+0000200012,Orion Allied Components Inc.,US,57478,Seattle,accounts.payable@orionalliedcomponents.example.com,83-2710400,Z100,2012-03-15,,,2026-12-02
+0000200013,Atlas Precision Logistics Ltd.,IN,233048,Hyderabad,accounts.payable@atlasprecisionlogistics.example.com,16QPZQK1556D1ZP,Z100,2013-03-05,,,2026-07-19
+0000200014,Evergreen Packaging AG,DE,02587,Stuttgart,accounts.payable@evergreenpackaging.example.com,DE225227973,Z100,2020-03-28,,,2026-11-29
+0000200015,Pacific Allied Logistics GmbH & Co. KG,DE,64530,Leipzig,accounts.payable@pacificalliedlogistics.example.com,DE854558091,CPD,2020-08-11,,,2025-08-03
+0000200016,Unity Systems AG,DE,73950,Dortmund,accounts.payable@unitysystems.example.com,DE941249393,Z100,2020-10-30,,,2025-02-19
+0000200017,Crescent Logistics GmbH,DE,73775,Cologne,accounts.payable@crescentlogistics.example.com,DE959544263,Z100,2012-02-13,,,2026-10-19
+0000200018,Silver Valves LLC,US,65451,Seattle,accounts.payable@silvervalves.example.com,10-5166404,Z100,2015-11-06,,,2026-08-10
+0000200019,Redwood Allied Bearings Ltd.,IN,674354,Hyderabad,accounts.payable@redwoodalliedbearings.example.com,,Z100,2025-08-05,,,2026-01-25
+0000200020,Sterling Advanced Packaging GmbH & Co. KG,DE,11979,Hamburg,accounts.payable@sterlingadvancedpackaging.example.com,DE826413906,Z100,2022-03-25,,,2026-03-15
+0000200021,Rapid Global Valves Corp.,US,66837,Denver,accounts.payable@rapidglobalvalves.example.com,13-5152322,Z100,2019-02-04,,,2025-07-06
+0000200022,Keystone Precision Fasteners GmbH,DE,17254,Munich,accounts.payable@keystoneprecisionfasteners.example.com,DE665298949,Z100,2016-03-30,,,2018-06-29
+0000200023,Golden Gate United Castings Ltd.,IN,443444,Ahmedabad,accounts.payable@goldengateunitedcastings.example.com,09EURUO7597P1ZG,Z100,2015-10-30,,X,2025-03-20
+0000200024,Atlas Advanced Electric Corp.,US,64821,Seattle,accounts.payable@atlasadvancedelectric.example.com,68-4071984,Z100,2025-08-26,,,2026-12-25
+0000200025,Falcon Global Engineering LLC,US,93189,Chicago,accounts.payable@falconglobalengineering.example.com,19-5027148,Z100,2014-01-08,,,2026-11-24
+0000200026,Highland Allied Valves Pvt. Ltd.,IN,117645,Coimbatore,accounts.payable@highlandalliedvalves.example.com,03LNIZR9652V1ZS,Z100,2016-04-06,,,2026-10-23
+0000200027,Rapid Components GmbH & Co. KG,DE,66014,Cologne,accounts.payable@rapidcomponents.example.com,DE283055765,Z100,2021-06-24,,,2026-11-29
+0000200028,Orion Castings LLC,US,92730,Atlanta,accounts.payable@orioncastings.example.com,60-4648426,Z100,2012-01-19,,,2026-11-25
+0000200029,Highland Allied Supply AG,DE,15113,Stuttgart,accounts.payable@highlandalliedsupply.example.com,DE475510815,Z100,2015-09-07,X,,2021-02-28
+0000200030,Ironwood Allied Engineering GmbH & Co. KG,DE,17299,Cologne,accounts.payable@ironwoodalliedengineering.example.com,DE107420042,Z100,2021-03-18,,,2025-07-06
+0000200031,Blue Ridge Industrial Machinery AG,DE,22278,Munich,accounts.payable@blueridgeindustrialmachinery.example.com,DE479823041,Z100,2019-05-12,,,2020-12-01
+0000200032,Coastal Precision Tooling Ltd.,IN,612578,Coimbatore,accounts.payable@coastalprecisiontooling.example.com,26ZDMMR3087K1ZW,Z100,2016-06-18,,,2026-12-19
+0000200033,Liberty Supply Corp.,US,11053,Denver,accounts.payable@libertysupply.example.com,71-5856444,Z100,2025-05-23,,,2026-04-14
+0000200034,Phoenix Systems GmbH,DE,84229,Munich,accounts.payable@phoenixsystems.example.com,DE346299407,Z100,2026-02-08,,,2026-09-27
+0000200035,Ironwood Engineering Inc.,US,5322,Houston,accounts.payable@ironwoodengineering.example.com,38-6640128,Z100,2018-11-15,,,2026-07-21
+0000200036,Prairie United Hydraulics LLC,US,10071,Chicago,accounts.payable@prairieunitedhydraulics.example.com,94-6396217,Z100,2012-11-30,,,2025-08-04
+0000200037,Rapid Allied Controls LLC,US,27080,Cleveland,accounts.payable@rapidalliedcontrols.example.com,56-7063033,Z100,2012-04-21,,,2023-07-03
+0000200038,Crescent Advanced Packaging GmbH,DE,06446,Dortmund,accounts.payable@crescentadvancedpackaging.example.com,DE802608498,Z100,2014-09-12,,,2026-12-04
+0000200039,Falcon United Bearings Inc.,US,26756,Houston,accounts.payable@falconunitedbearings.example.com,63-5236674,Z100,2012-12-24,,,2025-07-06
+0000200040,Delta United Logistics AG,DE,67110,Stuttgart,accounts.payable@deltaunitedlogistics.example.com,DE279245228,Z100,2017-11-15,,,2020-09-12
+0000200041,Ironwood Packaging LLC,US,31695,Denver,accounts.payable@ironwoodpackaging.example.com,75-7444974,Z100,2013-09-06,,,2026-07-09
+0000200042,Phoenix Allied Valves LLC,US,48845,Seattle,accounts.payable@phoenixalliedvalves.example.com,44-2998223,CPD,2016-12-09,,,2025-12-06
+0000200043,Atlas Advanced Hydraulics Inc.,US,92928,Atlanta,accounts.payable@atlasadvancedhydraulics.example.com,57-6445244,Z100,2019-10-17,,,2026-11-04
+0000200044,Cedar Advanced Supply Pvt. Ltd.,IN,295321,Bengaluru,accounts.payable@cedaradvancedsupply.example.com,25ZNZUU2743X1ZG,Z100,2018-04-10,,,2025-09-11
+0000200045,Keystone Allied Tooling Ltd.,IN,630053,Chennai,accounts.payable@keystonealliedtooling.example.com,19LVEOY3955U1Z1,Z100,2014-02-06,,,2026-12-10
+0000200046,Granite Precision Tooling Pvt. Ltd.,IN,215103,Coimbatore,accounts.payable@graniteprecisiontooling.example.com,01NSVPJ1339D1Z2,Z100,2021-01-10,,,2026-12-11
+0000200047,Northern Machinery Ltd.,IN,255994,Ahmedabad,accounts.payable@northernmachinery.example.com,35TXVHM4994B1ZH,Z100,2016-07-15,,,2025-04-27
+0000200048,Eagle Industrial Industries Inc.,US,95900,Cleveland,accounts.payable@eagleindustrialindustries.example.com,38-7454929,Z100,2016-04-27,X,,2020-10-15
+0000200049,Keystone Logistics Ltd.,IN,234100,Bengaluru,accounts.payable@keystonelogistics.example.com,12YXXPE9691K1ZR,Z100,2019-06-26,,,2026-10-22
+0000200050,Pacific Bearings Ltd.,IN,265864,Coimbatore,accounts.payable@pacificbearings.example.com,37DDLUZ2102D1ZR,Z100,2012-01-18,,,2026-06-27
+0000200051,Horizon Industrial Controls Ltd.,IN,777528,Bengaluru,accounts.payable@horizonindustrialcontrols.example.com,32DYXJO9826R1ZY,Z100,2025-06-30,,,2026-09-01
+0000200052,Harbor Global Hydraulics Ltd.,IN,250083,Pune,accounts.payable@harborglobalhydraulics.example.com,10BJWWV5828O1ZZ,Z100,2014-01-12,,,2016-03-11
+0000200053,Redwood Logistics Corp.,US,65668,Cleveland,accounts.payable@redwoodlogistics.example.com,16-2778549,Z100,2012-08-03,,,2026-08-21
+0000200054,Eagle Industrial Systems LLC,US,71629,Denver,accounts.payable@eagleindustrialsystems.example.com,53-8448641,Z100,2018-09-19,,,2026-07-24
+0000200055,Blue Ridge Valves Inc.,US,69546,Atlanta,accounts.payable@blueridgevalves.example.com,43-9420022,Z100,2019-08-16,,,2020-10-01
+0000200056,Beacon   Packaging Pvt. Ltd.,IN,168717,Chennai,accounts.payable@beaconpackaging.example.com,21KVZPC8674P1ZP,Z100,2025-11-19,,,2026-09-14
+0000200057,Northern Engineering AG,DE,32462,Hamburg,accounts.payable@northernengineering.example.com,DE274762655,Z100,2012-08-17,,,2026-03-08
+0000200058,Liberty Fasteners GmbH,DE,74957,Cologne,accounts.payable@libertyfasteners.example.com,DE149049185,Z100,2013-01-02,,,2026-12-28
+0000200059,Cedar Global Packaging Corp.,US,53427,Denver,accounts.payable@cedarglobalpackaging.example.com,74-2694547,Z100,2014-03-08,,,2025-06-11
+0000200060,Orion Systems Pvt. Ltd.,IN,352819,Chennai,accounts.payable@orionsystems.example.com,34URTEZ9459X1ZL,Z100,2014-02-03,,,2026-10-13
+0000200061,Titan Hydraulics GmbH,DE,21042,Dortmund,accounts.payable@titanhydraulics.example.com,DE774083993,Z100,2013-09-06,,,2026-12-30
+0000200062,Highland Logistics AG,DE,10001,Hamburg,accounts.payable@highlandlogistics.example.com,DE719024641,Z100,2015-08-15,,,2025-11-28
+0000200063,Redwood Allied Logistics Ltd.,IN,759786,Coimbatore,accounts.payable@redwoodalliedlogistics.example.com,29DJVYJ7769Q1ZG,Z100,2016-06-30,,,2019-03-20
+0000200064,Northern Precision Castings LLC,US,39236,Denver,accounts.payable@northernprecisioncastings.example.com,69-2568722,Z100,2013-08-20,,,2026-08-26
+0000200065,Coastal Global Controls Pvt. Ltd.,IN,332965,Coimbatore,accounts.payable@coastalglobalcontrols.example.com,14TCLOY3384U1ZK,Z100,2022-11-27,,,2026-11-30
+0000200066,Lakeside Industrial Metals Inc.,US,45370,Cleveland,accounts.payable@lakesideindustrialmetals.example.com,91-3954562,Z100,2021-06-26,,,2026-08-16
+0000200067,Sterling Global Systems GmbH,DE,39982,Munich,accounts.payable@sterlingglobalsystems.example.com,DE313250824,Z100,2015-11-01,,,2020-10-21
+0000200068,Union Precision Electric GmbH & Co. KG,DE,79333,Munich,accounts.payable@unionprecisionelectric.example.com,DE183546470,Z100,2024-07-30,,,2025-02-09
+0000200069,Apex United Components AG,DE,15957,Leipzig,accounts.payable@apexunitedcomponents.example.com,DE536354332,Z100,2019-02-05,,,2026-12-01
+0000200070,Ironwood Global Tooling Pvt. Ltd.,IN,329953,Chennai,accounts.payable@ironwoodglobaltooling.example.com,08ZOAVA6029Q1ZV,Z100,2019-10-22,,,2025-09-08
+0000200071,Silver United Systems AG,DE,79040,Munich,accounts.payable@silverunitedsystems.example.com,DE682787203,Z100,2024-05-25,,,2026-10-09
+0000200072,Harbor Logistics Pvt. Ltd.,IN,218712,Ahmedabad,accounts.payable@harborlogistics.example.com,19TQOQN1534V1ZQ,Z100,2021-03-23,,,2026-10-23
+0000200073,Horizon Plastics LLC,US,10997,Cleveland,accounts.payable@horizonplastics.example.com,38-9515457,Z100,2020-11-16,,,2026-11-24
+0000200074,Liberty Industrial Industries Ltd.,IN,654173,Coimbatore,accounts.payable@libertyindustrialindustries.example.com,26PIYZG7412G1Z3,Z100,2012-11-10,,,2016-04-17
+0000200075,Coastal Precision Controls Corp.,US,26559,Atlanta,accounts.payable@coastalprecisioncontrols.example.com,25-7576872,Z100,2014-03-26,,,2026-05-23
+0000200076,Harbor Global Engineering GmbH,DE,21127,Stuttgart,accounts.payable@harborglobalengineering.example.com,DE763679437,Z100,2025-04-22,,,2026-11-04
+0000200077,Evergreen Precision Electric GmbH,DE,26472,Dortmund,accounts.payable@evergreenprecisionelectric.example.com,DE363339926,Z100,2018-08-29,,,2026-12-27
+0000200078,Silver Plastics Corp.,US,44341,Houston,accounts.payable@silverplastics.example.com,21-2298244,Z100,2018-05-02,,,2026-08-28
+0000200079,Prairie Engineering AG,DE,91157,Cologne,accounts.payable@prairieengineering.example.com,DE502926308,Z100,2016-09-18,,,2026-04-04
+0000200080,Golden Gate Precision Supply Inc.,US,90479,Atlanta,accounts.payable@goldengateprecisionsupply.example.com,79-1084130,Z100,2022-11-08,,,2026-11-02
+0000200081,Beacon Valves Inc.,US,25046,Houston,accounts.payable@beaconvalves.example.com,13-6495204,CPD,2020-03-08,,,2025-09-08
+0000200082,Pacific Precision Fasteners LLC,US,82286,Seattle,accounts.payable@pacificprecisionfasteners.example.com,47-8835693,Z100,2019-10-26,,,2026-08-28
+0000200083,Riverbend Castings GmbH,DE,59545,Cologne,accounts.payable@riverbendcastings.example.com,DE740304225,Z100,2021-09-20,,,2026-11-14
+0000200084,Rapid United Engineering AG,DE,34236,Dortmund,accounts.payable@rapidunitedengineering.example.com,DE540028278,Z100,2023-06-21,,,2026-12-08
+0000200085,Cedar Precision Logistics Pvt. Ltd.,IN,334157,Ahmedabad,accounts.payable@cedarprecisionlogistics.example.com,14OIGBH4476Q1Z6,Z100,2019-05-18,,,2026-12-27
+0000200086,Union Industrial Controls Ltd.,IN,632874,Pune,accounts.payable@unionindustrialcontrols.example.com,37ZKDEI7272H1Z1,Z100,2023-01-29,,,2025-03-21
+0000200087,Redwood Advanced Packaging Pvt. Ltd.,IN,463779,Coimbatore,accounts.payable@redwoodadvancedpackaging.example.com,23AMVKH6196Y1ZP,Z100,2012-11-16,,,2026-10-04
+0000200088,Highland Allied Logistics LLC,US,39363,Chicago,accounts.payable@highlandalliedlogistics.example.com,11-3327577,Z100,2012-08-27,,,2026-11-13
+0000200089,Sterling Supply GmbH,DE,91234,Dortmund,accounts.payable@sterlingsupply.example.com,DE950003908,Z100,2012-11-03,X,,2019-05-31
+0000200090,Silver Allied Components LLC,US,93481,Denver,accounts.payable@silveralliedcomponents.example.com,95-3053083,Z100,2021-04-08,,,2026-12-24
+0000200091,Keystone Allied Engineering AG,DE,74272,Munich,accounts.payable@keystonealliedengineering.example.com,DE808112095,Z100,2019-12-01,,,2025-04-24
+0000200092,Crescent United Valves Corp.,US,95891,Houston,accounts.payable@crescentunitedvalves.example.com,74-2772688,Z100,2022-03-08,,,2026-12-30
+0000200093,Coastal Global Metals Pvt. Ltd.,IN,715283,Coimbatore,accounts.payable@coastalglobalmetals.example.com,18CLCCA8550F1Z1,Z100,2018-11-21,,,2025-07-17
+0000200094,Union United Metals Inc.,US,53744,Chicago,accounts.payable@unionunitedmetals.example.com,66-5573282,Z100,2023-05-23,,,2026-04-16
+0000200095,Beacon Advanced Bearings Corp.,US,24560,Houston,accounts.payable@beaconadvancedbearings.example.com,24-1891503,Z100,2017-08-01,,,2025-03-22
+0000200096,Coastal Industrial Packaging GmbH,DE,28029,Munich,accounts.payable@coastalindustrialpackaging.example.com,DE943668641,Z100,2023-02-08,,,2026-07-27
+0000200097,Liberty Advanced Systems LLC,US,34556,Cleveland,accounts.payable@libertyadvancedsystems.example.com,68-3379573,CPD,2015-09-27,,,2025-04-11
+0000200098,Blue Ridge Fasteners GmbH,DE,63172,Dortmund,accounts.payable@blueridgefasteners.example.com,DE101080693,Z100,2019-11-24,,,2025-02-08
+0000200099,Keystone Advanced Valves Pvt. Ltd.,IN,429399,Coimbatore,accounts.payable@keystoneadvancedvalves.example.com,30IMJOR5153L1Z0,Z100,2014-03-30,,,2025-05-06
+0000200100,Horizon Precision Bearings GmbH,DE,28108,Leipzig,accounts.payable@horizonprecisionbearings.example.com,DE195857213,Z100,2020-01-23,,,2026-12-28
+0000200101,Beacon Allied Systems Ltd.,IN,520021,Hyderabad,accounts.payable@beaconalliedsystems.example.com,08KZIBN6624T1ZR,Z100,2019-06-06,,,2026-01-22
+0000200102,Beacon Precision Castings Corp.,US,73810,Cleveland,accounts.payable@beaconprecisioncastings.example.com,18-5944694,Z100,2018-10-23,,X,2026-11-05
+0000200103,Apex United Supply AG,DE,38195,Dortmund,accounts.payable@apexunitedsupply.example.com,DE814388348,CPD,2019-11-08,,,2025-06-20
+0000200104,Eagle Advanced Metals AG,DE,29753,Stuttgart,accounts.payable@eagleadvancedmetals.example.com,DE608070753,Z100,2018-07-10,,,2026-12-12
+0000200105,Sterling Castings GmbH & Co. KG,DE,90054,Hamburg,accounts.payable@sterlingcastings.example.com,DE963696719,Z100,2021-10-10,,,2026-08-30
+0000200106,Unity Allied Systems LLC,US,28168,Atlanta,accounts.payable@unityalliedsystems.example.com,66-6255638,Z100,2014-02-25,,,2026-09-06
+0000200107,Evergreen Industrial Industries GmbH & Co. KG,DE,19493,Dortmund,accounts.payable@evergreenindustrialindustries.example.com,DE424688774,Z100,2021-06-10,X,,2024-08-06
+0000200108,Atlas Advanced Packaging GmbH,DE,68963,Cologne,accounts.payable@atlasadvancedpackaging.example.com,DE158353824,Z100,2022-05-19,,,2025-02-05
+0000200109,Golden Gate Advanced Bearings Corp.,US,86627,Seattle,accounts.payable@goldengateadvancedbearings.example.com,75-1889532,Z100,2014-09-21,,,2026-06-30
+0000200110,Falcon Precision Castings Pvt. Ltd.,IN,230281,Pune,accounts.payable@falconprecisioncastings.example.com,33APDCF8761A1ZS,Z100,2016-07-02,,,2026-12-24
+0000200111,Unity Global Fasteners GmbH & Co. KG,DE,17214,Cologne,accounts.payable@unityglobalfasteners.example.com,DE257030842,Z100,2025-11-03,,,2026-12-04
+0000200112,Northern Advanced Bearings AG,DE,92509,Stuttgart,accounts.payable@northernadvancedbearings.example.com,DE598177231,Z100,2020-08-26,,,2026-08-25
+0000200113,Pioneer Allied Electric GmbH,DE,02262,Munich,accounts.payable@pioneeralliedelectric.example.com,DE484128628,Z100,2018-03-18,,,2026-05-14
+0000200114,Blue Ridge Components Ltd.,IN,591802,Coimbatore,accounts.payable@blueridgecomponents.example.com,31WDURY2117U1ZO,Z100,2019-08-11,,,2026-12-30
+0000200115,Redwood Advanced Controls Ltd.,IN,157112,Pune,accounts.payable@redwoodadvancedcontrols.example.com,15WECCY8805K1ZF,Z100,2013-07-07,,,2026-03-19
+0000200116,Atlas Fasteners GmbH,DE,50130,Dortmund,accounts.payable@atlasfasteners.example.com,DE777846827,Z100,2013-08-20,,,2024-05-29
+0000200117,Redwood Industrial Machinery Inc.,US,98979,Cleveland,accounts.payable@redwoodindustrialmachinery.example.com,38-4375454,Z100,2021-10-24,,,2026-06-16
+0000200118,Northern Metals Pvt. Ltd.,IN,537848,Hyderabad,accounts.payable@northernmetals.example.com,13OBESX9653P1ZD,Z100,2020-01-24,,,2026-11-22
+0000200119,Granite Precision Plastics AG,DE,11309,Munich,accounts.payable@graniteprecisionplastics.example.com,DE940082030,Z100,2024-10-06,,,2026-09-14
+0000200120,Keystone Castings LLC,US,30692,Cleveland,accounts.payable@keystonecastings.example.com,19-9966143,Z100,2013-07-10,,,2026-10-29
+0000200121,Unity Logistics GmbH & Co. KG,DE,05297,Hamburg,accounts.payable@unitylogistics.example.com,DE552480926,Z100,2012-09-02,,,2025-10-26
+0000200122,Atlas United Hydraulics LLC,US,14635,Cleveland,accounts.payable@atlasunitedhydraulics.example.com,19-7983351,Z100,2022-02-21,,,2022-04-28
+0000200123,Pacific Precision Supply Inc.,US,66560,Denver,accounts.payable@pacificprecisionsupply.example.com,48-4821097,Z100,2014-07-11,,,2021-09-10
+0000200124,Summit Industrial Machinery LLC,US,66325,Seattle,accounts.payable@summitindustrialmachinery.example.com,64-3311404,Z100,2020-06-17,,,2024-08-02
+0000200125,Ironwood United Controls AG,DE,13124,Dortmund,accounts.payable@ironwoodunitedcontrols.example.com,DE110790735,Z100,2017-03-15,,,2025-09-30
+0000200126,Redwood Plastics Pvt. Ltd.,IN,741679,Coimbatore,accounts.payable@redwoodplastics.example.com,,Z100,2019-11-04,,,2025-12-17
+0000200127,Beacon Global Fasteners Ltd.,IN,166621,Bengaluru,accounts.payable@beaconglobalfasteners.example.com,15XSQHF3246Q1ZJ,Z100,2014-05-05,,,2026-06-29
+0000200128,Delta Global Plastics Pvt. Ltd.,IN,512839,Bengaluru,accounts.payable@deltaglobalplastics.example.com,29VCHPM7268M1Z2,Z100,2013-07-07,X,,2016-05-18
+0000200129,Pioneer Advanced Machinery AG,DE,35477,Dortmund,accounts.payable@pioneeradvancedmachinery.example.com,DE332512511,Z100,2019-07-17,,,2026-10-15
+0000200130,Unity Advanced Plastics AG,DE,35158,Munich,accounts.payable@unityadvancedplastics.example.com,DE509408129,Z100,2023-08-21,,,2026-09-03
+0000200131,Harbor Advanced Hydraulics Ltd.,IN,755449,Bengaluru,accounts.payable@harboradvancedhydraulics.example.com,37JRUVP3036J1ZK,Z100,2012-11-12,,,2026-09-23
+0000200132,Horizon Bearings Corp.,US,63558,Chicago,accounts.payable@horizonbearings.example.com,84-2334575,CPD,2016-11-19,,,2026-08-22
+0000200133,Sterling Advanced Bearings GmbH,DE,82062,Leipzig,accounts.payable@sterlingadvancedbearings.example.com,DE153235771,Z100,2015-04-18,,,2025-07-27
+0000200134,Atlas Global Fasteners AG,DE,79786,Munich,accounts.payable@atlasglobalfasteners.example.com,DE475519353,Z100,2018-01-22,,,2019-12-18
+0000200135,Cedar Global Electric Corp.,US,47105,Houston,accounts.payable@cedarglobalelectric.example.com,13-6478441,Z100,2021-07-25,,,2026-11-18
+0000200136,Summit Advanced Systems Ltd.,IN,331753,Bengaluru,accounts.payable@summitadvancedsystems.example.com,03NUNPI4520M1Z9,Z100,2012-04-14,X,,2017-09-06
+0000200137,Golden Gate Global Valves Corp.,US,25892,Phoenix,accounts.payable@goldengateglobalvalves.example.com,77-1862877,Z100,2024-02-02,,,2026-04-03
+0000200138,Liberty Advanced Controls Inc.,US,69746,Cleveland,accounts.payable@libertyadvancedcontrols.example.com,24-5044088,Z100,2017-03-06,,,2026-12-02
+0000200139,Rapid Bearings Corp.,US,84625,Phoenix,accounts.payable@rapidbearings.example.com,26-5109477,Z100,2017-02-25,,,2026-12-29
+0000200140,Vertex Advanced Controls Inc.,US,85500,Denver,accounts.payable@vertexadvancedcontrols.example.com,90-4323637,Z100,2017-08-30,,,2020-09-20
+0000200141,Redwood Supply LLC,US,79378,Denver,accounts.payable@redwoodsupply.example.com,64-6945304,Z100,2012-10-26,X,,2017-11-14
+0000200142,Vertex United Logistics Corp.,US,63593,Seattle,accounts.payable@vertexunitedlogistics.example.com,67-8309667,Z100,2019-12-17,,,2024-04-13
+0000200143,Evergreen United Packaging LLC,US,46609,Phoenix,accounts.payable@evergreenunitedpackaging.example.com,22-4896735,Z100,2025-03-10,,,2026-11-29
+0000200144,Orion Industrial Controls Ltd.,IN,153972,Coimbatore,accounts.payable@orionindustrialcontrols.example.com,23WTLHW6150D1ZI,Z100,2015-03-19,,,2025-07-31
+0000200145,Northern Advanced Hydraulics Corp.,US,82374,Phoenix,accounts.payable@northernadvancedhydraulics.example.com,75-3832873,Z100,2016-08-21,,X,2026-12-01
+0000200146,Highland Industries AG,DE,97023,Cologne,accounts.payable@highlandindustries.example.com,DE659305565,Z100,2021-07-25,,,2026-09-26
+0000200147,Delta Tooling Ltd.,IN,811200,Pune,accounts.payable@deltatooling.example.com,22ZUTFB3567Q1ZH,Z100,2018-03-31,,,2026-12-02
+0000200148,Union Logistics Corp.,US,83161,Seattle,accounts.payable@unionlogistics.example.com,90-1597875,Z100,2016-04-08,,,2026-12-07
+0000200149,Ironwood Global Fasteners AG,DE,38107,Munich,accounts.payable@ironwoodglobalfasteners.example.com,DE313216097,Z100,2023-02-21,,,2025-08-09
+0000200150,Pioneer Precision Tooling GmbH & Co. KG,DE,31831,Leipzig,accounts.payable@pioneerprecisiontooling.example.com,DE474417831,Z100,2025-02-04,,,2026-12-21
+0000200151,Highland Advanced Bearings Corp.,US,73041,Cleveland,accounts.payable@highlandadvancedbearings.example.com,22-4673044,Z100,2024-03-09,,,2026-12-06
+0000200152,Liberty United Tooling Inc.,US,55558,Seattle,accounts.payable@libertyunitedtooling.example.com,60-3148454,Z100,2014-07-19,,,2025-12-22
+0000200153,Summit Global Castings AG,DE,74763,Hamburg,accounts.payable@summitglobalcastings.example.com,DE380896497,Z100,2013-05-13,X,,2026-10-11
+0000200154,Vertex Global Supply AG,DE,22895,Dortmund,accounts.payable@vertexglobalsupply.example.com,DE321406443,Z100,2024-11-02,,,2025-09-13
+0000200155,Summit Packaging GmbH,DE,73535,Stuttgart,accounts.payable@summitpackaging.example.com,DE803227434,Z100,2019-11-29,,,2026-11-26
+0000200156,Keystone Industrial Castings Pvt. Ltd.,IN,336089,Hyderabad,accounts.payable@keystoneindustrialcastings.example.com,26TYAAY2679Q1ZV,Z100,2021-04-09,,,2026-12-30
+0000200157,Pacific Logistics AG,DE,12197,Stuttgart,accounts.payable@pacificlogistics.example.com,DE179339044,Z100,2018-01-20,,,2026-09-24
+0000200158,Falcon Fasteners LLC,US,71788,Denver,accounts.payable@falconfasteners.example.com,47-8206394,Z100,2024-12-03,,,2026-12-22
+0000200159,Titan Global Industries AG,DE,94728,Stuttgart,accounts.payable@titanglobalindustries.example.com,DE585621597,Z100,2024-04-04,,,2026-02-15
+0000200160,Coastal Precision Bearings Corp.,US,17725,Phoenix,accounts.payable@coastalprecisionbearings.example.com,73-5228258,Z100,2017-03-19,,,2026-10-21
+0000200161,Apex Industrial Fasteners Corp.,US,81512,Denver,accounts.payable@apexindustrialfasteners.example.com,50-4955049,Z100,2022-12-17,,,2026-12-29
+0000200162,Northern Tooling Pvt. Ltd.,IN,655196,Coimbatore,accounts.payable@northerntooling.example.com,34DFWCX9113F1ZV,Z100,2015-08-20,,,2025-02-12
+0000200163,Pacific Advanced Valves LLC,US,95226,Houston,accounts.payable@pacificadvancedvalves.example.com,28-5868694,Z100,2024-08-23,,,2026-05-21
+0000200164,Lakeside Advanced Plastics Pvt. Ltd.,IN,659851,Coimbatore,accounts.payable@lakesideadvancedplastics.example.com,,Z100,2015-09-07,,,2026-12-19
+0000200165,Granite Precision Electric Corp.,US,92421,Chicago,accounts.payable@graniteprecisionelectric.example.com,34-5606698,Z100,2019-09-26,,,2025-09-18
+0000200166,Sterling Industrial Machinery Pvt. Ltd.,IN,403587,Chennai,accounts.payable@sterlingindustrialmachinery.example.com,18GCUPT6409S1ZU,Z100,2013-02-25,,,2017-09-16
+0000200167,Eagle Precision Systems LLC,US,16841,Houston,accounts.payable@eagleprecisionsystems.example.com,75-8376757,Z100,2013-09-29,,,2026-11-04
+0000200168,Titan Industrial Packaging Ltd.,IN,666465,Pune,accounts.payable@titanindustrialpackaging.example.com,36WVYYV3341N1ZS,Z100,2019-02-09,,,2026-10-27
+0000200169,Horizon Allied Tooling GmbH,DE,50114,Munich,accounts.payable@horizonalliedtooling.example.com,DE902759981,Z100,2020-07-30,,,2025-08-13
+0000200170,Northern United Electric LLC,US,14395,Seattle,accounts.payable@northernunitedelectric.example.com,45-9031838,Z100,2018-02-14,,,2025-02-12
+0000200171,Lakeside Plastics LLC,US,23617,Chicago,accounts.payable@lakesideplastics.example.com,57-1483804,Z100,2024-03-27,,,2026-11-24
+0000200172,Prairie Logistics Inc.,US,22777,Phoenix,accounts.payable@prairielogistics.example.com,79-5655311,Z100,2019-01-18,,,2025-04-03
+0000200173,Meridian United Electric Corp.,US,97520,Seattle,accounts.payable@meridianunitedelectric.example.com,17-2089762,Z100,2021-01-15,,,2023-06-14
+0000200174,Phoenix Global Tooling Inc.,US,45883,Atlanta,accounts.payable@phoenixglobaltooling.example.com,54-2974922,Z100,2018-12-24,,,2026-10-29
+0000200175,Harbor Systems GmbH & Co. KG,DE,03702,Munich,accounts.payable@harborsystems.example.com,DE946899566,Z100,2018-08-18,,,2019-07-24
+0000200176,Redwood Global Castings Pvt. Ltd.,IN,74591,Chennai,accounts.payable@redwoodglobalcastings.example.com,29OKVHF5832I1ZG,Z100,2015-12-29,,,2026-07-24
+0000200177,Pioneer Precision Packaging Pvt. Ltd.,IN,36314,Coimbatore,accounts.payable@pioneerprecisionpackaging.example.com,33VUFSN5406C1ZD,Z100,2021-09-24,,,2025-09-02
+0000200178,Lakeside Precision Components LLC,US,59534,Seattle,accounts.payable@lakesideprecisioncomponents.example.com,85-1567905,Z100,2024-08-23,,,2026-02-15
+0000200179,Vertex Allied Controls Pvt. Ltd.,IN,280652,Ahmedabad,accounts.payable@vertexalliedcontrols.example.com,26OTLQP8126X1ZU,Z100,2018-11-14,,,2026-12-13
+0000200180,Pioneer Advanced Hydraulics Corp.,US,85693,Denver,accounts.payable@pioneeradvancedhydraulics.example.com,85-1479076,Z100,2020-09-05,X,,2020-10-10
+0000200181,Golden Gate Global Components Inc.,US,50538,Phoenix,accounts.payable@goldengateglobalcomponents.example.com,28-6806635,Z100,2014-01-10,,,2026-12-24
+0000200182,Crescent Global Tooling Inc.,US,59055,Chicago,accounts.payable@crescentglobaltooling.example.com,71-3673110,Z100,2024-06-15,,,2026-07-01
+0000200183,Evergreen Industrial Hydraulics Pvt. Ltd.,IN,529309,Bengaluru,accounts.payable@evergreenindustrialhydraulics.example.com,32XVSLK2174L1Z1,Z100,2014-12-29,,,2025-12-21
+0000200184,Redwood Global Bearings GmbH,DE,51407,Leipzig,accounts.payable@redwoodglobalbearings.example.com,DE293140002,Z100,2016-11-18,X,,2019-05-21
+0000200185,Sterling Tooling GmbH,DE,62005,Stuttgart,accounts.payable@sterlingtooling.example.com,DE471822692,Z100,2014-05-21,,,2026-07-13
+0000200186,Redwood United Valves Ltd.,IN,619755,Coimbatore,accounts.payable@redwoodunitedvalves.example.com,29YKUHG2899T1ZW,CPD,2012-04-04,,,2026-05-10
+0000200187,Harbor Industrial Components GmbH,DE,26968,Dortmund,accounts.payable@harborindustrialcomponents.example.com,DE972775048,Z100,2017-10-13,,,2026-09-26
+0000200188,Evergreen Allied Electric GmbH,DE,34139,Cologne,accounts.payable@evergreenalliedelectric.example.com,DE462346788,CPD,2020-04-13,,,2026-10-05
+0000200189,Blue Ridge Advanced Castings Ltd.,IN,578473,Bengaluru,accounts.payable@blueridgeadvancedcastings.example.com,12HACTN7491H1Z5,CPD,2012-05-23,,,2026-04-02
+0000200190,Union Allied Fasteners LLC,US,78624,Atlanta,accounts.payable@unionalliedfasteners.example.com,68-1681842,Z100,2017-06-22,,,2026-10-24
+0000200191,Titan Valves Pvt. Ltd.,IN,553055,Ahmedabad,accounts.payable@titanvalves.example.com,13AYGQW8101D1ZG,Z100,2018-10-09,,,2026-11-13
+0000200192,Pacific Industrial Systems Ltd.,IN,300066,Coimbatore,accounts.payable@pacificindustrialsystems.example.com,30HAFUR5501I1ZK,Z100,2020-12-09,,,2025-03-17
+0000200193,Riverbend Allied Tooling Corp.,US,72339,Atlanta,accounts.payable@riverbendalliedtooling.example.com,11-6753758,Z100,2020-09-22,,,2026-12-12
+0000200194,Unity Global Systems GmbH & Co. KG,DE,87666,Dortmund,accounts.payable@unityglobalsystems.example.com,DE184405248,Z100,2012-09-21,,,2026-11-02
+0000200195,Evergreen Allied Industries Inc.,US,84042,Denver,accounts.payable@evergreenalliedindustries.example.com,63-1392726,Z100,2019-11-20,,,2025-07-19
+0000200196,Titan Precision Logistics Pvt. Ltd.,IN,708470,Bengaluru,accounts.payable@titanprecisionlogistics.example.com,14EEUTK7693L1ZQ,Z100,2014-06-25,,,2026-09-27
+0000200197,Phoenix United Machinery GmbH & Co. KG,DE,61873,Hamburg,accounts.payable@phoenixunitedmachinery.example.com,DE987059388,Z100,2023-02-05,,,2026-03-19
+0000200198,Evergreen United Systems GmbH & Co. KG,DE,77109,Leipzig,accounts.payable@evergreenunitedsystems.example.com,DE548931346,CPD,2020-08-06,,,2025-05-10
+0000200199,Redwood Global Valves GmbH,DE,43668,Dortmund,accounts.payable@redwoodglobalvalves.example.com,DE368371844,Z100,2012-07-06,,,2026-11-26
+0000200200,Prime Industrial Valves Pvt. Ltd.,IN,496992,Coimbatore,accounts.payable@primeindustrialvalves.example.com,02WEYXI5800C1ZD,CPD,2022-04-08,,,2025-07-14
+0000200201,Liberty Allied Systems AG,DE,21942,Munich,accounts.payable@libertyalliedsystems.example.com,DE596296602,Z100,2019-06-06,,,2026-12-13
+0000200202,Granite Industrial Tooling AG,DE,94887,Dortmund,accounts.payable@graniteindustrialtooling.example.com,DE794806885,Z100,2014-09-18,,,2026-12-31
+0000200203,Pioneer Industrial Electric Ltd.,IN,791187,Ahmedabad,accounts.payable@pioneerindustrialelectric.example.com,11LDDGV2831X1ZN,Z100,2026-02-10,,,2026-07-07
+0000200204,Vertex Engineering Ltd.,IN,382630,Bengaluru,accounts.payable@vertexengineering.example.com,09HLUSO1585Y1Z9,Z100,2017-06-27,,,2026-06-17
+0000200205,Eagle Advanced Components Inc.,US,93462,Houston,accounts.payable@eagleadvancedcomponents.example.com,13-4551099,Z100,2017-10-08,,,2026-04-29
+0000200206,Lakeside Industrial Systems AG,DE,42262,Dortmund,accounts.payable@lakesideindustrialsystems.example.com,DE501968761,Z100,2023-03-28,,,2026-09-23
+0000200207,Titan Allied Industries Pvt. Ltd.,IN,345207,Chennai,accounts.payable@titanalliedindustries.example.com,01HUUQJ8525S1ZX,Z100,2016-08-18,,,2025-12-12
+0000200208,Phoenix United Engineering LLC,US,20414,Phoenix,accounts.payable@phoenixunitedengineering.example.com,17-8493255,Z100,2024-01-23,,,2026-07-31
+0000200209,Keystone Global Plastics Pvt. Ltd.,IN,205798,Coimbatore,accounts.payable@keystoneglobalplastics.example.com,15EVBXN1997G1ZF,Z100,2014-12-24,,,2022-10-31
+0000200210,Cedar Engineering GmbH,DE,63461,Munich,accounts.payable@cedarengineering.example.com,DE207240942,Z100,2013-11-14,,,2026-04-27
+0000200211,Delta Metals GmbH & Co. KG,DE,01131,Hamburg,accounts.payable@deltametals.example.com,DE910202901,Z100,2022-03-26,,,2026-12-31
+0000200212,Falcon Advanced Fasteners Corp.,US,75938,Cleveland,accounts.payable@falconadvancedfasteners.example.com,90-8382709,Z100,2024-08-02,,,2025-11-07
+0000200213,Highland Allied Systems Inc.,US,68091,Cleveland,accounts.payable@highlandalliedsystems.example.com,91-4064453,Z100,2019-07-19,,,2020-11-04
+0000200214,Cedar Advanced Valves LLC,US,98066,Houston,accounts.payable@cedaradvancedvalves.example.com,51-3623750,Z100,2018-11-01,X,,2019-05-14
+0000200215,Cedar Precision Valves LLC,US,39980,Cleveland,accounts.payable@cedarprecisionvalves.example.com,70-6093866,Z100,2018-01-15,,,2026-12-20
+0000200216,Union Advanced Packaging Ltd.,IN,480790,Coimbatore,accounts.payable@unionadvancedpackaging.example.com,17UZTAS4417V1ZI,Z100,2012-08-14,,,2020-07-13
+0000200217,Crescent Global Valves AG,DE,32935,Munich,accounts.payable@crescentglobalvalves.example.com,DE449484749,Z100,2013-09-01,,,2026-07-13
+0000200218,Highland Industrial Hydraulics Ltd.,IN,172199,Pune,accounts.payable@highlandindustrialhydraulics.example.com,05BINLH8730E1ZK,Z100,2020-05-30,,,2026-11-22
+0000200219,Prime Global Engineering Ltd.,IN,802785,Bengaluru,accounts.payable@primeglobalengineering.example.com,29OVRDU6143L1ZD,Z100,2024-04-04,,,2026-10-18
+0000200220,Sterling Advanced Industries Inc.,US,73748,Phoenix,accounts.payable@sterlingadvancedindustries.example.com,16-9865037,Z100,2016-10-16,,,2020-08-09
+0000200221,Unity United Bearings LLC,US,19903,Atlanta,accounts.payable@unityunitedbearings.example.com,21-2884667,Z100,2013-07-03,,,2026-12-08
+0000200222,Granite Global Tooling LLC,US,19572,Houston,accounts.payable@graniteglobaltooling.example.com,92-6701061,Z100,2019-05-30,,,2025-07-04
+0000200223,Golden Gate Industrial Castings Pvt. Ltd.,IN,118953,Chennai,accounts.payable@goldengateindustrialcastings.example.com,13IDWPT9722O1ZM,Z100,2012-06-03,,,2026-03-05
+0000200224,Blue Ridge Advanced Logistics Inc.,US,80789,Cleveland,accounts.payable@blueridgeadvancedlogistics.example.com,18-6493884,Z100,2014-11-09,,,2026-07-10
+0000200225,Summit Industrial Plastics Corp.,US,16451,Denver,accounts.payable@summitindustrialplastics.example.com,66-7697098,Z100,2020-07-13,,,2026-10-17
+0000200226,Meridian Metals Inc.,US,51535,Denver,accounts.payable@meridianmetals.example.com,34-4528709,Z100,2020-01-14,,,2026-11-18
+0000200227,Summit Allied Industries LLC,US,56489,Cleveland,accounts.payable@summitalliedindustries.example.com,49-2095646,Z100,2014-03-30,,,2026-03-15
+0000200228,Lakeside Industrial Industries Ltd.,IN,257573,Chennai,accounts.payable@lakesideindustrialindustries.example.com,14EANDM1638B1ZI,Z100,2013-01-06,,,2026-02-27
+0000200229,Blue Ridge Precision Electric Inc.,US,36749,Cleveland,accounts.payable@blueridgeprecisionelectric.example.com,61-7260990,Z100,2023-02-27,,,2026-11-21
+0000200230,Unity   Packaging Pvt. Ltd.,IN,343518,Pune,accounts.payable@unitypackaging.example.com,09KBZMK9793O1Z0,Z100,2019-10-27,,,2026-10-01
+0000200231,Northern United Bearings LLC,US,26494,Houston,accounts.payable@northernunitedbearings.example.com,75-3177810,Z100,2016-05-26,,,2026-09-06
+0000200232,Riverbend Allied Valves Ltd.,IN,552522,Bengaluru,accounts.payable@riverbendalliedvalves.example.com,04RPYAX7308U1ZC,Z100,2019-05-10,,,2026-11-19
+0000200233,Lakeside Allied Electric GmbH,DE,54237,Cologne,accounts.payable@lakesidealliedelectric.example.com,DE330678603,CPD,2024-12-11,,,2026-11-04
+0000200234,  Phoenix Advanced Controls LLC,US,54694,Phoenix,accounts.payable@phoenixadvancedcontrols.example.com,72-8655712,Z100,2017-09-22,,,2025-08-08
+0000200235,Union United Industries GmbH & Co. KG,DE,15633,Stuttgart,accounts.payable@unionunitedindustries.example.com,DE691057043,Z100,2022-04-05,,,2025-09-19
+0000200236,Eagle Global Hydraulics GmbH,DE,79832,Munich,accounts.payable@eagleglobalhydraulics.example.com,DE704391021,Z100,2023-10-15,,,2026-01-27
+0000200237,Keystone Precision Components GmbH & Co. KG,DE,27569,Hamburg,accounts.payable@keystoneprecisioncomponents.example.com,DE152519054,Z100,2021-07-05,,,2026-10-16
+0000200238,Evergreen Allied Controls Pvt. Ltd.,IN,188508,Bengaluru,accounts.payable@evergreenalliedcontrols.example.com,27SRFTP2094B1Z8,Z100,2012-01-03,,,2026-12-26
+0000200239,Riverbend Industrial Metals Pvt. Ltd.,IN,399636,Chennai,accounts.payable@riverbendindustrialmetals.example.com,18XDTYD8264E1ZK,Z100,2017-01-27,,X,2025-04-12
+0000200240,Keystone Allied Plastics LLC,US,69555,Houston,accounts.payable@keystonealliedplastics.example.com,19-6727358,Z100,2025-09-06,,,2026-12-04
+0000200241,Union Allied Systems Ltd.,IN,218056,Pune,accounts.payable@unionalliedsystems.example.com,28ZPPJW9102W1ZQ,Z100,2023-09-23,,,2026-11-18
+0000200242,Horizon Advanced Engineering Pvt. Ltd.,IN,342143,Hyderabad,accounts.payable@horizonadvancedengineering.example.com,34LGZVM7157T1ZO,Z100,2014-09-21,,,2021-06-11
+0000200243,Union Industrial Industries Pvt. Ltd.,IN,213604,Bengaluru,accounts.payable@unionindustrialindustries.example.com,16XUSWG6636L1ZH,Z100,2019-05-18,,,2026-10-25
+0000200244,Coastal United Electric Pvt. Ltd.,IN,478894,Hyderabad,accounts.payable@coastalunitedelectric.example.com,26NUZIH2481U1ZK,Z100,2019-06-27,,,2025-05-01
+0000200245,Horizon Allied Controls LLC,US,52305,Chicago,accounts.payable@horizonalliedcontrols.example.com,24-4184143,Z100,2015-10-12,,,2025-07-12
+0000200246,Coastal Precision Engineering GmbH,DE,20172,Leipzig,accounts.payable@coastalprecisionengineering.example.com,DE465248258,Z100,2021-01-27,,,2023-12-24
+0000200247,Golden Gate Advanced Engineering Ltd.,IN,367849,Hyderabad,accounts.payable@goldengateadvancedengineering.example.com,15EZAFS4587H1ZS,Z100,2012-11-30,,,2026-12-05
+0000200248,Delta Allied Tooling Corp.,US,35198,Denver,accounts.payable@deltaalliedtooling.example.com,33-9700184,CPD,2024-09-27,,,2026-08-17
+0000200249,Sterling Industrial Electric AG,DE,43030,Dortmund,accounts.payable@sterlingindustrialelectric.example.com,DE483405477,Z100,2017-04-06,,,2026-12-25
+0000200250,Northern Precision Valves Ltd.,IN,475264,Coimbatore,accounts.payable@northernprecisionvalves.example.com,29SZVFG1871O1ZV,Z100,2017-02-09,,,2025-05-17
+0000200251,Eagle Allied Engineering GmbH & Co. KG,DE,34098,Leipzig,accounts.payable@eaglealliedengineering.example.com,DE129610544,Z100,2024-10-11,X,,2026-09-05
+0000200252,Keystone United Valves Ltd.,IN,439734,Pune,accounts.payable@keystoneunitedvalves.example.com,05ZBTPU2163T1ZX,Z100,2025-02-28,,,2026-08-05
+0000200253,Blue Ridge Precision Industries Ltd.,IN,208736,Ahmedabad,ap@@example.com,12OYKKS3269K1Z6,Z100,2013-12-30,,,2026-10-26
+0000200254,Coastal Advanced Metals Inc.,US,20692,Cleveland,ap@@example.com,67-2577526,Z100,2026-03-13,,,2026-12-14
+0000200255,Apex Controls AG,DE,50197,Stuttgart,accounts.payable@apexcontrols.example.com,DE285105531,Z100,2024-08-20,,,2026-09-03
+0000200256,Pioneer Machinery Inc.,US,24127,Cleveland,accounts.payable@pioneermachinery.example.com,97-4026890,Z100,2018-07-15,,,2025-12-15
+0000200257,Evergreen United Machinery LLC,US,18581,Cleveland,accounts.payable@evergreenunitedmachinery.example.com,41-7135319,Z100,2024-06-08,,,2026-11-17
+0000200258,Beacon United Machinery Ltd.,IN,406288,Bengaluru,accounts.payable@beaconunitedmachinery.example.com,32DTHQK7177C1Z1,Z100,2016-07-04,,,2026-11-19
+0000200259,Atlas Advanced Valves GmbH,DE,78067,Leipzig,accounts.payable@atlasadvancedvalves.example.com,DE713401763,Z100,2018-11-20,,,2025-05-01
+0000200260,Titan Advanced Metals AG,DE,97868,Dortmund,accounts.payable@titanadvancedmetals.example.com,DE662624007,Z100,2021-09-23,,,2026-09-23
+0000200261,Blue Ridge Allied Hydraulics Corp.,US,37098,Atlanta,accounts.payable@blueridgealliedhydraulics.example.com,91-1261602,Z100,2023-02-09,,,2025-08-26
+0000200262,Vertex Global Systems LLC,US,15867,Houston,accounts.payable@vertexglobalsystems.example.com,28-5130100,Z100,2021-01-05,,,2026-02-14
+0000200263,Crescent Advanced Fasteners Ltd.,IN,505452,Bengaluru,accounts.payable@crescentadvancedfasteners.example.com,29VEUGA7479B1Z8,Z100,2021-04-11,,,2026-12-18
+0000200264,Granite Allied Systems Corp.,US,47331,Atlanta,accounts.payable@granitealliedsystems.example.com,46-5776554,Z100,2020-12-06,,,2026-11-22
+0000200265,Harbor Global Machinery AG,DE,62534,Cologne,accounts.payable@harborglobalmachinery.example.com,DE217407113,Z100,2012-10-19,,,2026-11-12
+0000200266,Delta United Components Ltd.,IN,308149,Chennai,accounts.payable@deltaunitedcomponents.example.com,23SBADW5109F1ZT,Z100,2023-04-18,,,2025-03-13
+0000200267,Keystone Systems Corp.,US,13318,Phoenix,accounts.payable@keystonesystems.example.com,66-2164051,Z100,2021-11-04,,,2026-12-04
+0000200268,Atlas United Logistics Corp.,US,32272,Seattle,accounts.payable@atlasunitedlogistics.example.com,51-7213813,Z100,2017-12-28,X,,2021-10-22
+0000200269,Golden Gate Industrial Logistics Inc.,US,81511,Chicago,accounts.payable@goldengateindustriallogistics.example.com,12-8993139,Z100,2024-08-22,,,2026-10-13
+0000200270,Highland Global Fasteners AG,DE,63867,Munich,accounts.payable@highlandglobalfasteners.example.com,DE587718440,Z100,2022-03-16,,,2026-12-12
+0000200271,Sterling Industrial Systems AG,DE,19939,Stuttgart,accounts.payable@sterlingindustrialsystems.example.com,DE593848297,Z100,2018-09-22,,,2026-06-12
+0000200272,Crescent United Packaging Ltd.,IN,575456,Ahmedabad,accounts.payable@crescentunitedpackaging.example.com,13MIRDN5030G1ZC,Z100,2022-02-22,,,2026-05-16
+0000200273,Rapid Industrial Castings GmbH,DE,72216,Leipzig,accounts.payable@rapidindustrialcastings.example.com,DE585674703,Z100,2014-06-09,,,2026-05-26
+0000200274,Vertex Global Machinery GmbH,DE,24701,Cologne,accounts.payable@vertexglobalmachinery.example.com,DE125593061,Z100,2021-09-07,,,2026-09-16
+0000200275,Coastal Precision Metals Inc.,US,27113,Phoenix,accounts.payable@coastalprecisionmetals.example.com,72-6305200,Z100,2017-07-05,,,2026-05-24
+0000200276,Granite Engineering GmbH,DE,44518,Stuttgart,accounts.payable@graniteengineering.example.com,DE436396741,CPD,2013-03-08,,,2025-02-07
+0000200277,Riverbend United Plastics AG,DE,40813,Stuttgart,accounts.payable@riverbendunitedplastics.example.com,DE961501642,Z100,2018-07-01,,,2026-12-28
+0000200278,Meridian Industrial Machinery GmbH & Co. KG,DE,15925,Leipzig,accounts.payable@meridianindustrialmachinery.example.com,DE257460250,Z100,2017-08-05,,,2026-12-29
+0000200279,Riverbend Electric AG,DE,03669,Cologne,accounts.payable@riverbendelectric.example.com,DE821298658,Z100,2022-01-12,,,2026-09-23
+0000200280,Falcon Precision Packaging Pvt. Ltd.,IN,446277,Bengaluru,accounts.payable@falconprecisionpackaging.example.com,27SYCPU1261T1ZA,Z100,2016-06-02,,,2024-11-13
+0000200281,Highland Controls GmbH,DE,57814,Hamburg,accounts.payable@highlandcontrols.example.com,DE143439020,Z100,2015-06-09,X,,2018-09-05
+0000200282,Prime United Supply GmbH,DE,97357,Dortmund,accounts.payable@primeunitedsupply.example.com,DE120628901,Z100,2012-03-28,,,2026-10-31
+0000200283,Titan Advanced Controls AG,DE,93771,Hamburg,accounts.payable@titanadvancedcontrols.example.com,DE242099130,Z100,2021-02-17,,,2026-05-21
+0000200284,Summit Components GmbH,DE,09581,Munich,accounts.payable@summitcomponents.example.com,DE714082400,Z100,2020-05-16,,,2026-08-18
+0000200285,Granite United Components Corp.,US,92707,Phoenix,accounts.payable@graniteunitedcomponents.example.com,52-2775578,CPD,2022-05-02,,,2026-11-02
+0000200286,Blue Ridge Engineering Corp.,US,99864,Houston,accounts.payable@blueridgeengineering.example.com,36-1838837,Z100,2021-09-16,,,2025-02-02
+0000200287,Blue Ridge Allied Bearings LLC,US,68002,Houston,accounts.payable@blueridgealliedbearings.example.com,74-1105921,Z100,2013-05-16,,,2026-09-28
+0000200288,Silver Global Engineering Pvt. Ltd.,IN,280314,Ahmedabad,accounts.payable@silverglobalengineering.example.com,23QPPNH7988I1ZF,Z100,2017-02-08,,,2026-12-29
+0000200289,Atlas Engineering LLC,US,20480,Seattle,accounts.payable@atlasengineering.example.com,67-1201308,Z100,2021-08-24,,,2025-04-01
+0000200290,Horizon Allied Bearings Ltd.,IN,682436,Coimbatore,accounts.payable@horizonalliedbearings.example.com,26EPBJM8563K1ZT,Z100,2019-01-11,,,2026-12-21
+0000200291,Redwood Controls Ltd.,IN,528821,Bengaluru,accounts.payable@redwoodcontrols.example.com,07AUREP4013G1Z1,Z100,2015-05-08,,,2026-12-10
+0000200292,Prime Advanced Fasteners Inc.,US,66736,Denver,accounts.payable@primeadvancedfasteners.example.com,30-9176244,Z100,2023-03-12,,,2026-10-13
+0000200293,Beacon Global Bearings GmbH,DE,83840,Munich,accounts.payable@beaconglobalbearings.example.com,DE463548050,Z100,2018-11-28,,,2026-12-17
+0000200294,Vertex Advanced Electric Corp.,US,72066,Chicago,accounts.payable@vertexadvancedelectric.example.com,12-8500727,Z100,2024-09-05,,,2026-12-26
+0000200295,Lakeside United Fasteners Ltd.,IN,243309,Bengaluru,accounts.payable@lakesideunitedfasteners.example.com,37UOXSP5081P1ZU,Z100,2016-05-11,,,2026-11-10
+0000200296,Pacific Allied Engineering AG,DE,94378,Munich,accounts.payable@pacificalliedengineering.example.com,DE490608439,Z100,2018-03-12,,,2025-08-15
+0000200297,Pacific Precision Controls AG,DE,27289,Leipzig,accounts.payable@pacificprecisioncontrols.example.com,DE302072903,Z100,2024-01-11,,,2026-10-11
+0000200298,Beacon Global Valves Ltd.,IN,844681,Pune,accounts.payable@beaconglobalvalves.example.com,24HFHAQ7904C1ZT,Z100,2021-06-27,,,2026-07-13
+0000200299,Cedar Allied Logistics AG,DE,60486,Hamburg,accounts.payable@cedaralliedlogistics.example.com,DE274913716,Z100,2025-08-08,,,2025-08-20
+0000200300,Rapid Allied Components LLC,US,13338,Seattle,accounts.payable@rapidalliedcomponents.example.com,65-6433875,Z100,2024-05-03,,,2026-02-18
+0000200301,Phoenix Supply Corp.,US,18373,Chicago,accounts.payable@phoenixsupply.example.com,27-3542921,Z100,2023-02-20,,,2026-03-17
+0000200302,Vertex United Engineering LLC,US,62503,Atlanta,accounts.payable@vertexunitedengineering.example.com,17-9802658,Z100,2023-01-17,,,2025-04-11
+0000200303,Keystone Advanced Hydraulics GmbH,DE,07946,Leipzig,accounts.payable@keystoneadvancedhydraulics.example.com,DE848707043,Z100,2012-07-17,,,2026-12-05
+0000200304,Cedar United Packaging Ltd.,IN,812171,Coimbatore,accounts.payable@cedarunitedpackaging.example.com,23SOBPF9052A1Z5,Z100,2018-06-30,,,2024-08-01
+0000200305,Eagle Global Machinery Pvt. Ltd.,IN,388551,Hyderabad,accounts.payable@eagleglobalmachinery.example.com,17JKVTG4207K1ZP,Z100,2018-04-24,,,2026-10-29
+0000200306,Crescent Industrial Systems GmbH,DE,28013,Munich,accounts.payable@crescentindustrialsystems.example.com,DE915785316,Z100,2016-03-01,,,2017-03-13
+0000200307,Rapid Advanced Plastics Pvt. Ltd.,IN,374590,Chennai,accounts.payable@rapidadvancedplastics.example.com,25NIFEI9185X1ZK,Z100,2024-09-17,,,2026-12-17
+0000200308,Summit Supply Pvt. Ltd.,IN,576680,Ahmedabad,accounts.payable@summitsupply.example.com,24SYCJQ7933X1Z4,Z100,2018-10-21,,,2026-05-25
+0000200309,Summit Bearings Inc.,US,85993,Seattle,accounts.payable@summitbearings.example.com,81-5582437,Z100,2016-01-24,X,,2016-12-18
+0000200310,Crescent Precision Engineering AG,DE,66265,Cologne,accounts.payable@crescentprecisionengineering.example.com,DE991690203,Z100,2012-10-31,,,2026-12-21
+0000200311,Orion Advanced Bearings Pvt. Ltd.,IN,307206,Chennai,accounts.payable@orionadvancedbearings.example.com,32RVZBO8132R1ZE,Z100,2018-02-05,,,2026-11-14
+0000200312,Prime United Machinery Inc.,US,63347,Houston,accounts.payable@primeunitedmachinery.example.com,84-7740736,Z100,2019-10-11,,,2026-11-15
+0000200313,Unity Allied Tooling LLC,US,28041,Cleveland,accounts.payable@unityalliedtooling.example.com,55-8827496,Z100,2017-09-05,,,2025-04-28
+0000200314,Vertex Precision Machinery Pvt. Ltd.,IN,325811,Coimbatore,accounts.payable@vertexprecisionmachinery.example.com,37KVWZO9512D1Z0,Z100,2015-02-16,,,2026-11-10
+0000200315,Highland United Logistics Ltd.,IN,87925,Hyderabad,accounts.payable@highlandunitedlogistics.example.com,30RKPTR2743H1Z9,Z100,2024-04-19,,,2026-11-11
+0000200316,Liberty Advanced Packaging LLC,US,22660,Phoenix,accounts.payable@libertyadvancedpackaging.example.com,34-1394358,Z100,2026-04-25,,X,2026-08-07
+0000200317,Sterling Plastics Pvt. Ltd.,IN,121082,Coimbatore,accounts.payable@sterlingplastics.example.com,03PIJHQ8838U1ZV,Z100,2021-01-14,,,2026-01-31
+0000200318,Unity Industrial Logistics LLC,US,99765,Denver,accounts.payable@unityindustriallogistics.example.com,13-7374793,Z100,2019-11-15,,,2026-10-27
+0000200319,Liberty Logistics AG,DE,80183,Cologne,accounts.payable@libertylogistics.example.com,DE136874602,Z100,2017-05-31,,,2026-11-28
+0000200320,Apex Components GmbH & Co. KG,DE,59319,Stuttgart,accounts.payable@apexcomponents.example.com,DE639096367,Z100,2023-05-10,,,2026-12-08
+0000200321,Sterling Logistics Ltd.,IN,280652,Pune,accounts.payable@sterlinglogistics.example.com,32HICEV4262P1ZF,Z100,2018-07-31,,X,2026-12-12
+0000200322,Falcon Systems Pvt. Ltd.,IN,349844,Coimbatore,accounts.payable@falconsystems.example.com,32LSXCD1387O1ZN,Z100,2023-01-24,,,2026-09-19
+0000200323,Prairie Bearings Pvt. Ltd.,IN,180191,Pune,accounts.payable@prairiebearings.example.com,08CWRMN4985E1Z1,Z100,2021-06-21,,,2026-08-23
+0000200324,Prime United Fasteners AG,DE,16251,Dortmund,accounts.payable@primeunitedfasteners.example.com,DE142687424,Z100,2016-02-28,,,2024-11-09
+0000200325,Rapid Supply Corp.,US,97283,Cleveland,accounts.payable@rapidsupply.example.com,84-9900636,Z100,2023-10-07,,X,2025-05-25
+0000200326,Ironwood Global Bearings Ltd.,IN,516699,Hyderabad,accounts.payable@ironwoodglobalbearings.example.com,05QOUDD9353E1ZU,Z100,2015-11-13,,,2025-05-11
+0000200327,Keystone United Fasteners LLC,US,61725,Chicago,accounts.payable@keystoneunitedfasteners.example.com,34-7269347,Z100,2012-06-24,,,2020-11-03
+0000200328,Lakeside Precision Valves Ltd.,IN,363064,Hyderabad,accounts.payable@lakesideprecisionvalves.example.com,10NMBPK2390W1Z2,Z100,2015-07-12,,,2026-12-05
+0000200329,Unity Advanced Controls Ltd.,IN,621483,Ahmedabad,accounts.payable@unityadvancedcontrols.example.com,22TVPOR3248P1Z5,Z100,2023-06-21,,,2026-05-26
+0000200330,Pacific Advanced Castings GmbH & Co. KG,DE,32447,Dortmund,accounts.payable@pacificadvancedcastings.example.com,DE305370925,Z100,2019-04-09,,,2026-12-06
+0000200331,Union Advanced Metals GmbH & Co. KG,DE,25966,Leipzig,accounts.payable@unionadvancedmetals.example.com,DE836565054,Z100,2018-08-13,,,2026-07-27
+0000200332,Silver Precision Castings Pvt. Ltd.,IN,301972,Coimbatore,accounts.payable@silverprecisioncastings.example.com,,Z100,2019-07-26,,,2026-11-09
+0000200333,Sterling Global Bearings Ltd.,IN,400552,Hyderabad,accounts.payable@sterlingglobalbearings.example.com,28OFBLZ2770P1ZO,CPD,2025-02-01,,,2026-08-16
+0000200334,Pioneer Engineering LLC,US,22569,Seattle,accounts.payable@pioneerengineering.example.com,97-8101189,Z100,2015-01-04,X,,2022-01-01
+0000200335,Pacific United Castings AG,DE,29960,Dortmund,accounts.payable@pacificunitedcastings.example.com,DE748176377,CPD,2017-03-03,,,2025-10-03
+0000200336,Eagle Global Industries Corp.,US,60237,Houston,accounts.payable@eagleglobalindustries.example.com,79-1292604,Z100,2015-11-08,,,2026-10-29
+0000200337,Evergreen Global Systems Inc.,US,10416,Houston,accounts.payable@evergreenglobalsystems.example.com,95-6175674,Z100,2014-05-29,,,2026-02-04
+0000200338,Titan Precision Packaging GmbH,DE,89319,Cologne,accounts.payable@titanprecisionpackaging.example.com,DE568849679,Z100,2016-08-07,,,2026-11-30
+0000200339,Titan Systems AG,DE,54164,Hamburg,accounts.payable@titansystems.example.com,DE367110093,Z100,2019-12-03,,,2026-12-05
+0000200340,Granite Global Plastics Pvt. Ltd.,IN,509477,Pune,accounts.payable@graniteglobalplastics.example.com,24MSXCG4744I1ZG,Z100,2020-01-24,,,2026-01-18
+0000200341,Pioneer Global Packaging AG,DE,21875,Stuttgart,accounts.payable@pioneerglobalpackaging.example.com,DE760834357,Z100,2013-01-03,,,2018-07-25
+0000200342,Eagle Allied Castings Inc.,US,40028,Denver,accounts.payable@eaglealliedcastings.example.com,49-3795567,Z100,2016-03-03,,,2026-09-08
+0000200343,Orion Precision Machinery LLC,US,12253,Phoenix,accounts.payable@orionprecisionmachinery.example.com,35-2292642,Z100,2017-04-19,,,2025-07-20
+0000200344,Prime Allied Electric Corp.,US,42198,Phoenix,accounts.payable@primealliedelectric.example.com,11-6460612,Z100,2016-03-10,,,2026-09-07
+0000200345,Coastal Components Inc.,US,89819,Phoenix,accounts.payable@coastalcomponents.example.com,57-5685491,Z100,2013-06-25,X,,2017-09-30
+0000200346,Pioneer Precision Engineering Ltd.,IN,664585,Ahmedabad,accounts.payable@pioneerprecisionengineering.example.com,37RKOKN9514L1ZP,Z100,2022-05-02,,,2026-08-12
+0000200347,Crescent Engineering GmbH & Co. KG,DE,80286,Cologne,accounts.payable@crescentengineering.example.com,DE510783860,Z100,2014-08-04,,,2025-12-01
+0000200348,Eagle Industrial Plastics Corp.,US,61952,Houston,accounts.payable@eagleindustrialplastics.example.com,28-1274777,CPD,2018-10-09,,,2025-06-22
+0000200349,Evergreen Industrial Plastics Ltd.,IN,545998,Pune,accounts.payable@evergreenindustrialplastics.example.com,25GDQCJ6743O1ZR,Z100,2014-12-04,,,2026-07-22
+0000200350,Granite Allied Electric AG,DE,02516,Stuttgart,accounts.payable@granitealliedelectric.example.com,DE256700837,Z100,2015-09-21,,,2026-07-02
+0000200351,Summit United Plastics AG,DE,46539,Dortmund,accounts.payable@summitunitedplastics.example.com,DE450624671,Z100,2022-04-28,,,2026-12-11
+0000200352,Eagle Packaging AG,DE,36077,Munich,accounts.payable@eaglepackaging.example.com,DE252698152,Z100,2026-03-31,,,2026-04-25
+0000200353,Falcon Industries Inc.,US,64735,Phoenix,accounts.payable@falconindustries.example.com,29-8162386,Z100,2016-05-05,,,2026-12-20
+0000200354,Sterling Bearings Inc.,US,24974,Chicago,accounts.payable@sterlingbearings.example.com,95-8710913,Z100,2023-01-25,,,2025-07-18
+0000200355,Golden Gate Advanced Machinery GmbH & Co. KG,DE,70103,Munich,accounts.payable@goldengateadvancedmachinery.example.com,DE816993102,Z100,2019-04-28,,,2026-12-22
+0000200356,Keystone Global Industries LLC,US,49397,Denver,accounts.payable@keystoneglobalindustries.example.com,61-1860445,Z100,2023-05-31,,,2026-01-01
+0000200357,Keystone Global Hydraulics LLC,US,76302,Cleveland,accounts.payable@keystoneglobalhydraulics.example.com,62-7708381,Z100,2024-02-28,,,2025-05-10
+0000200358,Union Industrial Components LLC,US,58547,Chicago,accounts.payable@unionindustrialcomponents.example.com,49-4954093,Z100,2019-06-27,,,2026-12-30
+0000200359,Liberty Industrial Castings GmbH,DE,21932,Dortmund,accounts.payable@libertyindustrialcastings.example.com,DE451267012,Z100,2019-07-16,,,2025-07-17
+0000200360,Unity Precision Tooling LLC,US,16732,Chicago,accounts.payable@unityprecisiontooling.example.com,70-3979181,Z100,2015-05-29,,,2026-11-24
+0000200361,Golden Gate United Engineering GmbH,DE,14170,Stuttgart,accounts.payable@goldengateunitedengineering.example.com,DE725844921,Z100,2019-05-28,,,2025-12-13
+0000200362,Northern Allied Fasteners Corp.,US,90313,Cleveland,accounts.payable@northernalliedfasteners.example.com,27-2089554,Z100,2013-08-10,,,2026-07-22
+0000200363,Keystone Allied Castings Pvt. Ltd.,IN,838665,Ahmedabad,accounts.payable@keystonealliedcastings.example.com,16VJNHS7571N1ZJ,Z100,2015-08-26,,,2026-12-09
+0000200364,Delta Components Pvt. Ltd.,IN,458891,Coimbatore,accounts.payable@deltacomponents.example.com,14IGMKY5956W1ZU,CPD,2018-05-03,,,2025-04-15
+0000200365,Granite United Supply GmbH,DE,25520,Cologne,accounts.payable@graniteunitedsupply.example.com,DE597683569,Z100,2020-09-26,,,2026-11-10
+0000200366,Union United Controls Corp.,US,31520,Cleveland,accounts.payable@unionunitedcontrols.example.com,63-2563910,Z100,2012-03-01,,,2026-09-12
+0000200367,Pacific Allied Metals Pvt. Ltd.,IN,469623,Hyderabad,accounts.payable@pacificalliedmetals.example.com,22JAMVN4458E1ZW,Z100,2020-02-03,,,2026-10-12
+0000200368,Union Global Supply AG,DE,39103,Dortmund,accounts.payable@unionglobalsupply.example.com,DE911505699,Z100,2024-04-09,,,2026-09-27
+0000200369,Lakeside Tooling AG,DE,31337,Hamburg,accounts.payable@lakesidetooling.example.com,DE996362002,Z100,2024-10-28,,,2026-12-23
+0000200370,Riverbend Global Fasteners AG,DE,70632,Munich,accounts.payable@riverbendglobalfasteners.example.com,DE143533949,CPD,2012-02-05,,,2025-10-28
+0000200371,Union Supply Pvt. Ltd.,IN,683095,Ahmedabad,accounts.payable@unionsupply.example.com,14AWTTU1838P1ZY,Z100,2024-01-02,,,2026-07-09
+0000200372,Blue Ridge United Machinery Corp.,US,53094,Seattle,accounts.payable@blueridgeunitedmachinery.example.com,41-9050790,Z100,2013-10-14,,X,2026-04-14
+0000200373,Prairie Advanced Systems LLC,US,22794,Phoenix,accounts.payable@prairieadvancedsystems.example.com,46-6192421,Z100,2020-02-08,,,2026-12-19
+0000200374,Apex Hydraulics Inc.,US,24860,Phoenix,accounts.payable@apexhydraulics.example.com,67-6662811,Z100,2016-01-06,,,2026-12-14
+0000200375,Harbor Advanced Electric GmbH,DE,72541,Hamburg,accounts.payable@harboradvancedelectric.example.com,DE878801316,Z100,2016-03-30,,X,2026-05-31
+0000200376,Meridian Components Ltd.,IN,611944,Coimbatore,accounts.payable@meridiancomponents.example.com,26JIKTC9395Y1ZD,Z100,2016-05-09,,,2026-12-02
+0000200377,Highland Global Machinery AG,DE,27165,Stuttgart,accounts.payable@highlandglobalmachinery.example.com,DE139062171,Z100,2020-04-09,,,2026-11-18
+0000200378,Cedar Plastics GmbH,DE,69291,Dortmund,accounts.payable@cedarplastics.example.com,DE922620619,Z100,2025-05-03,,,2026-03-19
+0000200379,Silver United Supply Ltd.,IN,417707,Pune,accounts.payable@silverunitedsupply.example.com,10WBHZD5231M1ZH,Z100,2021-07-18,,,2026-11-22
+0000200380,Falcon Advanced Tooling GmbH,DE,13266,Munich,accounts.payable@falconadvancedtooling.example.com,DE663665435,Z100,2015-09-04,X,,2019-03-13
+0000200381,Golden Gate Precision Metals GmbH & Co. KG,DE,37310,Hamburg,accounts.payable@goldengateprecisionmetals.example.com,DE916724976,Z100,2013-02-06,,,2026-12-10
+0000200382,Prime Advanced Castings Pvt. Ltd.,IN,550582,Pune,accounts.payable@primeadvancedcastings.example.com,31RGBBY1065D1Z2,Z100,2018-12-30,,,2025-12-31
+0000200383,Meridian Precision Valves Inc.,US,45824,Atlanta,accounts.payable@meridianprecisionvalves.example.com,34-9265342,Z100,2023-09-24,,,2026-08-08
+0000200384,Highland Advanced Industries Pvt. Ltd.,IN,834881,Chennai,accounts.payable@highlandadvancedindustries.example.com,16OVPZG1658H1Z2,Z100,2017-09-03,,,2025-08-13
+0000200385,Delta Global Components Inc.,US,52614,Denver,accounts.payable@deltaglobalcomponents.example.com,58-9705125,Z100,2020-04-08,,,2026-09-14
+0000200386,Ironwood United Hydraulics AG,DE,07480,Hamburg,accounts.payable@ironwoodunitedhydraulics.example.com,DE103282854,Z100,2021-10-23,,,2025-11-06
+0000200387,Crescent Advanced Tooling Pvt. Ltd.,IN,402897,Chennai,accounts.payable@crescentadvancedtooling.example.com,15LAUNP6699J1ZS,Z100,2018-05-10,,,2026-04-20
+0000200388,Liberty Bearings Ltd.,IN,783069,Chennai,accounts.payable@libertybearings.example.com,20CSNRH9462Z1ZP,Z100,2023-06-07,,X,2026-11-07
+0000200389,Prime Global Valves Inc.,US,29543,Chicago,accounts.payable@primeglobalvalves.example.com,51-8041836,Z100,2012-01-28,,,2026-10-12
+0000200390,Riverbend Advanced Metals Ltd.,IN,701420,Bengaluru,accounts.payable@riverbendadvancedmetals.example.com,31CMFGB6507L1ZF,Z100,2024-09-04,,,2026-10-08
+0000200391,Golden Gate Components GmbH,DE,62288,Cologne,accounts.payable@goldengatecomponents.example.com,DE674431163,Z100,2016-08-06,,,2025-03-15
+0000200392,Sterling Industries Corp.,US,68962,Houston,n/a,21-6717914,Z100,2025-03-15,,,2025-11-13
+0000200393,Pioneer Global Bearings Corp.,US,74167,Phoenix,accounts.payable@pioneerglobalbearings.example.com,37-7909008,Z100,2012-02-22,,,2025-07-20
+0000200394,Prime Allied Systems Inc.,US,12800,Seattle,accounts.payable@primealliedsystems.example.com,45-4230362,Z100,2024-10-27,,,2026-11-03
+0000200395,Atlas Allied Plastics Pvt. Ltd.,IN,324082,Bengaluru,accounts.payable@atlasalliedplastics.example.com,31QWHRE2036F1ZO,Z100,2014-08-23,,X,2025-03-03
+0000200396,Keystone Industrial Systems Ltd.,IN,730425,Hyderabad,accounts.payable@keystoneindustrialsystems.example.com,28ZXEZN4532O1ZB,Z100,2023-11-27,,,2026-12-05
+0000200397,Unity Industrial Plastics Inc.,US,17051,Houston,accounts.payable@unityindustrialplastics.example.com,99-9951364,Z100,2014-11-04,,,2025-05-28
+0000200398,Atlas Precision Valves Pvt. Ltd.,IN,362165,Pune,accounts.payable@atlasprecisionvalves.example.com,35NPWGO6556Q1Z5,Z100,2014-11-01,,,2025-09-24
+0000200399,Redwood Global Hydraulics Corp.,US,91900,Denver,accounts.payable@redwoodglobalhydraulics.example.com,19-8082038,Z100,2015-04-25,,,2026-07-27
+0000200400,Vertex Advanced Industries Inc.,US,13978,Chicago,accounts.payable@vertexadvancedindustries.example.com,51-3766964,Z100,2012-07-17,,,2025-02-26
+0000200330,Pacific Advanced Castings GmbH & Co. KG,DE,32447,Dortmund,accounts.payable@pacificadvancedcastings.example.com,DE305370925,Z100,2019-04-09,,,2026-12-06
+0000200112,Northern Advanced Bearings AG,DE,92509,Stuttgart,accounts.payable@northernadvancedbearings.example.com,DE598177231,Z100,2020-08-26,,,2026-08-25
+0000200401,Unity Industrial Plastics Incorporated,US,17051,Houston,accounts.payable.dup@unityindustrialplastics.example.com,99-9951364,Z100,2014-11-04,,,2025-05-28
+0000200402,Summit  Precision Logistics Ltd.,IN,583871,Hyderabad,accounts.payable.dup@summitprecisionlogistics.example.com,24RWNRA6278A1Z2,Z100,2020-04-06,,,2026-12-03
+0000200403,Apex Hydraulics Inc,US,24860,Phoenix,accounts.payable.dup@apexhydraulics.example.com,67-6662811,Z100,2016-01-06,,,2026-12-14
+0000200404,Union  Allied Fasteners LLC,US,78624,Atlanta,accounts.payable.dup@unionalliedfasteners.example.com,68-1681842,Z100,2017-06-22,,,2026-10-24

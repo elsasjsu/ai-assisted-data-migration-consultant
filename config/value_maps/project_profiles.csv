@@ -1,0 +1,4 @@
+LEGACY_PROFL,TARGET_PROFL,DESCRIPTION
+ZPS0001,ZCAPEX,Capital investment project
+ZPS0002,ZCUST,Customer project (billing element on level 1)
+ZPS0003,ZRND,Internal R&D project

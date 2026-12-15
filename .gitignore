@@ -1,8 +1,7 @@
-.venv/
 __pycache__/
 *.pyc
-.env
-.DS_Store
-.ipynb_checkpoints/
 .pytest_cache/
 data/processed/
+.env
+.venv/
+.DS_Store

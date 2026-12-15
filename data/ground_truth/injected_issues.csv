@@ -1,0 +1,327 @@
+ISSUE_ID,CATEGORY,RULE_ID,OBJECT,SOURCE_TABLE,RECORD_KEY,FIELD,DESCRIPTION
+ISS-00001,DEFECT,TB-002,GL Balance,GL_BALANCES,2000/140000,HSLVT,"AR reconciliation account balance is 1,250.00 higher than the sum of open AR items for this company code"
+ISS-00002,DEFECT,GL-001,GL Balance,GL_BALANCES,2000/620500,RACCT,"Balance posted on account 620500, which is not in the GL account master"
+ISS-00003,DEFECT,TB-001,GL Balance,GL_BALANCES,3000,HSLVT,Trial balance for company code 3000 does not net to zero: the balance row for account 610000 is missing from the extract
+ISS-00004,DEFECT,CC-002,Cost Center,CSKS,10002230,PRCTR,Profit center not assigned
+ISS-00005,DEFECT,CC-002,Cost Center,CSKS,10001170,PRCTR,Profit center not assigned
+ISS-00006,DEFECT,CC-002,Cost Center,CSKS,30002190,PRCTR,Profit center not assigned
+ISS-00007,DEFECT,CC-003,Cost Center,CSKS,20002240,BUKRS,Company code 9000 is not in migration scope
+ISS-00008,DEFECT,CC-003,Cost Center,CSKS,10002140,BUKRS,Company code 9000 is not in migration scope
+ISS-00009,DEFECT,CC-005,Cost Center,CSKS,10001190,VERAK,Person responsible is missing
+ISS-00010,DEFECT,CC-005,Cost Center,CSKS,10002260,VERAK,Person responsible is missing
+ISS-00011,DEFECT,CC-005,Cost Center,CSKS,20001110,VERAK,Person responsible is missing
+ISS-00012,DEFECT,CC-005,Cost Center,CSKS,30001230,VERAK,Person responsible is missing
+ISS-00013,DEFECT,CC-001,Cost Center,CSKS,20001130,KOSTL,Cost center appears twice in the extract
+ISS-00014,DEFECT,CC-001,Cost Center,CSKS,30001240,KOSTL,Cost center appears twice in the extract
+ISS-00015,DEFECT,GL-003,GL Account,SKB1,2000/100000,TXT50,Account description is missing
+ISS-00016,DEFECT,GL-003,GL Account,SKB1,1000/620000,TXT50,Account description is missing
+ISS-00017,DEFECT,GL-004,Cost Element,CSKB,630000,KSTAR,Primary cost element has no matching GL account in the GL master
+ISS-00018,DEFECT,BP-003,Customer,KNA1,0000100436,PSTLZ,Postal code '7339' does not match the US format
+ISS-00019,DEFECT,BP-003,Customer,KNA1,0000100118,PSTLZ,Postal code '91323' does not match the CA format
+ISS-00020,DEFECT,BP-003,Customer,KNA1,0000100036,PSTLZ,Postal code '8683' does not match the US format
+ISS-00021,DEFECT,BP-003,Customer,KNA1,0000100239,PSTLZ,Postal code '99394' does not match the IN format
+ISS-00022,DEFECT,BP-003,Customer,KNA1,0000100325,PSTLZ,Postal code '4202' does not match the US format
+ISS-00023,DEFECT,BP-003,Customer,KNA1,0000100513,PSTLZ,Postal code '2042' does not match the DE format
+ISS-00024,DEFECT,BP-004,Customer,KNA1,0000100221,SMTP_ADDR,E-mail address 'accounts-at-example.com' is not well formed
+ISS-00025,DEFECT,BP-004,Customer,KNA1,0000100198,SMTP_ADDR,E-mail address 'n/a' is not well formed
+ISS-00026,DEFECT,BP-004,Customer,KNA1,0000100446,SMTP_ADDR,E-mail address 'n/a' is not well formed
+ISS-00027,DEFECT,BP-004,Customer,KNA1,0000100398,SMTP_ADDR,E-mail address 'billing@' is not well formed
+ISS-00028,DEFECT,BP-009,Customer,KNA1,0000100405,NAME1,"Name has leading, trailing or repeated spaces"
+ISS-00029,DEFECT,BP-009,Customer,KNA1,0000100529,NAME1,"Name has leading, trailing or repeated spaces"
+ISS-00030,DEFECT,BP-009,Customer,KNA1,0000100125,NAME1,"Name has leading, trailing or repeated spaces"
+ISS-00031,DEFECT,BP-009,Customer,KNA1,0000100482,NAME1,"Name has leading, trailing or repeated spaces"
+ISS-00032,DEFECT,BP-007,Customer,KNA1,0000100589,LOEVM,Flagged for deletion but still has open items - business decision needed
+ISS-00033,DEFECT,BP-007,Customer,KNA1,0000100404,LOEVM,Flagged for deletion but still has open items - business decision needed
+ISS-00034,DEFECT,BP-008,Customer,KNA1,0000100271,KTOKD,Account group Z999 has no entry in the account-group value map
+ISS-00035,DEFECT,BP-005,Customer,KNB1,0000100592/1000,ZTERM,Payment terms missing in company code data
+ISS-00036,DEFECT,BP-005,Customer,KNB1,0000100498/3000,ZTERM,Payment terms missing in company code data
+ISS-00037,DEFECT,BP-005,Customer,KNB1,0000100076/1000,ZTERM,Payment terms missing in company code data
+ISS-00038,DEFECT,BP-005,Customer,KNB1,0000100040/3000,ZTERM,Payment terms missing in company code data
+ISS-00039,DEFECT,BP-006,Customer,KNB1,0000100403/1000,ZTERM,Legacy payment terms 'X99' have no entry in the payment-terms value map
+ISS-00040,DEFECT,BP-006,Customer,KNB1,0000100556/3000,ZTERM,Legacy payment terms 'X99' have no entry in the payment-terms value map
+ISS-00041,DEFECT,GL-002,Customer,KNB1,0000100242/3000,AKONT,Reconciliation account 100000 is not a customer reconciliation account
+ISS-00042,DEFECT,GL-002,Customer,KNB1,0000100409/3000,AKONT,Reconciliation account 100000 is not a customer reconciliation account
+ISS-00043,DEFECT,GL-002,Customer,KNB1,0000100589/3000,AKONT,Reconciliation account 100000 is not a customer reconciliation account
+ISS-00044,DEFECT,BP-001,Customer,KNA1,0000100255,KUNNR,Exact duplicate row in the extract (same key and data)
+ISS-00045,DEFECT,BP-001,Customer,KNA1,0000100315,KUNNR,Exact duplicate row in the extract (same key and data)
+ISS-00046,DEFECT,BP-001,Customer,KNA1,0000100569,KUNNR,Exact duplicate row in the extract (same key and data)
+ISS-00047,DEFECT,BP-002,Customer,KNA1,0000100601,NAME1,"Possible duplicate of 0000100550 (similar name, same postal code and country)"
+ISS-00048,DEFECT,BP-002,Customer,KNA1,0000100602,NAME1,"Possible duplicate of 0000100544 (similar name, same postal code and country)"
+ISS-00049,DEFECT,BP-002,Customer,KNA1,0000100603,NAME1,"Possible duplicate of 0000100551 (similar name, same postal code and country)"
+ISS-00050,DEFECT,BP-002,Customer,KNA1,0000100604,NAME1,"Possible duplicate of 0000100387 (similar name, same postal code and country)"
+ISS-00051,DEFECT,BP-003,Vendor,LFA1,0000200177,PSTLZ,Postal code '36314' does not match the IN format
+ISS-00052,DEFECT,BP-003,Vendor,LFA1,0000200176,PSTLZ,Postal code '74591' does not match the IN format
+ISS-00053,DEFECT,BP-003,Vendor,LFA1,0000200315,PSTLZ,Postal code '87925' does not match the IN format
+ISS-00054,DEFECT,BP-003,Vendor,LFA1,0000200035,PSTLZ,Postal code '5322' does not match the US format
+ISS-00055,DEFECT,BP-004,Vendor,LFA1,0000200254,SMTP_ADDR,E-mail address 'ap@@example.com' is not well formed
+ISS-00056,DEFECT,BP-004,Vendor,LFA1,0000200253,SMTP_ADDR,E-mail address 'ap@@example.com' is not well formed
+ISS-00057,DEFECT,BP-004,Vendor,LFA1,0000200392,SMTP_ADDR,E-mail address 'n/a' is not well formed
+ISS-00058,DEFECT,BP-009,Vendor,LFA1,0000200056,NAME1,"Name has leading, trailing or repeated spaces"
+ISS-00059,DEFECT,BP-009,Vendor,LFA1,0000200230,NAME1,"Name has leading, trailing or repeated spaces"
+ISS-00060,DEFECT,BP-009,Vendor,LFA1,0000200234,NAME1,"Name has leading, trailing or repeated spaces"
+ISS-00061,DEFECT,BP-007,Vendor,LFA1,0000200153,LOEVM,Flagged for deletion but still has open items - business decision needed
+ISS-00062,DEFECT,BP-007,Vendor,LFA1,0000200251,LOEVM,Flagged for deletion but still has open items - business decision needed
+ISS-00063,DEFECT,BP-010,Vendor,LFA1,0000200126,STCD1,Tax number missing for IN vendor
+ISS-00064,DEFECT,BP-010,Vendor,LFA1,0000200164,STCD1,Tax number missing for IN vendor
+ISS-00065,DEFECT,BP-010,Vendor,LFA1,0000200332,STCD1,Tax number missing for IN vendor
+ISS-00066,DEFECT,BP-010,Vendor,LFA1,0000200019,STCD1,Tax number missing for IN vendor
+ISS-00067,DEFECT,BP-005,Vendor,LFB1,0000200368/2000,ZTERM,Payment terms missing in company code data
+ISS-00068,DEFECT,BP-005,Vendor,LFB1,0000200073/1000,ZTERM,Payment terms missing in company code data
+ISS-00069,DEFECT,BP-005,Vendor,LFB1,0000200150/2000,ZTERM,Payment terms missing in company code data
+ISS-00070,DEFECT,BP-006,Vendor,LFB1,0000200017/2000,ZTERM,Legacy payment terms 'X99' have no entry in the payment-terms value map
+ISS-00071,DEFECT,BP-006,Vendor,LFB1,0000200222/1000,ZTERM,Legacy payment terms 'X99' have no entry in the payment-terms value map
+ISS-00072,DEFECT,GL-002,Vendor,LFB1,0000200147/3000,AKONT,Reconciliation account 140000 is not a vendor reconciliation account
+ISS-00073,DEFECT,GL-002,Vendor,LFB1,0000200264/1000,AKONT,Reconciliation account 140000 is not a vendor reconciliation account
+ISS-00074,DEFECT,BP-001,Vendor,LFA1,0000200330,LIFNR,Exact duplicate row in the extract (same key and data)
+ISS-00075,DEFECT,BP-001,Vendor,LFA1,0000200112,LIFNR,Exact duplicate row in the extract (same key and data)
+ISS-00076,DEFECT,BP-002,Vendor,LFA1,0000200401,NAME1,"Possible duplicate of 0000200397 (similar name, same postal code and country)"
+ISS-00077,DEFECT,BP-002,Vendor,LFA1,0000200402,NAME1,"Possible duplicate of 0000200003 (similar name, same postal code and country)"
+ISS-00078,DEFECT,BP-002,Vendor,LFA1,0000200403,NAME1,"Possible duplicate of 0000200374 (similar name, same postal code and country)"
+ISS-00079,DEFECT,BP-002,Vendor,LFA1,0000200404,NAME1,"Possible duplicate of 0000200190 (similar name, same postal code and country)"
+ISS-00080,DEFECT,OI-001,AR Open Item,BSID,2000/1800000214/2026/001,KUNNR,"Open item refers to customer 0000199900, which is not in the master data extract"
+ISS-00081,DEFECT,OI-001,AR Open Item,BSID,1000/1800000032/2026/001,KUNNR,"Open item refers to customer 0000199901, which is not in the master data extract"
+ISS-00082,DEFECT,OI-001,AR Open Item,BSID,2000/1800000147/2026/001,KUNNR,"Open item refers to customer 0000199902, which is not in the master data extract"
+ISS-00083,DEFECT,OI-001,AR Open Item,BSID,1000/1800000415/2026/001,KUNNR,"Open item refers to customer 0000199903, which is not in the master data extract"
+ISS-00084,DEFECT,OI-002,AR Open Item,BSID,1000/1800000291/2026/001,BUDAT,Posting date 2027-01-02 is after the cutover date
+ISS-00085,DEFECT,OI-002,AR Open Item,BSID,3000/1800000149/2026/001,BUDAT,Posting date 2027-01-16 is after the cutover date
+ISS-00086,DEFECT,OI-002,AR Open Item,BSID,2000/1800000359/2026/001,BUDAT,Posting date 2027-01-17 is after the cutover date
+ISS-00087,DEFECT,OI-003,AR Open Item,BSID,1000/1800000012/2026/001,WAERS,Document currency is missing
+ISS-00088,DEFECT,OI-003,AR Open Item,BSID,1000/1800000332/2026/001,WAERS,Document currency is missing
+ISS-00089,DEFECT,OI-004,AR Open Item,BSID,3000/1800000112/2026/001,ZFBDT,Baseline date for payment is missing
+ISS-00090,DEFECT,OI-004,AR Open Item,BSID,3000/1800000289/2026/001,ZFBDT,Baseline date for payment is missing
+ISS-00091,DEFECT,OI-004,AR Open Item,BSID,3000/1800000102/2026/001,ZFBDT,Baseline date for payment is missing
+ISS-00092,DEFECT,OI-005,AR Open Item,BSID,1000/1800000191/2026/001,HKONT,Item reconciliation account differs from the account in the master data
+ISS-00093,DEFECT,OI-005,AR Open Item,BSID,1000/1800000480/2026/001,HKONT,Item reconciliation account differs from the account in the master data
+ISS-00094,DEFECT,OI-006,AR Open Item,BSID,1000/1800000198/2026/001,BELNR,"Document key (company code, document number, year, line) is not unique"
+ISS-00095,DEFECT,OI-006,AR Open Item,BSID,1000/1800000196/2026/001,BELNR,"Document key (company code, document number, year, line) is not unique"
+ISS-00096,DEFECT,OI-001,AP Open Item,BSIK,1000/5100000274/2026/001,LIFNR,"Open item refers to vendor 0000299900, which is not in the master data extract"
+ISS-00097,DEFECT,OI-001,AP Open Item,BSIK,2000/5100000174/2026/001,LIFNR,"Open item refers to vendor 0000299901, which is not in the master data extract"
+ISS-00098,DEFECT,OI-001,AP Open Item,BSIK,2000/5100000028/2026/001,LIFNR,"Open item refers to vendor 0000299902, which is not in the master data extract"
+ISS-00099,DEFECT,OI-002,AP Open Item,BSIK,2000/5100000079/2026/001,BUDAT,Posting date 2027-01-13 is after the cutover date
+ISS-00100,DEFECT,OI-002,AP Open Item,BSIK,1000/5100000181/2026/001,BUDAT,Posting date 2027-01-10 is after the cutover date
+ISS-00101,DEFECT,OI-002,AP Open Item,BSIK,3000/5100000197/2026/001,BUDAT,Posting date 2027-01-17 is after the cutover date
+ISS-00102,DEFECT,OI-003,AP Open Item,BSIK,1000/5100000018/2026/001,WAERS,Document currency is missing
+ISS-00103,DEFECT,OI-003,AP Open Item,BSIK,3000/5100000254/2026/001,WAERS,Document currency is missing
+ISS-00104,DEFECT,OI-004,AP Open Item,BSIK,3000/5100000082/2026/001,ZFBDT,Baseline date for payment is missing
+ISS-00105,DEFECT,OI-004,AP Open Item,BSIK,2000/5100000235/2026/001,ZFBDT,Baseline date for payment is missing
+ISS-00106,DEFECT,OI-004,AP Open Item,BSIK,1000/5100000309/2026/001,ZFBDT,Baseline date for payment is missing
+ISS-00107,DEFECT,OI-005,AP Open Item,BSIK,1000/5100000004/2026/001,HKONT,Item reconciliation account differs from the account in the master data
+ISS-00108,DEFECT,OI-005,AP Open Item,BSIK,1000/5100000222/2026/001,HKONT,Item reconciliation account differs from the account in the master data
+ISS-00109,DEFECT,PS-001,WBS Element,PRPS,P-1000-005.1.4.2,PSPHI,"WBS element belongs to project P-1000-900, which does not exist"
+ISS-00110,DEFECT,PS-001,WBS Element,PRPS,P-2000-003.1.1.3,PSPHI,"WBS element belongs to project P-2000-901, which does not exist"
+ISS-00111,DEFECT,PS-002,WBS Element,PRPS,P-1000-005.1.3.2,PARENT,Parent WBS element P-1000-005.1.39 does not exist
+ISS-00112,DEFECT,PS-002,WBS Element,PRPS,P-1000-002.1.2.1,PARENT,Parent WBS element P-1000-002.1.29 does not exist
+ISS-00113,DEFECT,PS-002,WBS Element,PRPS,P-1000-009.1.4,PARENT,Hierarchy loop: P-1000-009.1.4 and P-1000-009.1.4.2 are each other's parent
+ISS-00114,DEFECT,PS-003,WBS Element,PRPS,P-1000-002.1.4.1,PBUKR,WBS company code 3000 differs from its project's company code
+ISS-00115,DEFECT,PS-003,WBS Element,PRPS,P-2000-001.1.1.3,PBUKR,WBS company code 1000 differs from its project's company code
+ISS-00116,DEFECT,PS-003,WBS Element,PRPS,P-1000-001.1,PBUKR,WBS company code 2000 differs from its project's company code
+ISS-00117,DEFECT,PS-004,WBS Element,PRPS,P-3000-004.1.1.3,FKSTL,Responsible cost center 30009990 does not exist
+ISS-00118,DEFECT,PS-004,WBS Element,PRPS,P-1000-009.1.1,FKSTL,Responsible cost center 10009990 does not exist
+ISS-00119,DEFECT,PS-004,WBS Element,PRPS,P-1000-001.1.3.1,FKSTL,Responsible cost center 10001110 expired on 2024-12-31
+ISS-00120,DEFECT,PS-004,WBS Element,PRPS,P-1000-010.1.3,FKSTL,Responsible cost center 10001110 expired on 2024-12-31
+ISS-00121,DEFECT,PS-005,Settlement Rule,COBRB,P-1000-003.1.2.1/001,KOSTL,Settlement receiver cost center 10009991 does not exist
+ISS-00122,DEFECT,PS-005,Settlement Rule,COBRB,P-1000-002.1.1/001,KOSTL,Settlement receiver cost center 10009991 does not exist
+ISS-00123,DEFECT,PS-005,Settlement Rule,COBRB,P-1000-005.1.2/001,KOSTL,Settlement receiver cost center 10002160 expired on 2024-12-31
+ISS-00124,DEFECT,PS-006,Settlement Rule,COBRB,P-2000-005.1.2.1,PROZS,"Settlement percentages add up to 90%, not 100%"
+ISS-00125,DEFECT,PS-006,Settlement Rule,COBRB,P-2000-003.1.2,PROZS,"Settlement percentages add up to 90%, not 100%"
+ISS-00126,DEFECT,PS-006,Settlement Rule,COBRB,P-3000-001.1.1,PROZS,"Settlement percentages add up to 90%, not 100%"
+ISS-00127,DEFECT,PS-007,WBS Element,PRPS,P-1000-007.1.1,BELKZ,Account-assignment WBS element has no settlement rule
+ISS-00128,DEFECT,PS-007,WBS Element,PRPS,P-3000-004.1.1.2,BELKZ,Account-assignment WBS element has no settlement rule
+ISS-00129,DEFECT,PS-007,WBS Element,PRPS,P-2000-004.1.2.2,BELKZ,Account-assignment WBS element has no settlement rule
+ISS-00130,DEFECT,PS-008,Project,PROJ,P-2000-005,PROFL,Legacy project profile ZPS0099 has no entry in the project-profile value map
+ISS-00131,DEFECT,CC-004,Cost Center,CSKS,10001110,DATBI,Expired cost center is still referenced by a WBS element or settlement rule
+ISS-00132,DEFECT,CC-004,Cost Center,CSKS,10002160,DATBI,Expired cost center is still referenced by a WBS element or settlement rule
+ISS-00133,EXCLUSION,SEL-003,Customer,KNA1,0000100001,,No postings in the last 24 months and no open items
+ISS-00134,EXCLUSION,SEL-003,Customer,KNA1,0000100002,,No postings in the last 24 months and no open items
+ISS-00135,EXCLUSION,SEL-003,Customer,KNA1,0000100005,,No postings in the last 24 months and no open items
+ISS-00136,EXCLUSION,SEL-003,Customer,KNA1,0000100009,,No postings in the last 24 months and no open items
+ISS-00137,EXCLUSION,SEL-003,Customer,KNA1,0000100010,,No postings in the last 24 months and no open items
+ISS-00138,EXCLUSION,SEL-003,Customer,KNA1,0000100014,,No postings in the last 24 months and no open items
+ISS-00139,EXCLUSION,SEL-003,Customer,KNA1,0000100048,,No postings in the last 24 months and no open items
+ISS-00140,EXCLUSION,SEL-002,Customer,KNA1,0000100054,,Flagged for deletion and no open items
+ISS-00141,EXCLUSION,SEL-002,Customer,KNA1,0000100056,,Flagged for deletion and no open items
+ISS-00142,EXCLUSION,SEL-003,Customer,KNA1,0000100057,,No postings in the last 24 months and no open items
+ISS-00143,EXCLUSION,SEL-003,Customer,KNA1,0000100058,,No postings in the last 24 months and no open items
+ISS-00144,EXCLUSION,SEL-001,Customer,KNA1,0000100062,,One-time account (CPD) - not created as a Business Partner
+ISS-00145,EXCLUSION,SEL-002,Customer,KNA1,0000100068,,Flagged for deletion and no open items
+ISS-00146,EXCLUSION,SEL-003,Customer,KNA1,0000100071,,No postings in the last 24 months and no open items
+ISS-00147,EXCLUSION,SEL-001,Customer,KNA1,0000100075,,One-time account (CPD) - not created as a Business Partner
+ISS-00148,EXCLUSION,SEL-003,Customer,KNA1,0000100077,,No postings in the last 24 months and no open items
+ISS-00149,EXCLUSION,SEL-003,Customer,KNA1,0000100078,,No postings in the last 24 months and no open items
+ISS-00150,EXCLUSION,SEL-003,Customer,KNA1,0000100083,,No postings in the last 24 months and no open items
+ISS-00151,EXCLUSION,SEL-001,Customer,KNA1,0000100089,,One-time account (CPD) - not created as a Business Partner
+ISS-00152,EXCLUSION,SEL-003,Customer,KNA1,0000100092,,No postings in the last 24 months and no open items
+ISS-00153,EXCLUSION,SEL-002,Customer,KNA1,0000100094,,Flagged for deletion and no open items
+ISS-00154,EXCLUSION,SEL-002,Customer,KNA1,0000100095,,Flagged for deletion and no open items
+ISS-00155,EXCLUSION,SEL-001,Customer,KNA1,0000100099,,One-time account (CPD) - not created as a Business Partner
+ISS-00156,EXCLUSION,SEL-003,Customer,KNA1,0000100101,,No postings in the last 24 months and no open items
+ISS-00157,EXCLUSION,SEL-002,Customer,KNA1,0000100107,,Flagged for deletion and no open items
+ISS-00158,EXCLUSION,SEL-003,Customer,KNA1,0000100110,,No postings in the last 24 months and no open items
+ISS-00159,EXCLUSION,SEL-002,Customer,KNA1,0000100112,,Flagged for deletion and no open items
+ISS-00160,EXCLUSION,SEL-003,Customer,KNA1,0000100113,,No postings in the last 24 months and no open items
+ISS-00161,EXCLUSION,SEL-003,Customer,KNA1,0000100116,,No postings in the last 24 months and no open items
+ISS-00162,EXCLUSION,SEL-001,Customer,KNA1,0000100128,,One-time account (CPD) - not created as a Business Partner
+ISS-00163,EXCLUSION,SEL-003,Customer,KNA1,0000100136,,No postings in the last 24 months and no open items
+ISS-00164,EXCLUSION,SEL-003,Customer,KNA1,0000100141,,No postings in the last 24 months and no open items
+ISS-00165,EXCLUSION,SEL-002,Customer,KNA1,0000100170,,Flagged for deletion and no open items
+ISS-00166,EXCLUSION,SEL-002,Customer,KNA1,0000100179,,Flagged for deletion and no open items
+ISS-00167,EXCLUSION,SEL-002,Customer,KNA1,0000100180,,Flagged for deletion and no open items
+ISS-00168,EXCLUSION,SEL-003,Customer,KNA1,0000100181,,No postings in the last 24 months and no open items
+ISS-00169,EXCLUSION,SEL-002,Customer,KNA1,0000100186,,Flagged for deletion and no open items
+ISS-00170,EXCLUSION,SEL-001,Customer,KNA1,0000100192,,One-time account (CPD) - not created as a Business Partner
+ISS-00171,EXCLUSION,SEL-003,Customer,KNA1,0000100202,,No postings in the last 24 months and no open items
+ISS-00172,EXCLUSION,SEL-003,Customer,KNA1,0000100203,,No postings in the last 24 months and no open items
+ISS-00173,EXCLUSION,SEL-003,Customer,KNA1,0000100207,,No postings in the last 24 months and no open items
+ISS-00174,EXCLUSION,SEL-003,Customer,KNA1,0000100210,,No postings in the last 24 months and no open items
+ISS-00175,EXCLUSION,SEL-003,Customer,KNA1,0000100212,,No postings in the last 24 months and no open items
+ISS-00176,EXCLUSION,SEL-003,Customer,KNA1,0000100215,,No postings in the last 24 months and no open items
+ISS-00177,EXCLUSION,SEL-001,Customer,KNA1,0000100216,,One-time account (CPD) - not created as a Business Partner
+ISS-00178,EXCLUSION,SEL-003,Customer,KNA1,0000100217,,No postings in the last 24 months and no open items
+ISS-00179,EXCLUSION,SEL-003,Customer,KNA1,0000100218,,No postings in the last 24 months and no open items
+ISS-00180,EXCLUSION,SEL-003,Customer,KNA1,0000100222,,No postings in the last 24 months and no open items
+ISS-00181,EXCLUSION,SEL-003,Customer,KNA1,0000100223,,No postings in the last 24 months and no open items
+ISS-00182,EXCLUSION,SEL-001,Customer,KNA1,0000100229,,One-time account (CPD) - not created as a Business Partner
+ISS-00183,EXCLUSION,SEL-003,Customer,KNA1,0000100231,,No postings in the last 24 months and no open items
+ISS-00184,EXCLUSION,SEL-003,Customer,KNA1,0000100238,,No postings in the last 24 months and no open items
+ISS-00185,EXCLUSION,SEL-001,Customer,KNA1,0000100243,,One-time account (CPD) - not created as a Business Partner
+ISS-00186,EXCLUSION,SEL-001,Customer,KNA1,0000100244,,One-time account (CPD) - not created as a Business Partner
+ISS-00187,EXCLUSION,SEL-002,Customer,KNA1,0000100246,,Flagged for deletion and no open items
+ISS-00188,EXCLUSION,SEL-003,Customer,KNA1,0000100261,,No postings in the last 24 months and no open items
+ISS-00189,EXCLUSION,SEL-003,Customer,KNA1,0000100281,,No postings in the last 24 months and no open items
+ISS-00190,EXCLUSION,SEL-003,Customer,KNA1,0000100286,,No postings in the last 24 months and no open items
+ISS-00191,EXCLUSION,SEL-003,Customer,KNA1,0000100293,,No postings in the last 24 months and no open items
+ISS-00192,EXCLUSION,SEL-001,Customer,KNA1,0000100299,,One-time account (CPD) - not created as a Business Partner
+ISS-00193,EXCLUSION,SEL-003,Customer,KNA1,0000100302,,No postings in the last 24 months and no open items
+ISS-00194,EXCLUSION,SEL-003,Customer,KNA1,0000100305,,No postings in the last 24 months and no open items
+ISS-00195,EXCLUSION,SEL-001,Customer,KNA1,0000100317,,One-time account (CPD) - not created as a Business Partner
+ISS-00196,EXCLUSION,SEL-002,Customer,KNA1,0000100318,,Flagged for deletion and no open items
+ISS-00197,EXCLUSION,SEL-003,Customer,KNA1,0000100328,,No postings in the last 24 months and no open items
+ISS-00198,EXCLUSION,SEL-003,Customer,KNA1,0000100329,,No postings in the last 24 months and no open items
+ISS-00199,EXCLUSION,SEL-002,Customer,KNA1,0000100333,,Flagged for deletion and no open items
+ISS-00200,EXCLUSION,SEL-001,Customer,KNA1,0000100348,,One-time account (CPD) - not created as a Business Partner
+ISS-00201,EXCLUSION,SEL-001,Customer,KNA1,0000100352,,One-time account (CPD) - not created as a Business Partner
+ISS-00202,EXCLUSION,SEL-003,Customer,KNA1,0000100368,,No postings in the last 24 months and no open items
+ISS-00203,EXCLUSION,SEL-003,Customer,KNA1,0000100369,,No postings in the last 24 months and no open items
+ISS-00204,EXCLUSION,SEL-003,Customer,KNA1,0000100372,,No postings in the last 24 months and no open items
+ISS-00205,EXCLUSION,SEL-003,Customer,KNA1,0000100377,,No postings in the last 24 months and no open items
+ISS-00206,EXCLUSION,SEL-001,Customer,KNA1,0000100378,,One-time account (CPD) - not created as a Business Partner
+ISS-00207,EXCLUSION,SEL-002,Customer,KNA1,0000100390,,Flagged for deletion and no open items
+ISS-00208,EXCLUSION,SEL-003,Customer,KNA1,0000100394,,No postings in the last 24 months and no open items
+ISS-00209,EXCLUSION,SEL-003,Customer,KNA1,0000100395,,No postings in the last 24 months and no open items
+ISS-00210,EXCLUSION,SEL-001,Customer,KNA1,0000100408,,One-time account (CPD) - not created as a Business Partner
+ISS-00211,EXCLUSION,SEL-003,Customer,KNA1,0000100410,,No postings in the last 24 months and no open items
+ISS-00212,EXCLUSION,SEL-003,Customer,KNA1,0000100411,,No postings in the last 24 months and no open items
+ISS-00213,EXCLUSION,SEL-003,Customer,KNA1,0000100412,,No postings in the last 24 months and no open items
+ISS-00214,EXCLUSION,SEL-003,Customer,KNA1,0000100413,,No postings in the last 24 months and no open items
+ISS-00215,EXCLUSION,SEL-002,Customer,KNA1,0000100416,,Flagged for deletion and no open items
+ISS-00216,EXCLUSION,SEL-002,Customer,KNA1,0000100418,,Flagged for deletion and no open items
+ISS-00217,EXCLUSION,SEL-002,Customer,KNA1,0000100420,,Flagged for deletion and no open items
+ISS-00218,EXCLUSION,SEL-002,Customer,KNA1,0000100423,,Flagged for deletion and no open items
+ISS-00219,EXCLUSION,SEL-003,Customer,KNA1,0000100424,,No postings in the last 24 months and no open items
+ISS-00220,EXCLUSION,SEL-003,Customer,KNA1,0000100426,,No postings in the last 24 months and no open items
+ISS-00221,EXCLUSION,SEL-003,Customer,KNA1,0000100431,,No postings in the last 24 months and no open items
+ISS-00222,EXCLUSION,SEL-001,Customer,KNA1,0000100433,,One-time account (CPD) - not created as a Business Partner
+ISS-00223,EXCLUSION,SEL-001,Customer,KNA1,0000100441,,One-time account (CPD) - not created as a Business Partner
+ISS-00224,EXCLUSION,SEL-002,Customer,KNA1,0000100442,,Flagged for deletion and no open items
+ISS-00225,EXCLUSION,SEL-003,Customer,KNA1,0000100443,,No postings in the last 24 months and no open items
+ISS-00226,EXCLUSION,SEL-002,Customer,KNA1,0000100448,,Flagged for deletion and no open items
+ISS-00227,EXCLUSION,SEL-002,Customer,KNA1,0000100449,,Flagged for deletion and no open items
+ISS-00228,EXCLUSION,SEL-001,Customer,KNA1,0000100451,,One-time account (CPD) - not created as a Business Partner
+ISS-00229,EXCLUSION,SEL-003,Customer,KNA1,0000100454,,No postings in the last 24 months and no open items
+ISS-00230,EXCLUSION,SEL-003,Customer,KNA1,0000100456,,No postings in the last 24 months and no open items
+ISS-00231,EXCLUSION,SEL-003,Customer,KNA1,0000100464,,No postings in the last 24 months and no open items
+ISS-00232,EXCLUSION,SEL-003,Customer,KNA1,0000100490,,No postings in the last 24 months and no open items
+ISS-00233,EXCLUSION,SEL-003,Customer,KNA1,0000100499,,No postings in the last 24 months and no open items
+ISS-00234,EXCLUSION,SEL-002,Customer,KNA1,0000100501,,Flagged for deletion and no open items
+ISS-00235,EXCLUSION,SEL-001,Customer,KNA1,0000100504,,One-time account (CPD) - not created as a Business Partner
+ISS-00236,EXCLUSION,SEL-003,Customer,KNA1,0000100511,,No postings in the last 24 months and no open items
+ISS-00237,EXCLUSION,SEL-003,Customer,KNA1,0000100518,,No postings in the last 24 months and no open items
+ISS-00238,EXCLUSION,SEL-001,Customer,KNA1,0000100531,,One-time account (CPD) - not created as a Business Partner
+ISS-00239,EXCLUSION,SEL-001,Customer,KNA1,0000100543,,One-time account (CPD) - not created as a Business Partner
+ISS-00240,EXCLUSION,SEL-002,Customer,KNA1,0000100563,,Flagged for deletion and no open items
+ISS-00241,EXCLUSION,SEL-003,Customer,KNA1,0000100564,,No postings in the last 24 months and no open items
+ISS-00242,EXCLUSION,SEL-003,Customer,KNA1,0000100565,,No postings in the last 24 months and no open items
+ISS-00243,EXCLUSION,SEL-001,Customer,KNA1,0000100568,,One-time account (CPD) - not created as a Business Partner
+ISS-00244,EXCLUSION,SEL-003,Customer,KNA1,0000100574,,No postings in the last 24 months and no open items
+ISS-00245,EXCLUSION,SEL-003,Customer,KNA1,0000100581,,No postings in the last 24 months and no open items
+ISS-00246,EXCLUSION,SEL-003,Customer,KNA1,0000100585,,No postings in the last 24 months and no open items
+ISS-00247,EXCLUSION,SEL-001,Customer,KNA1,0000100587,,One-time account (CPD) - not created as a Business Partner
+ISS-00248,EXCLUSION,SEL-003,Customer,KNA1,0000100593,,No postings in the last 24 months and no open items
+ISS-00249,EXCLUSION,SEL-004,Cost Center,CSKS,10001140,,Cost center expired before cutover and not referenced
+ISS-00250,EXCLUSION,SEL-004,Cost Center,CSKS,20001240,,Cost center expired before cutover and not referenced
+ISS-00251,EXCLUSION,SEL-004,Cost Center,CSKS,20002110,,Cost center expired before cutover and not referenced
+ISS-00252,EXCLUSION,SEL-004,Cost Center,CSKS,20002250,,Cost center expired before cutover and not referenced
+ISS-00253,EXCLUSION,SEL-004,Cost Center,CSKS,30001110,,Cost center expired before cutover and not referenced
+ISS-00254,EXCLUSION,SEL-004,Cost Center,CSKS,30001130,,Cost center expired before cutover and not referenced
+ISS-00255,EXCLUSION,SEL-004,Cost Center,CSKS,30001180,,Cost center expired before cutover and not referenced
+ISS-00256,EXCLUSION,SEL-001,Vendor,LFA1,0000200005,,One-time account (CPD) - not created as a Business Partner
+ISS-00257,EXCLUSION,SEL-002,Vendor,LFA1,0000200007,,Flagged for deletion and no open items
+ISS-00258,EXCLUSION,SEL-003,Vendor,LFA1,0000200008,,No postings in the last 24 months and no open items
+ISS-00259,EXCLUSION,SEL-003,Vendor,LFA1,0000200010,,No postings in the last 24 months and no open items
+ISS-00260,EXCLUSION,SEL-001,Vendor,LFA1,0000200015,,One-time account (CPD) - not created as a Business Partner
+ISS-00261,EXCLUSION,SEL-003,Vendor,LFA1,0000200022,,No postings in the last 24 months and no open items
+ISS-00262,EXCLUSION,SEL-002,Vendor,LFA1,0000200029,,Flagged for deletion and no open items
+ISS-00263,EXCLUSION,SEL-003,Vendor,LFA1,0000200031,,No postings in the last 24 months and no open items
+ISS-00264,EXCLUSION,SEL-003,Vendor,LFA1,0000200037,,No postings in the last 24 months and no open items
+ISS-00265,EXCLUSION,SEL-003,Vendor,LFA1,0000200040,,No postings in the last 24 months and no open items
+ISS-00266,EXCLUSION,SEL-001,Vendor,LFA1,0000200042,,One-time account (CPD) - not created as a Business Partner
+ISS-00267,EXCLUSION,SEL-002,Vendor,LFA1,0000200048,,Flagged for deletion and no open items
+ISS-00268,EXCLUSION,SEL-003,Vendor,LFA1,0000200052,,No postings in the last 24 months and no open items
+ISS-00269,EXCLUSION,SEL-003,Vendor,LFA1,0000200055,,No postings in the last 24 months and no open items
+ISS-00270,EXCLUSION,SEL-003,Vendor,LFA1,0000200063,,No postings in the last 24 months and no open items
+ISS-00271,EXCLUSION,SEL-003,Vendor,LFA1,0000200067,,No postings in the last 24 months and no open items
+ISS-00272,EXCLUSION,SEL-003,Vendor,LFA1,0000200074,,No postings in the last 24 months and no open items
+ISS-00273,EXCLUSION,SEL-001,Vendor,LFA1,0000200081,,One-time account (CPD) - not created as a Business Partner
+ISS-00274,EXCLUSION,SEL-002,Vendor,LFA1,0000200089,,Flagged for deletion and no open items
+ISS-00275,EXCLUSION,SEL-001,Vendor,LFA1,0000200097,,One-time account (CPD) - not created as a Business Partner
+ISS-00276,EXCLUSION,SEL-001,Vendor,LFA1,0000200103,,One-time account (CPD) - not created as a Business Partner
+ISS-00277,EXCLUSION,SEL-002,Vendor,LFA1,0000200107,,Flagged for deletion and no open items
+ISS-00278,EXCLUSION,SEL-003,Vendor,LFA1,0000200116,,No postings in the last 24 months and no open items
+ISS-00279,EXCLUSION,SEL-003,Vendor,LFA1,0000200122,,No postings in the last 24 months and no open items
+ISS-00280,EXCLUSION,SEL-003,Vendor,LFA1,0000200123,,No postings in the last 24 months and no open items
+ISS-00281,EXCLUSION,SEL-003,Vendor,LFA1,0000200124,,No postings in the last 24 months and no open items
+ISS-00282,EXCLUSION,SEL-002,Vendor,LFA1,0000200128,,Flagged for deletion and no open items
+ISS-00283,EXCLUSION,SEL-001,Vendor,LFA1,0000200132,,One-time account (CPD) - not created as a Business Partner
+ISS-00284,EXCLUSION,SEL-003,Vendor,LFA1,0000200134,,No postings in the last 24 months and no open items
+ISS-00285,EXCLUSION,SEL-002,Vendor,LFA1,0000200136,,Flagged for deletion and no open items
+ISS-00286,EXCLUSION,SEL-003,Vendor,LFA1,0000200140,,No postings in the last 24 months and no open items
+ISS-00287,EXCLUSION,SEL-002,Vendor,LFA1,0000200141,,Flagged for deletion and no open items
+ISS-00288,EXCLUSION,SEL-003,Vendor,LFA1,0000200142,,No postings in the last 24 months and no open items
+ISS-00289,EXCLUSION,SEL-003,Vendor,LFA1,0000200166,,No postings in the last 24 months and no open items
+ISS-00290,EXCLUSION,SEL-003,Vendor,LFA1,0000200173,,No postings in the last 24 months and no open items
+ISS-00291,EXCLUSION,SEL-003,Vendor,LFA1,0000200175,,No postings in the last 24 months and no open items
+ISS-00292,EXCLUSION,SEL-002,Vendor,LFA1,0000200180,,Flagged for deletion and no open items
+ISS-00293,EXCLUSION,SEL-002,Vendor,LFA1,0000200184,,Flagged for deletion and no open items
+ISS-00294,EXCLUSION,SEL-001,Vendor,LFA1,0000200186,,One-time account (CPD) - not created as a Business Partner
+ISS-00295,EXCLUSION,SEL-001,Vendor,LFA1,0000200188,,One-time account (CPD) - not created as a Business Partner
+ISS-00296,EXCLUSION,SEL-001,Vendor,LFA1,0000200189,,One-time account (CPD) - not created as a Business Partner
+ISS-00297,EXCLUSION,SEL-001,Vendor,LFA1,0000200198,,One-time account (CPD) - not created as a Business Partner
+ISS-00298,EXCLUSION,SEL-001,Vendor,LFA1,0000200200,,One-time account (CPD) - not created as a Business Partner
+ISS-00299,EXCLUSION,SEL-003,Vendor,LFA1,0000200209,,No postings in the last 24 months and no open items
+ISS-00300,EXCLUSION,SEL-003,Vendor,LFA1,0000200213,,No postings in the last 24 months and no open items
+ISS-00301,EXCLUSION,SEL-002,Vendor,LFA1,0000200214,,Flagged for deletion and no open items
+ISS-00302,EXCLUSION,SEL-003,Vendor,LFA1,0000200216,,No postings in the last 24 months and no open items
+ISS-00303,EXCLUSION,SEL-003,Vendor,LFA1,0000200220,,No postings in the last 24 months and no open items
+ISS-00304,EXCLUSION,SEL-001,Vendor,LFA1,0000200233,,One-time account (CPD) - not created as a Business Partner
+ISS-00305,EXCLUSION,SEL-003,Vendor,LFA1,0000200242,,No postings in the last 24 months and no open items
+ISS-00306,EXCLUSION,SEL-003,Vendor,LFA1,0000200246,,No postings in the last 24 months and no open items
+ISS-00307,EXCLUSION,SEL-001,Vendor,LFA1,0000200248,,One-time account (CPD) - not created as a Business Partner
+ISS-00308,EXCLUSION,SEL-002,Vendor,LFA1,0000200268,,Flagged for deletion and no open items
+ISS-00309,EXCLUSION,SEL-001,Vendor,LFA1,0000200276,,One-time account (CPD) - not created as a Business Partner
+ISS-00310,EXCLUSION,SEL-003,Vendor,LFA1,0000200280,,No postings in the last 24 months and no open items
+ISS-00311,EXCLUSION,SEL-002,Vendor,LFA1,0000200281,,Flagged for deletion and no open items
+ISS-00312,EXCLUSION,SEL-001,Vendor,LFA1,0000200285,,One-time account (CPD) - not created as a Business Partner
+ISS-00313,EXCLUSION,SEL-003,Vendor,LFA1,0000200304,,No postings in the last 24 months and no open items
+ISS-00314,EXCLUSION,SEL-003,Vendor,LFA1,0000200306,,No postings in the last 24 months and no open items
+ISS-00315,EXCLUSION,SEL-002,Vendor,LFA1,0000200309,,Flagged for deletion and no open items
+ISS-00316,EXCLUSION,SEL-003,Vendor,LFA1,0000200324,,No postings in the last 24 months and no open items
+ISS-00317,EXCLUSION,SEL-003,Vendor,LFA1,0000200327,,No postings in the last 24 months and no open items
+ISS-00318,EXCLUSION,SEL-001,Vendor,LFA1,0000200333,,One-time account (CPD) - not created as a Business Partner
+ISS-00319,EXCLUSION,SEL-002,Vendor,LFA1,0000200334,,Flagged for deletion and no open items
+ISS-00320,EXCLUSION,SEL-001,Vendor,LFA1,0000200335,,One-time account (CPD) - not created as a Business Partner
+ISS-00321,EXCLUSION,SEL-003,Vendor,LFA1,0000200341,,No postings in the last 24 months and no open items
+ISS-00322,EXCLUSION,SEL-002,Vendor,LFA1,0000200345,,Flagged for deletion and no open items
+ISS-00323,EXCLUSION,SEL-001,Vendor,LFA1,0000200348,,One-time account (CPD) - not created as a Business Partner
+ISS-00324,EXCLUSION,SEL-001,Vendor,LFA1,0000200364,,One-time account (CPD) - not created as a Business Partner
+ISS-00325,EXCLUSION,SEL-001,Vendor,LFA1,0000200370,,One-time account (CPD) - not created as a Business Partner
+ISS-00326,EXCLUSION,SEL-002,Vendor,LFA1,0000200380,,Flagged for deletion and no open items
