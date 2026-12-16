@@ -94,6 +94,8 @@ metadata only; it is the input the AI assistant will receive later (REQ-070).
 
 ## Cleansing and validation (`reports/validation/`)
 
+![Validation report](docs/images/validation_report.png)
+
 `make validate` takes the raw extracts (never modified), applies the automatic fixes
 from the functional spec, re-runs every check, and gives each record a load-readiness
 status.
