@@ -32,7 +32,7 @@ def run(raw_dir: Path = RAW_DIR, load_dir: Path = LOAD_DIR, out_dir: Path = REPO
     results = {
         "rc001": rc001_counts(r["raw"], r["status"], r["files"], r["changes"]),
         "rc002": rc002_keys(r["files"], r["xref"]),
-        "rc003": rc003_fields(r["cleansed"], r["files"], r["value_maps"]),
+        "rc003": rc003_fields(r["cleansed"], r["files"], r["value_maps"], r["sources"]),
         "rc004": rc004_financial(r["raw"], r["files"]),
         "rc005": rc005_clearing(r["raw"], r["files"]),
     }

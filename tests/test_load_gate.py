@@ -74,7 +74,7 @@ def test_strict_mode_writes_nothing_while_a_copy_is_unapproved(extracts, tmp_pat
     load_dir = tmp_path / "load"
     with pytest.raises(MappingNotApproved) as err:
         run(extracts / "raw", load_dir, approved_path=tmp_path / "none.csv", mode="strict")
-    assert "01_cost_centers.CONTROLLING_AREA (CSKS.KOKRS)" in str(err.value)
+    assert "01_cost_centers.CONTROLLING_AREA (not approved)" in str(err.value)
     assert not load_dir.exists() or not any(load_dir.glob("*.csv"))
 
 
@@ -107,3 +107,55 @@ def test_mode_must_be_known(monkeypatch):
         mode_from_env()
     monkeypatch.delenv(MODE_ENV)
     assert mode_from_env() == "report"
+
+
+def _approvals_with(tmp_path, overrides, drop=()):
+    """All in-scope copies approved from their declared source, except the ones in
+    `drop` (by target), and with the extra (table, field, file, column) rows in `overrides`."""
+    rows = [r for r in _in_scope_copies() if (r[2], r[3]) not in drop]
+    rows += overrides
+    path = tmp_path / "approved.csv"
+    _write_approvals(path, rows)
+    return path
+
+
+def test_an_approved_source_changes_the_loaded_value(extracts, tmp_path):
+    approvals = _approvals_with(
+        tmp_path,
+        overrides=[("BSID", "WAERS", "08_ar_open_items", "ITEM_TEXT")],
+        drop={("08_ar_open_items", "ITEM_TEXT")})
+    load_dir = tmp_path / "load"
+    run(extracts / "raw", load_dir, approved_path=approvals, mode="strict")
+    loaded = pd.read_csv(load_dir / "08_ar_open_items.csv", dtype=str, keep_default_na=False)
+    raw = pd.read_csv(extracts / "raw" / "BSID_ar_open_items.csv", dtype=str, keep_default_na=False)
+    assert set(loaded["ITEM_TEXT"]) <= set(raw["WAERS"])
+
+
+def test_approval_from_another_sap_table_does_not_count(tmp_path):
+    approvals = _approvals_with(
+        tmp_path,
+        overrides=[("BSIK", "SGTXT", "08_ar_open_items", "ITEM_TEXT")],
+        drop={("08_ar_open_items", "ITEM_TEXT")})
+    row = coverage(approvals).query("FILE == '08_ar_open_items' and COLUMN == 'ITEM_TEXT'").iloc[0]
+    assert row.STATUS == "NOT APPROVED" and row.EFFECTIVE == "SGTXT"
+
+
+def test_two_approvals_for_one_column_are_a_conflict(extracts, tmp_path):
+    approvals = _approvals_with(
+        tmp_path,
+        overrides=[("BSID", "WAERS", "08_ar_open_items", "ITEM_TEXT")])
+    row = coverage(approvals).query("FILE == '08_ar_open_items' and COLUMN == 'ITEM_TEXT'").iloc[0]
+    assert row.STATUS == "CONFLICT" and row.EFFECTIVE == "SGTXT"
+    with pytest.raises(MappingNotApproved, match="08_ar_open_items.ITEM_TEXT"):
+        run(extracts / "raw", tmp_path / "load", approved_path=approvals, mode="strict")
+
+
+def test_a_record_key_cannot_be_moved_to_another_field(extracts, tmp_path):
+    approvals = _approvals_with(
+        tmp_path,
+        overrides=[("KNA1", "NAME1", "03_bp_customers_general", "LEGACY_CUSTOMER")],
+        drop={("03_bp_customers_general", "LEGACY_CUSTOMER")})
+    row = coverage(approvals).query("FILE == '03_bp_customers_general' and COLUMN == 'LEGACY_CUSTOMER'").iloc[0]
+    assert row.STATUS == "KEY MISMATCH" and row.EFFECTIVE == "KUNNR"
+    with pytest.raises(MappingNotApproved):
+        run(extracts / "raw", tmp_path / "load", approved_path=approvals, mode="strict")

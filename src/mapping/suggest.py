@@ -29,11 +29,15 @@ RULE_THRESHOLD = 0.15
 # Business object of each source table and load file. A field may only map to a file of
 # the same object: a vendor field never goes into a customer load file, a company code
 # never into a cost-center file. This is a hard rule, not a suggestion.
-SOURCE_OBJECT = {"KNA1": "customer", "BSID": "customer", "LFA1": "vendor", "BSIK": "vendor",
-                 "CSKS": "cost_center", "PROJ": "project", "PRPS": "project"}
-TARGET_OBJECT = {"01_cost_centers": "cost_center", "03_bp_customers_general": "customer",
-                 "04_bp_vendors_general": "vendor", "05_projects": "project",
-                 "06_wbs_elements": "project", "08_ar_open_items": "customer",
+SOURCE_OBJECT = {"KNA1": "customer", "KNB1": "customer", "BSID": "customer",
+                 "LFA1": "vendor", "LFB1": "vendor", "BSIK": "vendor",
+                 "SKB1": "gl_account", "CSKS": "cost_center", "PROJ": "project", "PRPS": "project",
+                 "COBRB": "settlement"}
+TARGET_OBJECT = {"01_cost_centers": "cost_center", "02_gl_accounts": "gl_account",
+                 "03_bp_customers_general": "customer", "03_bp_customers_company_code": "customer",
+                 "04_bp_vendors_general": "vendor", "04_bp_vendors_company_code": "vendor",
+                 "05_projects": "project", "06_wbs_elements": "project",
+                 "07_settlement_rules": "settlement", "08_ar_open_items": "customer",
                  "09_ap_open_items": "vendor"}
 STOPWORDS = {"a", "an", "and", "at", "by", "for", "from", "in", "is", "key", "of",
              "on", "the", "to", "with"}

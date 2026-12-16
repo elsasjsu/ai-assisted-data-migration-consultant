@@ -113,41 +113,56 @@ def rc002_keys(files, xref) -> pd.DataFrame:
 # --------------------------------------------------------------------------------------
 # RC-003  Field values: loaded values equal the cleansed source values (after mapping)
 # --------------------------------------------------------------------------------------
-def rc003_fields(cleansed, files, value_maps) -> pd.DataFrame:
+def rc003_fields(cleansed, files, value_maps, sources=None) -> pd.DataFrame:
+    """Compare loaded values with the source field the load was told to use (effective
+    source: the approved mapping, or the declared default when there is none)."""
+    from src.load.load_files import default_sources
+    sources = default_sources() if sources is None else sources
     zterm = dict(zip(value_maps["payment_terms"]["LEGACY_ZTERM"], value_maps["payment_terms"]["TARGET_ZTERM"]))
     rows = []
+
+    def src(file, t_col, default):
+        return sources.get((file, t_col), default)
 
     def compare(obj, target, source, pairs, key_t, key_s):
         merged = target.merge(source, left_on=key_t, right_on=key_s, how="left", suffixes=("", "_SRC"))
         for t_col, s_col, fn in pairs:
-            src = merged[s_col].map(fn) if fn else merged[s_col]
-            diff = (merged[t_col].astype(str) != src.astype(str)).sum()
-            rows.append({"OBJECT": obj, "FIELD": f"{t_col} ← {s_col}", "RECORDS": len(merged),
+            src_col = merged[s_col].map(fn) if fn else merged[s_col]
+            diff = (merged[t_col].astype(str) != src_col.astype(str)).sum()
+            rows.append({"OBJECT": obj, "FIELD": f"{t_col} <- {s_col}", "RECORDS": len(merged),
                          "MISMATCHES": int(diff), "RESULT": _result(diff == 0)})
 
     for obj, file, table, legacy, col in (("Customers", "03_bp_customers_general", "kna1", "LEGACY_CUSTOMER", "KUNNR"),
                                           ("Vendors", "04_bp_vendors_general", "lfa1", "LEGACY_VENDOR", "LIFNR")):
-        compare(obj, files[file], cleansed[table].drop_duplicates(col),
-                [("NAME", "NAME1", None), ("COUNTRY", "LAND1", None), ("POSTAL_CODE", "PSTLZ", None),
-                 ("EMAIL", "SMTP_ADDR", None)], legacy, col)
+        pairs = [("NAME", src(file, "NAME", "NAME1"), None), ("COUNTRY", src(file, "COUNTRY", "LAND1"), None),
+                 ("POSTAL_CODE", src(file, "POSTAL_CODE", "PSTLZ"), None),
+                 ("EMAIL", src(file, "EMAIL", "SMTP_ADDR"), None)]
+        compare(obj, files[file], cleansed[table].drop_duplicates(col), pairs, legacy, col)
     for obj, file, table, legacy, col in (
             ("Customers - company code", "03_bp_customers_company_code", "knb1", "LEGACY_CUSTOMER", "KUNNR"),
             ("Vendors - company code", "04_bp_vendors_company_code", "lfb1", "LEGACY_VENDOR", "LIFNR")):
-        src = cleansed[table].assign(_K=lambda d: d[col] + "/" + d["BUKRS"])
+        src_df = cleansed[table].assign(_K=lambda d: d[col] + "/" + d["BUKRS"])
         tgt = files[file].assign(_K=lambda d: d[legacy] + "/" + d["COMPANY_CODE"])
-        compare(obj, tgt, src, [("PAYMENT_TERMS", "ZTERM", lambda z: zterm.get(z, "") if z else ""),
-                                ("RECON_ACCOUNT", "AKONT", None)], "_K", "_K")
+        pairs = [("PAYMENT_TERMS", "ZTERM", lambda z: zterm.get(z, "") if z else ""),
+                 ("RECON_ACCOUNT", src(file, "RECON_ACCOUNT", "AKONT"), None)]
+        compare(obj, tgt, src_df, pairs, "_K", "_K")
     for obj, file, table in (("AR open items", "08_ar_open_items", "bsid"),
                              ("AP open items", "09_ap_open_items", "bsik")):
-        src = cleansed[table].assign(_K=item_key(cleansed[table]))
-        compare(obj, files[file], src,
-                [("AMOUNT_DOC_CURRENCY", "WRBTR", None), ("AMOUNT_LOCAL_CURRENCY", "DMBTR", None),
-                 ("DOCUMENT_CURRENCY", "WAERS", None), ("DEBIT_CREDIT", "SHKZG", None),
-                 ("DOCUMENT_DATE", "BLDAT", None)], "LEGACY_DOCUMENT", "_K")
-    compare("Cost centers", files["01_cost_centers"], cleansed["csks"].drop_duplicates("KOSTL"),
-            [("PROFIT_CENTER", "PRCTR", None), ("COMPANY_CODE", "BUKRS", None)], "COST_CENTER", "KOSTL")
-    compare("WBS elements", files["06_wbs_elements"], cleansed["prps"],
-            [("RESPONSIBLE_COST_CENTER", "FKSTL", None), ("COMPANY_CODE", "PBUKR", None)],
+        src_df = cleansed[table].assign(_K=item_key(cleansed[table]))
+        pairs = [("AMOUNT_DOC_CURRENCY", src(file, "AMOUNT_DOC_CURRENCY", "WRBTR"), None),
+                 ("AMOUNT_LOCAL_CURRENCY", src(file, "AMOUNT_LOCAL_CURRENCY", "DMBTR"), None),
+                 ("DOCUMENT_CURRENCY", src(file, "DOCUMENT_CURRENCY", "WAERS"), None),
+                 ("DEBIT_CREDIT", src(file, "DEBIT_CREDIT", "SHKZG"), None),
+                 ("DOCUMENT_DATE", src(file, "DOCUMENT_DATE", "BLDAT"), None)]
+        compare(obj, files[file], src_df, pairs, "LEGACY_DOCUMENT", "_K")
+    f = "01_cost_centers"
+    compare("Cost centers", files[f], cleansed["csks"].drop_duplicates("KOSTL"),
+            [("PROFIT_CENTER", src(f, "PROFIT_CENTER", "PRCTR"), None),
+             ("COMPANY_CODE", src(f, "COMPANY_CODE", "BUKRS"), None)], "COST_CENTER", "KOSTL")
+    f = "06_wbs_elements"
+    compare("WBS elements", files[f], cleansed["prps"],
+            [("RESPONSIBLE_COST_CENTER", src(f, "RESPONSIBLE_COST_CENTER", "FKSTL"), None),
+             ("COMPANY_CODE", src(f, "COMPANY_CODE", "PBUKR"), None)],
             "WBS_ELEMENT", "POSID")
     return pd.DataFrame(rows)
 

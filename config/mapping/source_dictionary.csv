@@ -64,3 +64,41 @@ PRPS,FKSTL,Responsible cost center
 PRPS,PLAKZ,Planning element indicator
 PRPS,BELKZ,Account assignment indicator
 PRPS,FAKKZ,Billing element indicator
+SKB1,KTOPL,Chart of accounts
+SKB1,SAKNR,G/L account number
+SKB1,BUKRS,Company code
+SKB1,TXT50,G/L account long text
+SKB1,KTOKS,G/L account group
+SKB1,XBILK,Balance sheet account indicator
+SKB1,MITKZ,Reconciliation account type
+SKB1,XOPVW,Open item management indicator
+SKB1,WAERS,Currency key of the account
+KNB1,KUNNR,Customer number
+KNB1,BUKRS,Company code
+KNB1,AKONT,Reconciliation account
+KNB1,ZTERM,Terms of payment key
+LFB1,LIFNR,Vendor account number
+LFB1,BUKRS,Company code
+LFB1,AKONT,Reconciliation account
+LFB1,ZTERM,Terms of payment key
+COBRB,POSID,WBS element
+COBRB,LFDNR,Settlement rule sequence number
+COBRB,KONTY,Settlement receiver type
+COBRB,KOSTL,Receiver cost center
+COBRB,PROZS,Settlement share in percent
+COBRB,PERBZ,Settlement type
+BSIK,BUKRS,Company code
+BSIK,LIFNR,Vendor account number
+BSIK,BELNR,Accounting document number
+BSIK,GJAHR,Fiscal year
+BSIK,BUZEI,Number of line item within accounting document
+BSIK,BLDAT,Document date in document
+BSIK,BUDAT,Posting date in the document
+BSIK,ZFBDT,Baseline date for due date calculation
+BSIK,ZTERM,Terms of payment key
+BSIK,WAERS,Currency key
+BSIK,WRBTR,Amount in document currency
+BSIK,DMBTR,Amount in local currency
+BSIK,SHKZG,Debit/credit indicator
+BSIK,HKONT,General ledger account (reconciliation account)
+BSIK,SGTXT,Item text

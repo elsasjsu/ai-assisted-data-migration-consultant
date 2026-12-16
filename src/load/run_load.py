@@ -23,7 +23,7 @@ from pathlib import Path
 
 from src.cleansing.cleanse import cleanse
 from src.load.load_files import build_load_files, manifest
-from src.load.mapping_gate import APPROVED_CSV, coverage, gate, mode_from_env
+from src.load.mapping_gate import APPROVED_CSV, coverage, effective_sources, gate, mode_from_env
 from src.profiling.checks import run_checks, run_selection_preview
 from src.profiling.loader import PROJECT_ROOT, RAW_DIR, load_extracts, load_value_maps
 from src.validation.readiness import assign_findings, record_status
@@ -38,10 +38,12 @@ def prepare(raw_dir: Path = RAW_DIR, approved_path: Path = APPROVED_CSV) -> dict
     _, findings = run_checks(cleansed, value_maps)
     _, excluded = run_selection_preview(cleansed, value_maps)
     status = record_status(cleansed, assign_findings(findings, cleansed), excluded)
-    files, xref, rejected = build_load_files(cleansed, status, value_maps)
+    cov = coverage(approved_path)
+    sources = effective_sources(cov)
+    files, xref, rejected = build_load_files(cleansed, status, value_maps, sources)
     return {"raw": raw, "cleansed": cleansed, "changes": changes, "status": status,
             "value_maps": value_maps, "files": files, "xref": xref, "rejected": rejected,
-            "manifest": manifest(files), "coverage": coverage(approved_path)}
+            "manifest": manifest(files), "coverage": cov, "sources": sources}
 
 
 def write(result: dict, load_dir: Path = LOAD_DIR) -> None:
@@ -70,9 +72,10 @@ def main() -> None:
     print(f"Business Partner cross-reference: {len(result['xref']):,} entries")
     print(f"Rejected (not ready): {len(result['rejected']):,} records -> rejected_records.csv")
     counts = result["coverage"]["STATUS"].value_counts()
-    print(f"Mapping gate ({mode_from_env()}): approved {counts.get('APPROVED', 0)}, "
-          f"not approved {counts.get('NOT APPROVED', 0)}, out of scope {counts.get('OUT OF SCOPE', 0)}, "
-          f"value map {counts.get('VALUE MAP', 0)}, rule {counts.get('RULE', 0)} -> mapping_coverage.csv")
+    print(f"Mapping gate ({mode_from_env()}): " + ", ".join(
+        f"{label.lower()} {counts.get(label, 0)}" for label in
+        ["APPROVED", "NOT APPROVED", "CONFLICT", "KEY MISMATCH", "OUT OF SCOPE", "VALUE MAP", "RULE"])
+        + " -> mapping_coverage.csv")
 
 
 if __name__ == "__main__":

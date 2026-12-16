@@ -8,6 +8,15 @@ CSKS,PRCTR,Profit center,01_cost_centers,PROFIT_CENTER,1.0,rule-based,"Shared te
 CSKS,KOSAR,Cost center category,01_cost_centers,CATEGORY,1.0,rule-based,"Shared terms with target: category, center, cost"
 CSKS,VERAK,Person responsible,01_cost_centers,PERSON_RESPONSIBLE,0.5,rule-based,"Shared terms with target: person, responsible"
 CSKS,KTEXT,Cost center description,01_cost_centers,NAME,1.0,rule-based,"Shared terms with target: center, cost, description"
+SKB1,KTOPL,Chart of accounts,02_gl_accounts,CHART_OF_ACCOUNTS,1.0,rule-based,"Shared terms with target: accounts, chart"
+SKB1,SAKNR,G/L account number,02_gl_accounts,GL_ACCOUNT,1.0,rule-based,"Shared terms with target: account, g, l, number"
+SKB1,BUKRS,Company code,02_gl_accounts,COMPANY_CODE,1.0,rule-based,"Shared terms with target: code, company"
+SKB1,TXT50,G/L account long text,02_gl_accounts,GL_ACCOUNT,0.5,rule-based,"Shared terms with target: account, g, l"
+SKB1,KTOKS,G/L account group,02_gl_accounts,ACCOUNT_GROUP,1.0,rule-based,"Shared terms with target: account, g, group, l"
+SKB1,XBILK,Balance sheet account indicator,02_gl_accounts,CURRENCY,0.2,rule-based,Shared terms with target: account
+SKB1,MITKZ,Reconciliation account type,02_gl_accounts,RECON_ACCOUNT_TYPE,1.0,rule-based,"Shared terms with target: account, reconciliation, type"
+SKB1,XOPVW,Open item management indicator,02_gl_accounts,OPEN_ITEM_MANAGEMENT,1.0,rule-based,"Shared terms with target: indicator, item, management, open"
+SKB1,WAERS,Currency key of the account,02_gl_accounts,CURRENCY,1.0,rule-based,"Shared terms with target: account, currency"
 KNA1,KUNNR,Customer number,08_ar_open_items,LEGACY_CUSTOMER,0.67,rule-based,"Shared terms with target: customer, number"
 KNA1,NAME1,Name 1 of the customer,03_bp_customers_general,NAME,0.2,rule-based,Shared terms with target: name
 KNA1,LAND1,Country key,03_bp_customers_general,COUNTRY,1.0,rule-based,Shared terms with target: country
@@ -19,7 +28,11 @@ KNA1,ERDAT,Date on which the record was created,08_ar_open_items,DOCUMENT_DATE,0
 KNA1,LOEVM,Central deletion flag for master record,03_bp_customers_general,DELETION_FLAG_REVIEW,0.25,rule-based,"Shared terms with target: deletion, flag"
 KNA1,SPERR,Central posting block,03_bp_customers_general,POSTING_BLOCK,1.0,rule-based,"Shared terms with target: block, central, posting"
 KNA1,ZZ_LAST_POSTING,Date of last posting (custom field),08_ar_open_items,DOCUMENT_DATE,0.17,rule-based,Shared terms with target: date
-LFA1,LIFNR,Vendor account number,04_bp_vendors_general,LEGACY_VENDOR,0.33,rule-based,"Shared terms with target: number, vendor"
+KNB1,KUNNR,Customer number,08_ar_open_items,LEGACY_CUSTOMER,0.67,rule-based,"Shared terms with target: customer, number"
+KNB1,BUKRS,Company code,08_ar_open_items,COMPANY_CODE,1.0,rule-based,"Shared terms with target: code, company"
+KNB1,AKONT,Reconciliation account,03_bp_customers_company_code,RECON_ACCOUNT,1.0,rule-based,"Shared terms with target: account, reconciliation"
+KNB1,ZTERM,Terms of payment key,08_ar_open_items,PAYMENT_TERMS,1.0,rule-based,"Shared terms with target: payment, terms"
+LFA1,LIFNR,Vendor account number,09_ap_open_items,LEGACY_VENDOR,0.5,rule-based,"Shared terms with target: number, vendor"
 LFA1,NAME1,Name 1 of the vendor,04_bp_vendors_general,NAME,0.2,rule-based,Shared terms with target: name
 LFA1,LAND1,Country key,04_bp_vendors_general,COUNTRY,1.0,rule-based,Shared terms with target: country
 LFA1,PSTLZ,Postal code,04_bp_vendors_general,POSTAL_CODE,1.0,rule-based,"Shared terms with target: code, postal"
@@ -27,10 +40,14 @@ LFA1,ORT01,City,04_bp_vendors_general,CITY,1.0,rule-based,Shared terms with targ
 LFA1,SMTP_ADDR,E-mail address,04_bp_vendors_general,EMAIL,1.0,rule-based,"Shared terms with target: address, e, mail"
 LFA1,STCD1,Tax number 1,04_bp_vendors_general,TAX_NUMBER,1.0,rule-based,"Shared terms with target: 1, number, tax"
 LFA1,KTOKK,Vendor account group,04_bp_vendors_general,BP_GROUPING,0.29,rule-based,"Shared terms with target: account, group"
-LFA1,ERDAT,Date on which the record was created,,NO_TARGET,,,no target above the threshold
+LFA1,ERDAT,Date on which the record was created,09_ap_open_items,DOCUMENT_DATE,0.17,rule-based,Shared terms with target: date
 LFA1,LOEVM,Central deletion flag for master record,04_bp_vendors_general,DELETION_FLAG_REVIEW,0.25,rule-based,"Shared terms with target: deletion, flag"
 LFA1,SPERR,Central posting block,04_bp_vendors_general,POSTING_BLOCK,1.0,rule-based,"Shared terms with target: block, central, posting"
-LFA1,ZZ_LAST_POSTING,Date of last posting (custom field),,NO_TARGET,,,no target above the threshold
+LFA1,ZZ_LAST_POSTING,Date of last posting (custom field),09_ap_open_items,DOCUMENT_DATE,0.17,rule-based,Shared terms with target: date
+LFB1,LIFNR,Vendor account number,09_ap_open_items,LEGACY_VENDOR,0.5,rule-based,"Shared terms with target: number, vendor"
+LFB1,BUKRS,Company code,04_bp_vendors_company_code,COMPANY_CODE,1.0,rule-based,"Shared terms with target: code, company"
+LFB1,AKONT,Reconciliation account,04_bp_vendors_company_code,RECON_ACCOUNT,1.0,rule-based,"Shared terms with target: account, reconciliation"
+LFB1,ZTERM,Terms of payment key,04_bp_vendors_company_code,PAYMENT_TERMS,1.0,rule-based,"Shared terms with target: payment, terms"
 PROJ,PSPID,Project definition,05_projects,PROJECT,1.0,rule-based,"Shared terms with target: definition, project"
 PROJ,POST1,Project description,05_projects,DESCRIPTION,1.0,rule-based,"Shared terms with target: description, project"
 PROJ,VBUKR,Company code,05_projects,COMPANY_CODE,1.0,rule-based,"Shared terms with target: code, company"
@@ -49,6 +66,12 @@ PRPS,FKSTL,Responsible cost center,06_wbs_elements,RESPONSIBLE_COST_CENTER,1.0,r
 PRPS,PLAKZ,Planning element indicator,06_wbs_elements,PLANNING_ELEMENT,1.0,rule-based,"Shared terms with target: element, indicator, planning"
 PRPS,BELKZ,Account assignment indicator,06_wbs_elements,ACCOUNT_ASSIGNMENT,1.0,rule-based,"Shared terms with target: account, assignment, indicator"
 PRPS,FAKKZ,Billing element indicator,06_wbs_elements,BILLING_ELEMENT,1.0,rule-based,"Shared terms with target: billing, element, indicator"
+COBRB,POSID,WBS element,07_settlement_rules,WBS_ELEMENT,1.0,rule-based,"Shared terms with target: element, wbs"
+COBRB,LFDNR,Settlement rule sequence number,07_settlement_rules,SEQUENCE,1.0,rule-based,"Shared terms with target: number, rule, sequence, settlement"
+COBRB,KONTY,Settlement receiver type,07_settlement_rules,SETTLEMENT_TYPE,0.67,rule-based,"Shared terms with target: settlement, type"
+COBRB,KOSTL,Receiver cost center,07_settlement_rules,RECEIVER_COST_CENTER,1.0,rule-based,"Shared terms with target: center, cost, receiver"
+COBRB,PROZS,Settlement share in percent,07_settlement_rules,PERCENT,1.0,rule-based,"Shared terms with target: percent, settlement, share"
+COBRB,PERBZ,Settlement type,07_settlement_rules,SETTLEMENT_TYPE,1.0,rule-based,"Shared terms with target: settlement, type"
 BSID,BUKRS,Company code,08_ar_open_items,COMPANY_CODE,1.0,rule-based,"Shared terms with target: code, company"
 BSID,KUNNR,Customer number,08_ar_open_items,LEGACY_CUSTOMER,0.67,rule-based,"Shared terms with target: customer, number"
 BSID,BELNR,Accounting document number,08_ar_open_items,LEGACY_DOCUMENT,0.75,rule-based,"Shared terms with target: accounting, document, number"
@@ -64,3 +87,18 @@ BSID,DMBTR,Amount in local currency,08_ar_open_items,AMOUNT_LOCAL_CURRENCY,0.6,r
 BSID,SHKZG,Debit/credit indicator,08_ar_open_items,DEBIT_CREDIT,0.75,rule-based,"Shared terms with target: credit, debit, indicator"
 BSID,HKONT,General ledger account (reconciliation account),08_ar_open_items,RECON_ACCOUNT,1.0,rule-based,"Shared terms with target: account, general, ledger, reconciliation"
 BSID,SGTXT,Item text,08_ar_open_items,ITEM_TEXT,1.0,rule-based,"Shared terms with target: item, text"
+BSIK,BUKRS,Company code,04_bp_vendors_company_code,COMPANY_CODE,1.0,rule-based,"Shared terms with target: code, company"
+BSIK,LIFNR,Vendor account number,09_ap_open_items,LEGACY_VENDOR,0.5,rule-based,"Shared terms with target: number, vendor"
+BSIK,BELNR,Accounting document number,09_ap_open_items,LEGACY_DOCUMENT,0.75,rule-based,"Shared terms with target: accounting, document, number"
+BSIK,GJAHR,Fiscal year,,NO_TARGET,,,no target above the threshold
+BSIK,BUZEI,Number of line item within accounting document,09_ap_open_items,LEGACY_DOCUMENT,0.43,rule-based,"Shared terms with target: accounting, document, number"
+BSIK,BLDAT,Document date in document,09_ap_open_items,DOCUMENT_DATE,1.0,rule-based,"Shared terms with target: date, document"
+BSIK,BUDAT,Posting date in the document,09_ap_open_items,DOCUMENT_DATE,0.67,rule-based,"Shared terms with target: date, document"
+BSIK,ZFBDT,Baseline date for due date calculation,09_ap_open_items,BASELINE_DATE,1.0,rule-based,"Shared terms with target: baseline, calculation, date, due"
+BSIK,ZTERM,Terms of payment key,04_bp_vendors_company_code,PAYMENT_TERMS,1.0,rule-based,"Shared terms with target: payment, terms"
+BSIK,WAERS,Currency key,09_ap_open_items,DOCUMENT_CURRENCY,0.5,rule-based,Shared terms with target: currency
+BSIK,WRBTR,Amount in document currency,09_ap_open_items,AMOUNT_DOC_CURRENCY,1.0,rule-based,"Shared terms with target: amount, currency, document"
+BSIK,DMBTR,Amount in local currency,09_ap_open_items,AMOUNT_LOCAL_CURRENCY,0.6,rule-based,"Shared terms with target: amount, currency, local"
+BSIK,SHKZG,Debit/credit indicator,09_ap_open_items,DEBIT_CREDIT,0.75,rule-based,"Shared terms with target: credit, debit, indicator"
+BSIK,HKONT,General ledger account (reconciliation account),09_ap_open_items,RECON_ACCOUNT,1.0,rule-based,"Shared terms with target: account, general, ledger, reconciliation"
+BSIK,SGTXT,Item text,09_ap_open_items,ITEM_TEXT,1.0,rule-based,"Shared terms with target: item, text"

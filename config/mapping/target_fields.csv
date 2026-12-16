@@ -58,3 +58,36 @@ LOAD_FILE,TARGET_FIELD,KIND,DESCRIPTION
 08_ar_open_items,DEBIT_CREDIT,text,Debit or credit indicator
 08_ar_open_items,RECON_ACCOUNT,text,Reconciliation general ledger account
 08_ar_open_items,ITEM_TEXT,text,Item text
+02_gl_accounts,CHART_OF_ACCOUNTS,text,Chart of accounts
+02_gl_accounts,GL_ACCOUNT,text,G/L account number
+02_gl_accounts,COMPANY_CODE,text,Company code
+02_gl_accounts,DESCRIPTION,text,G/L account description
+02_gl_accounts,ACCOUNT_GROUP,text,G/L account group
+02_gl_accounts,RECON_ACCOUNT_TYPE,text,Reconciliation account type
+02_gl_accounts,OPEN_ITEM_MANAGEMENT,text,Open item management indicator
+02_gl_accounts,CURRENCY,text,Account currency
+03_bp_customers_company_code,LEGACY_CUSTOMER,text,Legacy customer number from the old system
+03_bp_customers_company_code,COMPANY_CODE,text,Company code
+03_bp_customers_company_code,RECON_ACCOUNT,text,Reconciliation account
+03_bp_customers_company_code,PAYMENT_TERMS,text,Terms of payment key
+04_bp_vendors_company_code,LEGACY_VENDOR,text,Legacy vendor number from the old system
+04_bp_vendors_company_code,COMPANY_CODE,text,Company code
+04_bp_vendors_company_code,RECON_ACCOUNT,text,Reconciliation account
+04_bp_vendors_company_code,PAYMENT_TERMS,text,Terms of payment key
+07_settlement_rules,WBS_ELEMENT,text,WBS element
+07_settlement_rules,SEQUENCE,text,Settlement rule sequence number
+07_settlement_rules,RECEIVER_COST_CENTER,text,Receiver cost center
+07_settlement_rules,PERCENT,number,Settlement share in percent
+07_settlement_rules,SETTLEMENT_TYPE,text,Settlement type
+09_ap_open_items,COMPANY_CODE,text,Company code
+09_ap_open_items,LEGACY_VENDOR,text,Legacy vendor number
+09_ap_open_items,LEGACY_DOCUMENT,text,Legacy accounting document number
+09_ap_open_items,DOCUMENT_DATE,date,Document date in document
+09_ap_open_items,BASELINE_DATE,date,Baseline date for due date calculation
+09_ap_open_items,PAYMENT_TERMS,text,Terms of payment key
+09_ap_open_items,DOCUMENT_CURRENCY,text,Currency key of the document
+09_ap_open_items,AMOUNT_DOC_CURRENCY,number,Amount in document currency
+09_ap_open_items,AMOUNT_LOCAL_CURRENCY,number,Amount in local company code currency
+09_ap_open_items,DEBIT_CREDIT,text,Debit or credit indicator
+09_ap_open_items,RECON_ACCOUNT,text,Reconciliation general ledger account
+09_ap_open_items,ITEM_TEXT,text,Item text
