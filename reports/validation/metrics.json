@@ -1,0 +1,19 @@
+{
+  "findings_before": 136,
+  "critical_before": 49,
+  "auto_fixes": 25,
+  "findings_after": 111,
+  "critical_after": 42,
+  "high_after": 58,
+  "low_after": 11,
+  "records": 3662,
+  "excluded": 194,
+  "in_scope": 3468,
+  "loadable": 3353,
+  "loadable_pct": 96.7,
+  "not_ready": 115,
+  "dependency": 74,
+  "financial_blockers": 3,
+  "injected": 132,
+  "handled": 132
+}

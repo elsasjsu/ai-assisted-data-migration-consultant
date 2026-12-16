@@ -26,6 +26,7 @@ and GL balances for reconciliation.
 pip install -r requirements.txt
 make data      # generate the legacy extracts   (python -m src.data_generation.generate_sap_data)
 make profile   # profile them, write the report (python -m src.profiling.run_profiling)
+make validate  # cleanse, validate, remediation workbook (python -m src.validation.run_validation)
 make test      # run all tests                  (python -m pytest -q)
 ```
 
@@ -91,6 +92,32 @@ browser), plus CSV and JSON outputs.
 report – only counts, lengths and patterns are shown. `profile_summary.json` holds
 metadata only; it is the input the AI assistant will receive later (REQ-070).
 
+## Cleansing and validation (`reports/validation/`)
+
+`make validate` takes the raw extracts (never modified), applies the automatic fixes
+from the functional spec, re-runs every check, and gives each record a load-readiness
+status.
+
+| Result | Value |
+|---|---|
+| Automatic corrections (logged with before/after values) | 25 – duplicate rows removed, names trimmed, GL texts filled, baseline dates defaulted |
+| Findings before → after cleansing | 136 → 111 (Critical 49 → 42) |
+| In-scope records loadable | 96.7% (3,353 of 3,468) – passes the Mock 1 gate (≥ 85%) |
+| Not ready | 115, of which 74 are blocked by a dependency (e.g. open items of a blocked customer, WBS elements of a blocked project) |
+| Financial blockers | 3 – trial balance out of balance (3000), AR recon difference (2000), balance on a missing GL account |
+| Injected defects handled | 132 of 132 – auto-fixed or listed in the workbook |
+
+**Outputs**
+
+- [`remediation_workbook.xlsx`](reports/validation/remediation_workbook.xlsx) – what a
+  client's data owners receive: one sheet per area (BP, CO/GL, PS, open items, financial)
+  with rule ID, severity, owner and suggested fix; yellow columns for Status, Corrected
+  value and Comment (with drop-downs); an exclusion sign-off sheet; the auto-fix log; and
+  a Summary sheet whose formulas update as owners close findings.
+- [`validation_report.html`](reports/validation/validation_report.html) – mock-load gates,
+  readiness by object, remaining findings, financial blockers.
+- `record_status.csv`, `change_log.csv`, `metrics.json`.
+
 ## Documents
 
 | Document | Purpose |
@@ -109,8 +136,11 @@ metadata only; it is the input the AI assistant will receive later (REQ-070).
 │   └── ground_truth/         # injected_issues.csv (answer key)
 ├── docs/                     # requirements, functional spec
 ├── reports/profiling/        # profiling report (HTML) + CSV/JSON outputs
+├── reports/validation/       # remediation workbook (Excel), validation report
 ├── src/data_generation/      # generate_sap_data.py
 ├── src/profiling/            # loader, field profiling, SQL checks, report
+├── src/cleansing/            # automatic fixes with change log
+├── src/validation/           # readiness status, remediation workbook, report
 ├── tests/                    # pytest tests
 ├── Makefile
 └── requirements.txt
@@ -122,8 +152,8 @@ metadata only; it is the input the AI assistant will receive later (REQ-070).
 - [x] Functional spec with numbered rules (CR-001: scope extended to CO and PS)
 - [x] SAP-style synthetic extracts with answer key and tests
 - [x] Data profiling report – 36 SQL checks, financial checks, HTML report
-- [ ] Cleansing (auto-fix rules) with before/after metrics
-- [ ] Validation engine and remediation reports
+- [x] Cleansing (auto-fix rules) with before/after metrics
+- [x] Validation, record readiness with dependencies, remediation workbook
 - [ ] Load files in dependency order
 - [ ] Reconciliation (counts, keys, AR/AP/GL totals by company code)
 - [ ] AI-suggested mappings with consultant approval and audit log

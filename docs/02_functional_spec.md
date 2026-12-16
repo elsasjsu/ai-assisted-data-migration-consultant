@@ -210,3 +210,19 @@ writes each one to `data/ground_truth/injected_issues.csv` with:
 | `DESCRIPTION` | What was injected |
 
 The validation stage will be scored against this file (detection rate per rule).
+
+## 12. Record readiness status
+
+After cleansing, every record in scope gets one status. The status follows the
+severity definitions in section 4 and the load sequence in section 3.
+
+| Status | Meaning |
+|---|---|
+| READY | No findings, or only Low (accepted) findings. |
+| READY WITH ISSUES | Has a High finding: loads, but must be fixed before go-live. |
+| NOT READY | Has a Critical finding: cannot be loaded. |
+| NOT READY (DEPENDENCY) | Clean itself, but a record it depends on is not ready or excluded (e.g. open items of a blocked customer, WBS elements of a blocked project, settlement rules of a blocked WBS element or receiver cost center). |
+| EXCLUDED | Removed by a selection rule (section 5); listed for business sign-off. |
+
+Findings with severity and action are sent to business owners in the remediation
+workbook (`reports/validation/remediation_workbook.xlsx`), one sheet per area.
