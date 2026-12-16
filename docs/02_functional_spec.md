@@ -182,7 +182,7 @@ Run after every mock load (REQ-050 to REQ-055).
 | RC-002 | Every in-scope legacy key is found in the target via the cross-reference table. | 0 |
 | RC-003 | Key fields (name, country, payment terms, cost center, amounts) match between source and target for all records. | 0 |
 | RC-004 | Open AR/AP totals per company code, currency and reconciliation account match between source and target. | 0.00 |
-| RC-005 | Migration clearing account `199999` balance is zero after all open-item loads. | 0.00 |
+| RC-005 | Migration clearing account `199999` balance is zero after the open-item loads and the GL balance load of all other accounts (the GL balance load is simulated in this project). | 0.00 |
 
 ## 10. Traceability
 
@@ -221,8 +221,22 @@ severity definitions in section 4 and the load sequence in section 3.
 | READY | No findings, or only Low (accepted) findings. |
 | READY WITH ISSUES | Has a High finding: loads, but must be fixed before go-live. |
 | NOT READY | Has a Critical finding: cannot be loaded. |
-| NOT READY (DEPENDENCY) | Clean itself, but a record it depends on is not ready or excluded (e.g. open items of a blocked customer, WBS elements of a blocked project, settlement rules of a blocked WBS element or receiver cost center). |
+| NOT READY (DEPENDENCY) | Clean itself, but a record it depends on is not ready, excluded or missing (e.g. open items of a blocked customer; WBS elements of a blocked project, under a blocked parent, or whose responsible cost center does not exist; settlement rules of a blocked WBS element or receiver cost center). |
 | EXCLUDED | Removed by a selection rule (section 5); listed for business sign-off. |
 
 Findings with severity and action are sent to business owners in the remediation
 workbook (`reports/validation/remediation_workbook.xlsx`), one sheet per area.
+
+## 13. Load files and cross-reference
+
+Load files are written to `data/load/` in the sequence of section 3, one file per
+object (Business Partners split into general and company code data). Only records
+with status READY or READY WITH ISSUES are included.
+
+| Item | Rule |
+|---|---|
+| Business Partner numbers | New internal numbers from 1000000001, assigned to loaded customers first, then vendors. Kept in `xref_business_partners.csv` (REQ-012). |
+| Cost elements | Primary cost elements become GL account type P on the existing GL account; secondary cost elements are created as GL accounts of type S in every company code. |
+| Open items | Posting date = cutover date, original document date kept, offset account `199999` (REQ-013), legacy document key kept as reference. |
+| Rejected records | Listed with the reason in `rejected_records.csv`. |
+

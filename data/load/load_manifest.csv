@@ -1,0 +1,12 @@
+SEQUENCE,FILE,OBJECT,RECORDS,DEPENDS_ON
+1,01_cost_centers.csv,Cost centers,81,"Company codes, profit centers (configuration)"
+2,02_gl_accounts.csv,GL accounts (incl. former cost elements),39,Chart of accounts
+3,03_bp_customers_general.csv,Customers,482,GL accounts
+4,03_bp_customers_company_code.csv,Customers - company code data,528,Customers
+5,04_bp_vendors_general.csv,Vendors,329,GL accounts
+6,04_bp_vendors_company_code.csv,Vendors - company code data,360,Vendors
+7,05_projects.csv,Projects,24,Project profiles (configuration)
+8,06_wbs_elements.csv,WBS elements,165,"Projects, cost centers"
+9,07_settlement_rules.csv,Settlement rules,136,"WBS elements, cost centers"
+10,08_ar_open_items.csv,AR open items,1205,"Customers, GL accounts"
+11,09_ap_open_items.csv,AP open items,861,"Vendors, GL accounts"

@@ -1192,9 +1192,9 @@ WBS elements,P-1000-002.1.4.2,READY,,
 WBS elements,P-1000-002.1.4.3,READY,,
 WBS elements,P-1000-003.1,READY,,
 WBS elements,P-1000-003.1.1,NOT READY (DEPENDENCY),,cost center 10002140 not ready
-WBS elements,P-1000-003.1.1.1,READY,,
-WBS elements,P-1000-003.1.1.2,READY,,
-WBS elements,P-1000-003.1.1.3,READY,,
+WBS elements,P-1000-003.1.1.1,NOT READY (DEPENDENCY),,parent WBS P-1000-003.1.1 not ready
+WBS elements,P-1000-003.1.1.2,NOT READY (DEPENDENCY),,parent WBS P-1000-003.1.1 not ready
+WBS elements,P-1000-003.1.1.3,NOT READY (DEPENDENCY),,parent WBS P-1000-003.1.1 not ready
 WBS elements,P-1000-003.1.2,READY,,
 WBS elements,P-1000-003.1.2.1,READY,,
 WBS elements,P-1000-003.1.2.2,READY,,
@@ -1215,9 +1215,9 @@ WBS elements,P-1000-005.1.4,READY,,
 WBS elements,P-1000-005.1.4.1,READY,,
 WBS elements,P-1000-005.1.4.2,NOT READY,Critical,PS-001
 WBS elements,P-1000-006.1,NOT READY (DEPENDENCY),,cost center 10002140 not ready
-WBS elements,P-1000-006.1.1,READY,,
-WBS elements,P-1000-006.1.2,READY,,
-WBS elements,P-1000-006.1.3,READY,,
+WBS elements,P-1000-006.1.1,NOT READY (DEPENDENCY),,parent WBS P-1000-006.1 not ready
+WBS elements,P-1000-006.1.2,NOT READY (DEPENDENCY),,parent WBS P-1000-006.1 not ready
+WBS elements,P-1000-006.1.3,NOT READY (DEPENDENCY),,parent WBS P-1000-006.1 not ready
 WBS elements,P-1000-007.1,READY,,
 WBS elements,P-1000-007.1.1,READY WITH ISSUES,High,PS-007
 WBS elements,P-1000-007.1.2,READY,,
@@ -1234,20 +1234,20 @@ WBS elements,P-1000-008.1.2,READY,,
 WBS elements,P-1000-008.1.3,NOT READY (DEPENDENCY),,cost center 10002140 not ready
 WBS elements,P-1000-008.1.4,READY,,
 WBS elements,P-1000-009.1,READY,,
-WBS elements,P-1000-009.1.1,READY WITH ISSUES,High,PS-004
+WBS elements,P-1000-009.1.1,NOT READY (DEPENDENCY),High,PS-004; cost center 10009990 does not exist
 WBS elements,P-1000-009.1.2,READY,,
 WBS elements,P-1000-009.1.3,READY,,
 WBS elements,P-1000-009.1.3.1,READY,,
 WBS elements,P-1000-009.1.3.2,READY,,
 WBS elements,P-1000-009.1.3.3,READY,,
 WBS elements,P-1000-009.1.4,NOT READY,Critical,PS-002
-WBS elements,P-1000-009.1.4.1,READY,,
+WBS elements,P-1000-009.1.4.1,NOT READY (DEPENDENCY),,parent WBS P-1000-009.1.4 not ready
 WBS elements,P-1000-009.1.4.2,NOT READY,Critical,PS-002
-WBS elements,P-1000-009.1.4.3,READY,,
+WBS elements,P-1000-009.1.4.3,NOT READY (DEPENDENCY),,parent WBS P-1000-009.1.4 not ready
 WBS elements,P-1000-010.1,READY,,
 WBS elements,P-1000-010.1.1,NOT READY (DEPENDENCY),,cost center 10002140 not ready
-WBS elements,P-1000-010.1.1.1,READY,,
-WBS elements,P-1000-010.1.1.2,READY,,
+WBS elements,P-1000-010.1.1.1,NOT READY (DEPENDENCY),,parent WBS P-1000-010.1.1 not ready
+WBS elements,P-1000-010.1.1.2,NOT READY (DEPENDENCY),,parent WBS P-1000-010.1.1 not ready
 WBS elements,P-1000-010.1.2,READY,,
 WBS elements,P-1000-010.1.2.1,READY,,
 WBS elements,P-1000-010.1.2.2,READY,,
@@ -1353,7 +1353,7 @@ WBS elements,P-3000-004.1,READY,,
 WBS elements,P-3000-004.1.1,READY,,
 WBS elements,P-3000-004.1.1.1,READY,,
 WBS elements,P-3000-004.1.1.2,READY WITH ISSUES,High,PS-007
-WBS elements,P-3000-004.1.1.3,READY WITH ISSUES,High,PS-004
+WBS elements,P-3000-004.1.1.3,NOT READY (DEPENDENCY),High,PS-004; cost center 30009990 does not exist
 WBS elements,P-3000-004.1.2,READY,,
 WBS elements,P-3000-004.1.3,READY,,
 WBS elements,P-3000-005.1,READY,,
@@ -1394,9 +1394,9 @@ Settlement rules,P-1000-002.1.4.1/001,READY,,
 Settlement rules,P-1000-002.1.4.2/001,READY,,
 Settlement rules,P-1000-002.1.4.2/002,READY,,
 Settlement rules,P-1000-002.1.4.3/001,READY,,
-Settlement rules,P-1000-003.1.1.1/001,READY,,
-Settlement rules,P-1000-003.1.1.2/001,READY,,
-Settlement rules,P-1000-003.1.1.3/001,READY,,
+Settlement rules,P-1000-003.1.1.1/001,NOT READY (DEPENDENCY),,WBS P-1000-003.1.1.1 not ready
+Settlement rules,P-1000-003.1.1.2/001,NOT READY (DEPENDENCY),,WBS P-1000-003.1.1.2 not ready
+Settlement rules,P-1000-003.1.1.3/001,NOT READY (DEPENDENCY),,WBS P-1000-003.1.1.3 not ready
 Settlement rules,P-1000-003.1.2.1/001,NOT READY,Critical,PS-005
 Settlement rules,P-1000-003.1.2.2/001,READY,,
 Settlement rules,P-1000-003.1.2.2/002,READY,,
@@ -1414,11 +1414,11 @@ Settlement rules,P-1000-005.1.4.1/001,READY,,
 Settlement rules,P-1000-005.1.4.1/002,READY,,
 Settlement rules,P-1000-005.1.4.2/001,NOT READY (DEPENDENCY),,WBS P-1000-005.1.4.2 not ready
 Settlement rules,P-1000-005.1.4.2/002,NOT READY (DEPENDENCY),,WBS P-1000-005.1.4.2 not ready
-Settlement rules,P-1000-006.1.1/001,READY,,
-Settlement rules,P-1000-006.1.1/002,READY,,
-Settlement rules,P-1000-006.1.2/001,READY,,
-Settlement rules,P-1000-006.1.3/001,READY,,
-Settlement rules,P-1000-006.1.3/002,READY,,
+Settlement rules,P-1000-006.1.1/001,NOT READY (DEPENDENCY),,WBS P-1000-006.1.1 not ready
+Settlement rules,P-1000-006.1.1/002,NOT READY (DEPENDENCY),,WBS P-1000-006.1.1 not ready
+Settlement rules,P-1000-006.1.2/001,NOT READY (DEPENDENCY),,WBS P-1000-006.1.2 not ready
+Settlement rules,P-1000-006.1.3/001,NOT READY (DEPENDENCY),,WBS P-1000-006.1.3 not ready
+Settlement rules,P-1000-006.1.3/002,NOT READY (DEPENDENCY),,WBS P-1000-006.1.3 not ready
 Settlement rules,P-1000-007.1.2/001,READY,,
 Settlement rules,P-1000-007.1.2/002,READY,,
 Settlement rules,P-1000-007.1.3/001,READY,,
@@ -1433,21 +1433,21 @@ Settlement rules,P-1000-008.1.1.3/002,READY,,
 Settlement rules,P-1000-008.1.2/001,READY,,
 Settlement rules,P-1000-008.1.3/001,NOT READY (DEPENDENCY),,WBS P-1000-008.1.3 not ready
 Settlement rules,P-1000-008.1.4/001,READY,,
-Settlement rules,P-1000-009.1.1/001,READY,,
-Settlement rules,P-1000-009.1.1/002,READY,,
+Settlement rules,P-1000-009.1.1/001,NOT READY (DEPENDENCY),,WBS P-1000-009.1.1 not ready
+Settlement rules,P-1000-009.1.1/002,NOT READY (DEPENDENCY),,WBS P-1000-009.1.1 not ready
 Settlement rules,P-1000-009.1.2/001,READY,,
 Settlement rules,P-1000-009.1.3.1/001,READY,,
 Settlement rules,P-1000-009.1.3.1/002,READY,,
 Settlement rules,P-1000-009.1.3.2/001,READY,,
 Settlement rules,P-1000-009.1.3.3/001,READY,,
 Settlement rules,P-1000-009.1.3.3/002,READY,,
-Settlement rules,P-1000-009.1.4.1/001,READY,,
+Settlement rules,P-1000-009.1.4.1/001,NOT READY (DEPENDENCY),,WBS P-1000-009.1.4.1 not ready
 Settlement rules,P-1000-009.1.4.2/001,NOT READY (DEPENDENCY),,WBS P-1000-009.1.4.2 not ready
-Settlement rules,P-1000-009.1.4.3/001,READY,,
-Settlement rules,P-1000-009.1.4.3/002,READY,,
-Settlement rules,P-1000-010.1.1.1/001,READY,,
-Settlement rules,P-1000-010.1.1.1/002,READY,,
-Settlement rules,P-1000-010.1.1.2/001,READY,,
+Settlement rules,P-1000-009.1.4.3/001,NOT READY (DEPENDENCY),,WBS P-1000-009.1.4.3 not ready
+Settlement rules,P-1000-009.1.4.3/002,NOT READY (DEPENDENCY),,WBS P-1000-009.1.4.3 not ready
+Settlement rules,P-1000-010.1.1.1/001,NOT READY (DEPENDENCY),,WBS P-1000-010.1.1.1 not ready
+Settlement rules,P-1000-010.1.1.1/002,NOT READY (DEPENDENCY),,WBS P-1000-010.1.1.1 not ready
+Settlement rules,P-1000-010.1.1.2/001,NOT READY (DEPENDENCY),,WBS P-1000-010.1.1.2 not ready
 Settlement rules,P-1000-010.1.2.1/001,READY,,
 Settlement rules,P-1000-010.1.2.2/001,READY,,
 Settlement rules,P-1000-010.1.2.2/002,READY,,
@@ -1536,7 +1536,7 @@ Settlement rules,P-3000-003.1.2.2/001,READY,,
 Settlement rules,P-3000-003.1.2.2/002,READY,,
 Settlement rules,P-3000-003.1.3/001,READY,,
 Settlement rules,P-3000-004.1.1.1/001,READY,,
-Settlement rules,P-3000-004.1.1.3/001,READY,,
+Settlement rules,P-3000-004.1.1.3/001,NOT READY (DEPENDENCY),,WBS P-3000-004.1.1.3 not ready
 Settlement rules,P-3000-004.1.2/001,READY,,
 Settlement rules,P-3000-004.1.2/002,READY,,
 Settlement rules,P-3000-004.1.3/001,READY,,

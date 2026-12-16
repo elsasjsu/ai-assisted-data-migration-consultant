@@ -1,0 +1,13 @@
+CHECK,RECORDS,FAILURES,RESULT
+Cross-reference: one BP number per legacy account,811,0,PASS
+Every loaded customer/vendor has a cross-reference entry,811,0,PASS
+Customer company code data points to a loaded BP,528,0,PASS
+Vendor company code data points to a loaded BP,360,0,PASS
+AR open items point to a loaded customer BP,1205,0,PASS
+AP open items point to a loaded vendor BP,861,0,PASS
+WBS elements point to a loaded project,165,0,PASS
+WBS parents are loaded earlier in the file,165,0,PASS
+WBS responsible cost centers are loaded,165,0,PASS
+Settlement rules point to a loaded WBS element,136,0,PASS
+Settlement receivers are loaded cost centers,136,0,PASS
+Open-item document keys are unique,2066,0,PASS

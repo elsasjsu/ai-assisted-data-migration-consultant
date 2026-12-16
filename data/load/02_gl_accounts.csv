@@ -1,0 +1,40 @@
+CHART_OF_ACCOUNTS,GL_ACCOUNT,COMPANY_CODE,DESCRIPTION,ACCOUNT_GROUP,GL_ACCOUNT_TYPE,COST_ELEMENT_CATEGORY,RECON_ACCOUNT_TYPE,OPEN_ITEM_MANAGEMENT,CURRENCY,SOURCE
+CAIN,100000,1000,Bank - main operating account,BS,X,,,,USD,SKB1
+CAIN,140000,1000,Trade receivables - domestic,BS,X,,D,,USD,SKB1
+CAIN,160000,1000,Trade payables - domestic,BS,X,,K,,USD,SKB1
+CAIN,199999,1000,Data migration clearing account,BS,X,,,X,USD,SKB1
+CAIN,300000,1000,Retained earnings,BS,X,,,,USD,SKB1
+CAIN,400000,1000,Sales revenue - products,PL,P,11,,,USD,SKB1
+CAIN,500000,1000,Cost of materials,PL,P,1,,,USD,SKB1
+CAIN,600000,1000,Salaries and wages,PL,P,1,,,USD,SKB1
+CAIN,610000,1000,Rent and facilities,PL,P,1,,,USD,SKB1
+CAIN,620000,1000,Travel expenses,PL,P,1,,,USD,SKB1
+CAIN,700000,1000,Depreciation,PL,P,1,,,USD,SKB1
+CAIN,100000,2000,Bank - main operating account,BS,X,,,,EUR,SKB1
+CAIN,140000,2000,Trade receivables - domestic,BS,X,,D,,EUR,SKB1
+CAIN,160000,2000,Trade payables - domestic,BS,X,,K,,EUR,SKB1
+CAIN,199999,2000,Data migration clearing account,BS,X,,,X,EUR,SKB1
+CAIN,300000,2000,Retained earnings,BS,X,,,,EUR,SKB1
+CAIN,400000,2000,Sales revenue - products,PL,P,11,,,EUR,SKB1
+CAIN,500000,2000,Cost of materials,PL,P,1,,,EUR,SKB1
+CAIN,600000,2000,Salaries and wages,PL,P,1,,,EUR,SKB1
+CAIN,610000,2000,Rent and facilities,PL,P,1,,,EUR,SKB1
+CAIN,620000,2000,Travel expenses,PL,P,1,,,EUR,SKB1
+CAIN,700000,2000,Depreciation,PL,P,1,,,EUR,SKB1
+CAIN,100000,3000,Bank - main operating account,BS,X,,,,INR,SKB1
+CAIN,140000,3000,Trade receivables - domestic,BS,X,,D,,INR,SKB1
+CAIN,160000,3000,Trade payables - domestic,BS,X,,K,,INR,SKB1
+CAIN,199999,3000,Data migration clearing account,BS,X,,,X,INR,SKB1
+CAIN,300000,3000,Retained earnings,BS,X,,,,INR,SKB1
+CAIN,400000,3000,Sales revenue - products,PL,P,11,,,INR,SKB1
+CAIN,500000,3000,Cost of materials,PL,P,1,,,INR,SKB1
+CAIN,600000,3000,Salaries and wages,PL,P,1,,,INR,SKB1
+CAIN,610000,3000,Rent and facilities,PL,P,1,,,INR,SKB1
+CAIN,620000,3000,Travel expenses,PL,P,1,,,INR,SKB1
+CAIN,700000,3000,Depreciation,PL,P,1,,,INR,SKB1
+CAIN,940000,1000,Overhead assessment,SC,S,42,,,USD,CSKB (secondary cost element)
+CAIN,940000,2000,Overhead assessment,SC,S,42,,,EUR,CSKB (secondary cost element)
+CAIN,940000,3000,Overhead assessment,SC,S,42,,,INR,CSKB (secondary cost element)
+CAIN,960000,1000,Internal settlement - WBS,SC,S,21,,,USD,CSKB (secondary cost element)
+CAIN,960000,2000,Internal settlement - WBS,SC,S,21,,,EUR,CSKB (secondary cost element)
+CAIN,960000,3000,Internal settlement - WBS,SC,S,21,,,INR,CSKB (secondary cost element)

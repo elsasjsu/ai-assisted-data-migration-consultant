@@ -1,0 +1,6 @@
+RULE_ID,CHECK,LINES,PASSED,RESULT
+RC-001,Record counts: extracted = loaded + rejected + excluded + duplicates,10,10,PASS
+RC-002,Keys and references resolve in the target,12,12,PASS
+RC-003,Field values match the source after mapping,26,26,PASS
+RC-004,Loaded AR/AP totals equal the GL reconciliation accounts,6,0,FAIL
+RC-005,Migration clearing account 199999 is zero,3,0,FAIL

@@ -27,6 +27,7 @@ pip install -r requirements.txt
 make data      # generate the legacy extracts   (python -m src.data_generation.generate_sap_data)
 make profile   # profile them, write the report (python -m src.profiling.run_profiling)
 make validate  # cleanse, validate, remediation workbook (python -m src.validation.run_validation)
+make reconcile # build load files and reconcile them     (python -m src.reconciliation.run_reconciliation)
 make test      # run all tests                  (python -m pytest -q)
 ```
 
@@ -104,8 +105,8 @@ status.
 |---|---|
 | Automatic corrections (logged with before/after values) | 25 – duplicate rows removed, names trimmed, GL texts filled, baseline dates defaulted |
 | Findings before → after cleansing | 136 → 111 (Critical 49 → 42) |
-| In-scope records loadable | 96.7% (3,353 of 3,468) – passes the Mock 1 gate (≥ 85%) |
-| Not ready | 115, of which 74 are blocked by a dependency (e.g. open items of a blocked customer, WBS elements of a blocked project) |
+| In-scope records loadable | 95.8% (3,324 of 3,468) – passes the Mock 1 gate (≥ 85%) |
+| Not ready | 144, of which 103 are blocked by a dependency (e.g. open items of a blocked customer, WBS elements under a blocked parent or with a missing cost center) |
 | Financial blockers | 3 – trial balance out of balance (3000), AR recon difference (2000), balance on a missing GL account |
 | Injected defects handled | 132 of 132 – auto-fixed or listed in the workbook |
 
@@ -119,6 +120,36 @@ status.
 - [`validation_report.html`](reports/validation/validation_report.html) – mock-load gates,
   readiness by object, remaining findings, financial blockers.
 - `record_status.csv`, `change_log.csv`, `metrics.json`.
+
+## Load files and reconciliation (`data/load/`, `reports/reconciliation/`)
+
+`make reconcile` builds Migration Cockpit-style load files from the validated data and
+reconciles them against the source extracts. The load files stand in for the S/4HANA
+target.
+
+**Load files** – 11 files in load order (cost centers → GL accounts → Business Partners →
+projects → WBS → settlement rules → open items), 4,210 records:
+
+- Only READY and READY WITH ISSUES records; 144 rejected records listed with the reason
+- 811 legacy customers/vendors → new Business Partner numbers (`xref_business_partners.csv`)
+- Value maps applied (payment terms, BP grouping and roles, project profiles)
+- Cost elements merged into GL accounts as in S/4HANA (primary → type P, secondary → type S)
+- Open items posted at cutover against the migration clearing account 199999
+
+**Reconciliation** – [`reconciliation_report.html`](reports/reconciliation/reconciliation_report.html)
+
+| Check | Result |
+|---|---|
+| RC-001 Record counts: extracted = loaded + rejected + excluded + duplicates removed | ✓ 10 of 10 objects |
+| RC-002 Keys and references resolve (BP cross-reference, WBS → project/parent/cost center, …) | ✓ 12 of 12 checks |
+| RC-003 Loaded field values equal the source after mapping (every record) | ✓ 26 of 26 fields |
+| RC-004 Loaded AR/AP totals vs GL reconciliation accounts, per company code | ✕ 5 explained by rejected items, 1 unexplained (2000 AR: 1,250.00 EUR already different in ECC) |
+| RC-005 Migration clearing account 199999 nets to zero | ✕ fully explained: open items not loaded + incomplete trial balance in 3000 |
+
+**Finance sign-off: not ready** – the report lists every open point with its amount and
+cause. Reconciliation also caught a gap in the validation logic: WBS elements whose
+responsible cost center does not exist were rated "loads with issues", but S/4HANA would
+reject them. They are now blocked as a dependency.
 
 ## Documents
 
@@ -135,14 +166,18 @@ status.
 ├── config/value_maps/        # business-approved value mappings
 ├── data/
 │   ├── raw/                  # synthetic ECC extracts + manifest
-│   └── ground_truth/         # injected_issues.csv (answer key)
+│   ├── ground_truth/         # injected_issues.csv (answer key)
+│   └── load/                 # load files, BP cross-reference, rejected records
 ├── docs/                     # requirements, functional spec
 ├── reports/profiling/        # profiling report (HTML) + CSV/JSON outputs
 ├── reports/validation/       # remediation workbook (Excel), validation report
+├── reports/reconciliation/   # reconciliation report (HTML) + CSV results
 ├── src/data_generation/      # generate_sap_data.py
 ├── src/profiling/            # loader, field profiling, SQL checks, report
 ├── src/cleansing/            # automatic fixes with change log
 ├── src/validation/           # readiness status, remediation workbook, report
+├── src/load/                 # cross-reference and load files
+├── src/reconciliation/       # RC-001 – RC-005 and report
 ├── tests/                    # pytest tests
 ├── Makefile
 └── requirements.txt
@@ -156,8 +191,8 @@ status.
 - [x] Data profiling report – 36 SQL checks, financial checks, HTML report
 - [x] Cleansing (auto-fix rules) with before/after metrics
 - [x] Validation, record readiness with dependencies, remediation workbook
-- [ ] Load files in dependency order
-- [ ] Reconciliation (counts, keys, AR/AP/GL totals by company code)
+- [x] Load files in dependency order, Business Partner cross-reference
+- [x] Reconciliation RC-001 – RC-005 with finance sign-off report
 - [ ] AI-suggested mappings with consultant approval and audit log
 - [ ] Mock 1 → 3 simulation, readiness report, demo video
 

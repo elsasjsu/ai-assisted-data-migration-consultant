@@ -4,8 +4,9 @@ Status (from the severity definitions in the functional spec, section 4):
     EXCLUDED            removed by a selection rule (goes to the exclusion sign-off)
     NOT READY           has a Critical finding: cannot be loaded
     NOT READY (DEPENDENCY)  clean itself, but something it depends on is not ready
-                        (e.g. open items of a blocked customer, settlement rules of a
-                        blocked WBS element) - see the load sequence in spec section 3
+                        (e.g. open items of a blocked customer, WBS elements under a
+                        blocked parent, settlement rules of a blocked WBS element) -
+                        see the load sequence in spec section 3
     READY WITH ISSUES   has a High finding: loads, but must be fixed before go-live
     READY               no findings, or only Low (accepted) findings
 """
@@ -118,10 +119,15 @@ def _apply_dependencies(tables, status: pd.DataFrame) -> pd.DataFrame:
                 status.at[j, "REASON"] = (status.at[j, "REASON"] + "; " if status.at[j, "REASON"] else "") + reason
                 look[(obj, key)] = DEPENDENCY
 
-    # WBS elements depend on their project and responsible cost center
-    for _, w in tables["prps"].iterrows():
+    # WBS elements depend on their project, their parent WBS element and their
+    # responsible cost center. Top levels first, so a blocked parent blocks its children.
+    for _, w in tables["prps"].sort_values("STUFE").iterrows():
         if look.get(("Projects", w["PSPHI"])) in blocked:
             block("WBS elements", w["POSID"], f"project {w['PSPHI']} not ready")
+        elif w["PARENT"] and look.get(("WBS elements", w["PARENT"])) in blocked:
+            block("WBS elements", w["POSID"], f"parent WBS {w['PARENT']} not ready")
+        elif ("Cost centers", w["FKSTL"]) not in look:
+            block("WBS elements", w["POSID"], f"cost center {w['FKSTL']} does not exist")
         elif look.get(("Cost centers", w["FKSTL"])) in blocked:
             block("WBS elements", w["POSID"], f"cost center {w['FKSTL']} not ready")
     # Settlement rules depend on their WBS element and receiver cost center

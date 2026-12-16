@@ -1,0 +1,12 @@
+{
+  "load_files": 11,
+  "records_loaded": 4210,
+  "bp_cross_references": 811,
+  "records_rejected": 144,
+  "checks_passed": 3,
+  "checks": 5,
+  "ar_ap_lines_reconciled": 0,
+  "ar_ap_lines": 6,
+  "unexplained_differences": 1,
+  "finance_sign_off": false
+}
