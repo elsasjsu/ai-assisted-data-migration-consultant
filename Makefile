@@ -1,6 +1,6 @@
 PY ?= python
 
-.PHONY: data profile validate load reconcile mapping mapping-apply test all
+.PHONY: data profile validate load load-strict reconcile mapping mapping-apply test all
 
 data:
 	$(PY) -m src.data_generation.generate_sap_data
@@ -13,6 +13,9 @@ validate:
 
 load:
 	$(PY) -m src.load.run_load
+
+load-strict:
+	LOAD_MAPPING_GATE=strict $(PY) -m src.load.run_load
 
 reconcile:
 	$(PY) -m src.reconciliation.run_reconciliation
