@@ -1,6 +1,6 @@
 PY ?= python
 
-.PHONY: data profile validate load reconcile test all
+.PHONY: data profile validate load reconcile mapping mapping-apply test all
 
 data:
 	$(PY) -m src.data_generation.generate_sap_data
@@ -17,7 +17,13 @@ load:
 reconcile:
 	$(PY) -m src.reconciliation.run_reconciliation
 
+mapping:
+	$(PY) -m src.mapping.run_mapping suggest
+
+mapping-apply:
+	$(PY) -m src.mapping.run_mapping apply
+
 test:
 	$(PY) -m pytest -q
 
-all: data profile validate reconcile test
+all: data profile validate reconcile mapping test

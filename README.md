@@ -164,6 +164,7 @@ reject them. They are now blocked as a dependency.
 ```
 02-ai-assisted-migration/
 ├── config/value_maps/        # business-approved value mappings
+├── config/mapping/           # source dictionary, target fields, answer key, decisions, approved mappings
 ├── data/
 │   ├── raw/                  # synthetic ECC extracts + manifest
 │   ├── ground_truth/         # injected_issues.csv (answer key)
@@ -172,15 +173,39 @@ reject them. They are now blocked as a dependency.
 ├── reports/profiling/        # profiling report (HTML) + CSV/JSON outputs
 ├── reports/validation/       # remediation workbook (Excel), validation report
 ├── reports/reconciliation/   # reconciliation report (HTML) + CSV results
+├── reports/mapping/          # review queue, answer-key check, audit log
 ├── src/data_generation/      # generate_sap_data.py
 ├── src/profiling/            # loader, field profiling, SQL checks, report
 ├── src/cleansing/            # automatic fixes with change log
 ├── src/validation/           # readiness status, remediation workbook, report
 ├── src/load/                 # cross-reference and load files
 ├── src/reconciliation/       # RC-001 – RC-005 and report
+├── src/mapping/              # AI-suggested mappings, guardrail, consultant review, audit log
 ├── tests/                    # pytest tests
 ├── Makefile
 └── requirements.txt
+```
+
+## AI-assisted mapping (`reports/mapping/`)
+
+The assistant proposes which legacy field feeds which load-file field. A consultant approves each one. Nothing in the load changes until it is approved, and every decision is recorded.
+
+- **Input is metadata only:** field names, SAP short texts, types and value shapes. Top values are never sent, and personal-data columns carry no shapes either. A test checks that customer names and e-mail addresses never reach the prompt.
+- **Two suggesters, one guardrail.** A rule-based baseline is always available and is the default. A local model (Ollama, `MAPPING_PROVIDER=ollama`) is optional. If the model is unreachable or answers badly, the run falls back to the baseline and records why. Every suggestion must name a known source and target field and the same business object (a vendor field never goes into a customer file).
+- **Human decision.** `reports/mapping/review_queue.csv` lists every in-scope field. The consultant records APPROVE, CHANGE, REJECT or blank (pending) in `config/mapping/decisions.csv`, with a named reviewer. `make mapping-apply` refuses the whole file if any row is invalid, then writes `config/mapping/approved_mappings.csv`.
+- **Audit log.** `reports/mapping/audit_log.jsonl` is append-only. Each line carries the hash of the line before it, so editing or deleting any entry breaks the chain, and the apply step checks this.
+
+| Measure (synthetic answer key, 65 fields) | Result |
+|---|---|
+| Rule-based baseline, correct | 57 of 65 (87.7%) |
+| Wrong target / suggested where none belongs | 4 / 4 |
+| Guardrail rejections | 0 |
+
+The 8 errors are listed in the answer-key check (`answer_key_check.csv`). Four are fields that should not be loaded but get a target, and four are wrong targets. These are the cases the consultant has to see. The local-model path is built and tested with a stub; no model has been run against this data yet.
+
+```bash
+make mapping          # suggestions, review queue, metrics, audit entry
+make mapping-apply    # after the consultant has filled config/mapping/decisions.csv
 ```
 
 ## Progress
@@ -193,7 +218,7 @@ reject them. They are now blocked as a dependency.
 - [x] Validation, record readiness with dependencies, remediation workbook
 - [x] Load files in dependency order, Business Partner cross-reference
 - [x] Reconciliation RC-001 – RC-005 with finance sign-off report
-- [ ] AI-suggested mappings with consultant approval and audit log
+- [x] AI-suggested mappings with consultant approval and audit log
 - [ ] Mock 1 → 3 simulation, readiness report, demo video
 
 ## Disclaimer

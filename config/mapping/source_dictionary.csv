@@ -1,0 +1,66 @@
+TABLE,FIELD,DESCRIPTION
+KNA1,KUNNR,Customer number
+KNA1,NAME1,Name 1 of the customer
+KNA1,LAND1,Country key
+KNA1,PSTLZ,Postal code
+KNA1,ORT01,City
+KNA1,SMTP_ADDR,E-mail address
+KNA1,KTOKD,Customer account group
+KNA1,ERDAT,Date on which the record was created
+KNA1,LOEVM,Central deletion flag for master record
+KNA1,SPERR,Central posting block
+KNA1,ZZ_LAST_POSTING,Date of last posting (custom field)
+LFA1,LIFNR,Vendor account number
+LFA1,NAME1,Name 1 of the vendor
+LFA1,LAND1,Country key
+LFA1,PSTLZ,Postal code
+LFA1,ORT01,City
+LFA1,SMTP_ADDR,E-mail address
+LFA1,STCD1,Tax number 1
+LFA1,KTOKK,Vendor account group
+LFA1,ERDAT,Date on which the record was created
+LFA1,LOEVM,Central deletion flag for master record
+LFA1,SPERR,Central posting block
+LFA1,ZZ_LAST_POSTING,Date of last posting (custom field)
+BSID,BUKRS,Company code
+BSID,KUNNR,Customer number
+BSID,BELNR,Accounting document number
+BSID,GJAHR,Fiscal year
+BSID,BUZEI,Number of line item within accounting document
+BSID,BLDAT,Document date in document
+BSID,BUDAT,Posting date in the document
+BSID,ZFBDT,Baseline date for due date calculation
+BSID,ZTERM,Terms of payment key
+BSID,WAERS,Currency key
+BSID,WRBTR,Amount in document currency
+BSID,DMBTR,Amount in local currency
+BSID,SHKZG,Debit/credit indicator
+BSID,HKONT,General ledger account (reconciliation account)
+BSID,SGTXT,Item text
+CSKS,KOKRS,Controlling area
+CSKS,KOSTL,Cost center
+CSKS,DATAB,Valid-from date
+CSKS,DATBI,Valid-to date
+CSKS,BUKRS,Company code
+CSKS,PRCTR,Profit center
+CSKS,KOSAR,Cost center category
+CSKS,VERAK,Person responsible
+CSKS,KTEXT,Cost center description
+PROJ,PSPID,Project definition
+PROJ,POST1,Project description
+PROJ,VBUKR,Company code
+PROJ,PROFL,Project profile
+PROJ,VERNR,Person responsible
+PROJ,PLFAZ,Planned start date
+PROJ,PLSEZ,Planned finish date
+PRPS,POSID,WBS element
+PRPS,PSPHI,Project definition (internal key)
+PRPS,POST1,WBS element description
+PRPS,STUFE,WBS level
+PRPS,PARENT,Superior WBS element
+PRPS,PBUKR,Company code
+PRPS,PRCTR,Profit center
+PRPS,FKSTL,Responsible cost center
+PRPS,PLAKZ,Planning element indicator
+PRPS,BELKZ,Account assignment indicator
+PRPS,FAKKZ,Billing element indicator

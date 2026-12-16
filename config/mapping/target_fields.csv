@@ -1,0 +1,60 @@
+LOAD_FILE,TARGET_FIELD,KIND,DESCRIPTION
+01_cost_centers,CONTROLLING_AREA,text,Controlling area
+01_cost_centers,COST_CENTER,text,Cost center
+01_cost_centers,VALID_FROM,date,Valid-from date of the cost center
+01_cost_centers,VALID_TO,date,Valid-to date of the cost center
+01_cost_centers,COMPANY_CODE,text,Company code
+01_cost_centers,PROFIT_CENTER,text,Profit center
+01_cost_centers,CATEGORY,text,Cost center category
+01_cost_centers,PERSON_RESPONSIBLE,text,Person responsible for the cost center
+01_cost_centers,NAME,text,Cost center description
+03_bp_customers_general,LEGACY_CUSTOMER,text,Legacy customer number from the old system
+03_bp_customers_general,BP_GROUPING,text,Business partner grouping derived from the account group
+03_bp_customers_general,NAME,text,Business partner name
+03_bp_customers_general,COUNTRY,text,Country key
+03_bp_customers_general,POSTAL_CODE,text,Postal code
+03_bp_customers_general,CITY,text,City
+03_bp_customers_general,EMAIL,text,E-mail address
+03_bp_customers_general,POSTING_BLOCK,text,Central posting block
+03_bp_customers_general,DELETION_FLAG_REVIEW,text,Deletion flag to review before loading
+04_bp_vendors_general,LEGACY_VENDOR,text,Legacy vendor number from the old system
+04_bp_vendors_general,BP_GROUPING,text,Business partner grouping derived from the account group
+04_bp_vendors_general,NAME,text,Business partner name
+04_bp_vendors_general,COUNTRY,text,Country key
+04_bp_vendors_general,POSTAL_CODE,text,Postal code
+04_bp_vendors_general,CITY,text,City
+04_bp_vendors_general,EMAIL,text,E-mail address
+04_bp_vendors_general,TAX_NUMBER,text,Tax number 1
+04_bp_vendors_general,POSTING_BLOCK,text,Central posting block
+04_bp_vendors_general,DELETION_FLAG_REVIEW,text,Deletion flag to review before loading
+05_projects,PROJECT,text,Project definition
+05_projects,DESCRIPTION,text,Project description
+05_projects,COMPANY_CODE,text,Company code
+05_projects,PROJECT_PROFILE,text,Project profile
+05_projects,PERSON_RESPONSIBLE,text,Person responsible for the project
+05_projects,START_DATE,date,Planned start date
+05_projects,FINISH_DATE,date,Planned finish date
+06_wbs_elements,WBS_ELEMENT,text,WBS element
+06_wbs_elements,PROJECT,text,Project definition the WBS element belongs to
+06_wbs_elements,DESCRIPTION,text,WBS element description
+06_wbs_elements,LEVEL,number,WBS level in the hierarchy
+06_wbs_elements,PARENT_WBS,text,Superior WBS element
+06_wbs_elements,COMPANY_CODE,text,Company code
+06_wbs_elements,PROFIT_CENTER,text,Profit center
+06_wbs_elements,RESPONSIBLE_COST_CENTER,text,Responsible cost center
+06_wbs_elements,PLANNING_ELEMENT,text,Planning element indicator
+06_wbs_elements,ACCOUNT_ASSIGNMENT,text,Account assignment indicator
+06_wbs_elements,BILLING_ELEMENT,text,Billing element indicator
+08_ar_open_items,COMPANY_CODE,text,Company code
+08_ar_open_items,LEGACY_CUSTOMER,text,Legacy customer number
+08_ar_open_items,LEGACY_DOCUMENT,text,Legacy accounting document number
+08_ar_open_items,DOCUMENT_DATE,date,Document date in document
+08_ar_open_items,POSTING_DATE,date,Posting date in the target system; always the cutover date for migrated open items
+08_ar_open_items,BASELINE_DATE,date,Baseline date for due date calculation
+08_ar_open_items,PAYMENT_TERMS,text,Terms of payment key
+08_ar_open_items,DOCUMENT_CURRENCY,text,Currency key of the document
+08_ar_open_items,AMOUNT_DOC_CURRENCY,number,Amount in document currency
+08_ar_open_items,AMOUNT_LOCAL_CURRENCY,number,Amount in local company code currency
+08_ar_open_items,DEBIT_CREDIT,text,Debit or credit indicator
+08_ar_open_items,RECON_ACCOUNT,text,Reconciliation general ledger account
+08_ar_open_items,ITEM_TEXT,text,Item text

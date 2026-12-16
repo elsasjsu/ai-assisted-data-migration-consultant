@@ -1,0 +1,12 @@
+{
+  "provider": "rule-based",
+  "fallback_reason": "",
+  "suggestions": 62,
+  "rejected_by_guardrail": 0,
+  "answer_key_fields": 65,
+  "correct": 57,
+  "accuracy": 0.877,
+  "wrong_target": 4,
+  "missed": 0,
+  "suggested_for_no_target": 4
+}
